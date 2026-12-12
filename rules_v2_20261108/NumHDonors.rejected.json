@@ -1,0 +1,362 @@
+[
+  {
+    "id": "R38",
+    "edit_op": "transform: OCH3 → OH",
+    "smarts_trigger": [
+      "[#6],[OX2],[CH3]",
+      "CO"
+    ],
+    "direction": "increase",
+    "rationale": "Converting OCH3 to OH removes the methyl substituent from oxygen and introduces an O–H hydrogen-bond donor, increasing NumHDonors by one. This demethylation reduces steric bulk at oxygen and creates donor functionality absent from the ether.",
+    "confidence": 5
+  },
+  {
+    "id": "R40",
+    "edit_op": "transform: CH2OH → CHO",
+    "smarts_trigger": [
+      "[CH2X4],[OX2H1]",
+      "[CH2]O"
+    ],
+    "direction": "decrease",
+    "rationale": "Converting CH2OH to CHO oxidizes the primary alcohol into an aldehyde, removing its O–H hydrogen-bond donor and decreasing NumHDonors by one. The CHO carbonyl oxygen remains a hydrogen-bond acceptor, but its carbon-bound hydrogen does not count as a donor.",
+    "confidence": 5
+  },
+  {
+    "id": "R47",
+    "edit_op": "transform: COOCH3 → CONH2",
+    "smarts_trigger": [
+      "[CX3](=[OX1])[OX2],[CH3]",
+      "*C(=O)OC"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing COOCH3 with CONH2 introduces an amide NH2 hydrogen-bond donor where the methyl ester had none, increasing NumHDonors by one. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py?utm_source=openai))",
+    "confidence": 5
+  },
+  {
+    "id": "R50",
+    "edit_op": "replace: oxolane → pyrrolidine",
+    "smarts_trigger": [
+      "[OX2]1[CH2],[CH2],[CH2],[CH2]1",
+      "C1COCO1"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing oxolane with N-unsubstituted pyrrolidine exchanges the ring ether oxygen for an N–H hydrogen-bond donor, increasing NumHDonors by one. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html?highlight=logp&utm_source=openai))",
+    "confidence": 4
+  },
+  {
+    "id": "R51",
+    "edit_op": "transform: CH2OH → CH2F",
+    "smarts_trigger": [
+      "[CX4H2],[OX2H1]",
+      "[CH2]O"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing CH2OH with CH2F removes the alcohol O–H hydrogen-bond donor; the fluorinated group contains no donor heteroatom bearing hydrogen, decreasing NumHDonors by one. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html?highlight=logp&utm_source=openai))",
+    "confidence": 5
+  },
+  {
+    "id": "R55",
+    "edit_op": "transform: NHCOCH3 → OCOCH3",
+    "smarts_trigger": [
+      "[NX3H1],[CX3](=[OX1])[CH3]",
+      "[*]NC(=O)C"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NHCOCH3 with OCOCH3 exchanges the amide N–H donor for an ester oxygen without hydrogen, decreasing NumHDonors by one. ([rdkit.readthedocs.io](https://rdkit.readthedocs.io/_/downloads/en/release_2017_03_1/pdf/?utm_source=openai))",
+    "confidence": 4
+  },
+  {
+    "id": "R56",
+    "edit_op": "transform: NHCONH2 → OCOOCH3",
+    "smarts_trigger": [
+      "[NX3H1],[CX3](=[OX1])[NX3H2]",
+      "*NC(=O)N"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NHCONH2 with OCOOCH3 removes both urea nitrogen donor sites and introduces a carbonate without O–H or N–H, decreasing NumHDonors by two. ([rdkit.readthedocs.io](https://rdkit.readthedocs.io/_/downloads/en/release_2017_03_1/pdf/?utm_source=openai))",
+    "confidence": 3
+  },
+  {
+    "id": "R59",
+    "edit_op": "replace: piperazine → morpholine",
+    "smarts_trigger": [
+      "[NX3H1]1[CH2],[CH2],[NX3H1],[CH2],[CH2]1",
+      "C1CNCCN1"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing piperazine with morpholine decreases NumHDonors by one when a ring N–H donor is exchanged for ether oxygen; the effect is context-dependent on nitrogen substitution. ([rdkit.readthedocs.io](https://rdkit.readthedocs.io/_/downloads/en/release_2017_03_1/pdf/?utm_source=openai))",
+    "confidence": 5
+  },
+  {
+    "id": "R65",
+    "edit_op": "replace: cyclobutane → azetidine",
+    "smarts_trigger": [
+      "[CH2]1[CH2],[CH2],[CH2]1",
+      "C1CCC1"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing a cyclobutane CH2 ring atom with an N–H nitrogen gives azetidine and introduces one hydrogen-bond donor, increasing NumHDonors by one. This ring edit retains the four-membered framework while introducing a basic, polar amine.",
+    "confidence": 5
+  },
+  {
+    "id": "R66",
+    "edit_op": "replace: cyclohexane → piperazine",
+    "smarts_trigger": [
+      "[CH2]1[CH2],[CH2],[CH2],[CH2],[CH2]1",
+      "C1CCCCC1"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing two opposite CH2 ring atoms of cyclohexane with N–H nitrogens gives piperazine and introduces two nitrogen donor sites, increasing NumHDonors by two. The ring edit retains a six-membered framework while adding basic amines and increasing polarity.",
+    "confidence": 5
+  },
+  {
+    "id": "R67",
+    "edit_op": "transform: CH2OH → CH2OCH3",
+    "smarts_trigger": [
+      "[CH2X4],[OX2H1]",
+      "[CH2]O"
+    ],
+    "direction": "decrease",
+    "rationale": "Converting CH2OH to CH2OCH3 methylates the hydroxyl oxygen, replacing its donor hydrogen with CH3 and decreasing NumHDonors by one. The resulting ether retains an oxygen acceptor but has no O–H bond and adds nonpolar methyl surface.",
+    "confidence": 5
+  },
+  {
+    "id": "R69",
+    "edit_op": "transform: NHOH → N=O",
+    "smarts_trigger": [
+      "[NX3H1],[OX2H1]",
+      "[*]NO"
+    ],
+    "direction": "decrease",
+    "rationale": "Oxidizing NHOH to N=O removes both the N–H and O–H bonds, eliminating two donor sites and decreasing NumHDonors by two. Formation of the polarized nitroso N=O bond leaves no donor hydrogen on either atom.",
+    "confidence": 1
+  },
+  {
+    "id": "R70",
+    "edit_op": "transform: NHNHCH3 → N=NCH3",
+    "smarts_trigger": [
+      "[NX3H1],[NX3H1],[CH3]",
+      "[*]NNC"
+    ],
+    "direction": "decrease",
+    "rationale": "Converting NHNHCH3 to N=NCH3 removes one hydrogen from each nitrogen, eliminating two N–H donor sites and decreasing NumHDonors by two. The resulting N=N double bond also restricts rotation relative to the hydrazine N–N single bond.",
+    "confidence": 1
+  },
+  {
+    "id": "R71",
+    "edit_op": "transform: CH2NH2 → CH2NO2",
+    "smarts_trigger": [
+      "[CH2X4],[NX3H2]",
+      "[CH2]N"
+    ],
+    "direction": "decrease",
+    "rationale": "Converting CH2NH2 to CH2NO2 replaces the primary amine's single nitrogen donor site with a nitro group containing no N–H or O–H bonds, decreasing NumHDonors by one. The strongly electron-withdrawing NO2 group also replaces a basic amine with a nonbasic nitrogen functionality.",
+    "confidence": 2
+  },
+  {
+    "id": "R72",
+    "edit_op": "transform: CH2OH → CH2F",
+    "smarts_trigger": [
+      "[CH2X4],[OX2H1]",
+      "[CH2]O"
+    ],
+    "direction": "decrease",
+    "rationale": "Converting CH2OH to CH2F replaces the O–H donor with a C–F bond, decreasing NumHDonors by one. Fluorine supplies strong inductive electron withdrawal, but CH2F contains no conventional hydrogen-bond donor and also removes the alcohol oxygen acceptor.",
+    "confidence": 4
+  },
+  {
+    "id": "R80",
+    "edit_op": "transform: NHNH2 → N3",
+    "smarts_trigger": [
+      "[NX3H1],[NX3H2]",
+      "[*]NN"
+    ],
+    "direction": "decrease",
+    "rationale": "Converting NHNH2 to N3 replaces two nitrogen hydrogen-bond donor atoms with an organic azide containing no N–H bonds, decreasing NumHDonors by two. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+    "confidence": 2
+  },
+  {
+    "id": "R81",
+    "edit_op": "transform: CH2CH2OH → CH=CH2",
+    "smarts_trigger": [
+      "[CH2],[CH2],[OX2H1]",
+      "[CH2]CO"
+    ],
+    "direction": "decrease",
+    "rationale": "Converting CH2CH2OH to CH=CH2 removes the alcohol O–H hydrogen-bond donor; the resulting vinyl group contains no donor heteroatom, decreasing NumHDonors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+    "confidence": 2
+  },
+  {
+    "id": "R83",
+    "edit_op": "replace: hydantoin → succinic anhydride",
+    "smarts_trigger": [
+      "O=C1[NH],[CH2]C(=O)[NH]1",
+      "O=C1CNC(=O)N1"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing hydantoin with succinic anhydride removes both ring N–H hydrogen-bond donors and leaves a ring containing no O–H or N–H bonds, decreasing NumHDonors by two. ([pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov/compound/10006?utm_source=openai))",
+    "confidence": 1
+  },
+  {
+    "id": "R84",
+    "edit_op": "transform: NHCHO → N=C=O",
+    "smarts_trigger": [
+      "[NX3H1],[CX3H1]=[OX1]",
+      "[*]NC=O"
+    ],
+    "direction": "decrease",
+    "rationale": "Converting NHCHO to N=C=O removes the formamide N–H hydrogen-bond donor; the resulting isocyanate contains no donor hydrogen, decreasing NumHDonors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+    "confidence": 1
+  },
+  {
+    "id": "R89",
+    "edit_op": "replace: cyclobutane → azetidine",
+    "smarts_trigger": [
+      "[C;H1,H2]1[C;H1,H2],[C;H1,H2],[C;H1,H2]1",
+      "C1CCC1"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing cyclobutane with azetidine introduces a ring N–H hydrogen-bond donor, increasing NumHDonors by one when the azetidine nitrogen retains hydrogen. ([pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov/compound/10422?utm_source=openai))",
+    "confidence": 4
+  },
+  {
+    "id": "R109",
+    "edit_op": "transform: OCH3 → *O[P@](=O)(O)OP(=O)(O)O",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OCH3 with the diphosphate *O[P@](=O)(O)OP(=O)(O)O introduces three acidic P–OH donor sites and increases polarity. From the depicted neutral structure, the inferred NumHDonors increase is three; the effect is context-dependent on phosphate deprotonation. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+    "confidence": 2
+  },
+  {
+    "id": "R110",
+    "edit_op": "transform: OH → *C(=O)CCl",
+    "smarts_trigger": [
+      "OH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OH with the chloromethyl ketone *C(=O)CCl removes one O–H donor and introduces a polarized carbonyl acceptor. The product contains no donor hydrogen in this substituent, giving an inferred NumHDonors decrease of one. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+    "confidence": 2
+  },
+  {
+    "id": "R112",
+    "edit_op": "transform: OCH3 → *CO",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OCH3 with hydroxymethyl *CO changes a donor-free ether into an alcohol bearing an O–H donor. The inferred NumHDonors increase is one, with the terminal oxygen providing both hydrogen-bond donation and acceptance. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+    "confidence": 4
+  },
+  {
+    "id": "R113",
+    "edit_op": "transform: COOCH3 → *C(=O)NN",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing COOCH3 with the acyl hydrazide *C(=O)NN introduces two nitrogen donor sites, giving an inferred NumHDonors increase of two. Carbonyl resonance reduces the basicity of the carbonyl-bound nitrogen without removing its N–H donor. ([rdkit.org](https://rdkit.org/docs/source/rdkit.Chem.rdMolDescriptors.html))",
+    "confidence": 3
+  },
+  {
+    "id": "R122",
+    "edit_op": "transform: NO2 → *N",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing NO2 with the amino group *N converts a donor-free nitro substituent into NH2, giving an inferred NumHDonors increase of one. Both N–H bonds belong to one donor atom, and the amino nitrogen introduces basicity absent from NO2. ([mail.rdkit.org](https://mail.rdkit.org/docs/Cartridge.html))",
+    "confidence": 5
+  },
+  {
+    "id": "R125",
+    "edit_op": "transform: OCH3 → COOH",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OCH3 with COOH introduces a carboxylic-acid O–H donor, giving an inferred NumHDonors increase of one in the neutral structure. The effect is context-dependent on acidity and ionization because deprotonated COO− lacks that donor hydrogen. ([rdkit.org](https://rdkit.org/docs/cppapi/namespaceRDKit_1_1Descriptors.html))",
+    "confidence": 4
+  },
+  {
+    "id": "R129",
+    "edit_op": "transform: NHOH → *C1CCN(C)CC1",
+    "smarts_trigger": [
+      "NHOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NHOH with *C1CCN(C)CC1, an N-methylpiperidine substituent, removes two donor atoms and introduces a tertiary amine with no N–H bond. NumHDonors decreases by two for the neutral structures; protonation is context-dependent. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py?utm_source=openai))",
+    "confidence": 3
+  },
+  {
+    "id": "R131",
+    "edit_op": "transform: OCH3 → *C(O)C(=O)O",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing donor-free OCH3 with *C(O)C(=O)O introduces an alcohol O–H and a carboxylic acid O–H, increasing NumHDonors by two in the neutral structure. Carboxylate ionization removes the acid donor, making the magnitude context-dependent. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py?utm_source=openai))",
+    "confidence": 2
+  },
+  {
+    "id": "R138",
+    "edit_op": "transform: COOCH3 → *CCCC[C@H](N)C(=O)O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing donor-free COOCH3 with *CCCC[C@H](N)C(=O)O introduces an amino acid fragment bearing an NH2 donor and a carboxylic acid O–H donor. Neutral NumHDonors increases by two; the ionized-state increase is context-dependent. ([rdkit.org](https://www.rdkit.org/docs/source/rdkit.Chem.Lipinski.html?highlight=lipinski&utm_source=openai))",
+    "confidence": 2
+  },
+  {
+    "id": "R139",
+    "edit_op": "transform: NHOH → *N1CCC1",
+    "smarts_trigger": [
+      "NHOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NHOH with *N1CCC1 introduces an N-substituted azetidine whose three nitrogen–carbon bonds leave no N–H donor. Removing both the NHOH nitrogen and oxygen donor sites decreases NumHDonors by two in the neutral structures. ([rdkit.org](https://www.rdkit.org/docs/source/rdkit.Chem.Lipinski.html?highlight=lipinski&utm_source=openai))",
+    "confidence": 3
+  },
+  {
+    "id": "R144",
+    "edit_op": "transform: NH2 → *N1CCN(C)CC1",
+    "smarts_trigger": [
+      "NH2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NH2 with *N1CCN(C)CC1 introduces an N-methylpiperazine whose two nitrogens are both tertiary and lack N–H bonds. This substitution removes the original amino donor, decreasing NumHDonors by one in the neutral structures. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html?utm_source=openai))",
+    "confidence": 4
+  },
+  {
+    "id": "R145",
+    "edit_op": "transform: COOCH3 → *C[C@H](N)C(=O)O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing donor-free COOCH3 with *C[C@H](N)C(=O)O introduces an amino acid fragment with an NH2 donor and a carboxylic acid O–H donor. Neutral NumHDonors increases by two; the ionized-state increase is context-dependent. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html?highlight=logp&utm_source=openai))",
+    "confidence": 2
+  },
+  {
+    "id": "R146",
+    "edit_op": "transform: NO2 → *C1CCNCC1",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing donor-free NO2 with *C1CCNCC1 introduces a piperidine ring containing a secondary amine N–H donor. The ring nitrogen supplies one hydrogen-bond donor site, increasing NumHDonors by one. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html?highlight=logp&utm_source=openai))",
+    "confidence": 3
+  },
+  {
+    "id": "R148",
+    "edit_op": "transform: NHOH → *N1CCNCC1",
+    "smarts_trigger": [
+      "NHOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NHOH with *N1CCNCC1 introduces an N-substituted piperazine with one tertiary nitrogen and one secondary N–H donor. Replacing the two NHOH donor atoms with this single donor decreases NumHDonors by one in the neutral structures. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html?highlight=logp&utm_source=openai))",
+    "confidence": 3
+  }
+]

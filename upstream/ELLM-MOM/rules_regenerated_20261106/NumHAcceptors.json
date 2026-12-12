@@ -1,0 +1,3699 @@
+{
+  "rules": [
+    {
+      "id": "R1",
+      "edit_op": "+OMe@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OMe at the para position introduces an ether oxygen with an available lone pair, increasing NumHAcceptors by one. OMe also increases polar surface area while donating electron density into the aromatic ring through resonance.",
+      "confidence": 5
+    },
+    {
+      "id": "R2",
+      "edit_op": "+CN@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CN at the meta position introduces a nitrile nitrogen that counts as one H-bond acceptor, increasing NumHAcceptors by one. The CN group also adds a strong dipole and withdraws electron density inductively.",
+      "confidence": 5
+    },
+    {
+      "id": "R3",
+      "edit_op": "+SO2Me@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding SO2Me at the ortho position introduces two sulfone oxygen H-bond acceptors, increasing NumHAcceptors by two. SO2Me also increases polar surface area and introduces steric bulk adjacent to the existing ring substituent.",
+      "confidence": 4
+    },
+    {
+      "id": "R4",
+      "edit_op": "replace: phenyl → pyridine",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing phenyl with pyridine introduces a ring nitrogen whose lone pair lies outside the aromatic π system and accepts hydrogen bonds. This increases NumHAcceptors by one in the neutral structure and increases ring polarity.",
+      "confidence": 5
+    },
+    {
+      "id": "R5",
+      "edit_op": "replace: pyridine → pyrimidine",
+      "smarts_trigger": [
+        "n1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing pyridine with pyrimidine adds a second pyridine-like ring nitrogen, increasing NumHAcceptors from one to two in the neutral ring. The additional electron-withdrawing nitrogen increases polarity and lowers ring basicity.",
+      "confidence": 5
+    },
+    {
+      "id": "R6",
+      "edit_op": "replace: cyclohexane → tetrahydropyran",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cyclohexane with tetrahydropyran substitutes an ether oxygen for a ring methylene, adding one H-bond acceptor and increasing NumHAcceptors by one. The oxygen increases polar surface area while retaining a saturated six-membered ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R7",
+      "edit_op": "replace: cyclopentane → tetrahydrofuran",
+      "smarts_trigger": [
+        "C1CCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cyclopentane with tetrahydrofuran introduces a ring ether oxygen with H-bond-accepting lone pairs, increasing NumHAcceptors by one. This adds polarity while preserving a saturated five-membered ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R8",
+      "edit_op": "replace: piperidine → morpholine",
+      "smarts_trigger": [
+        "N1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing piperidine with morpholine introduces an ether oxygen while retaining the amine, increasing NumHAcceptors by one for the neutral structures. The oxygen also increases polar surface area and inductively lowers amine basicity.",
+      "confidence": 5
+    },
+    {
+      "id": "R9",
+      "edit_op": "transform: CH3 → CH2OH",
+      "smarts_trigger": [
+        "[#6]-[CH3]",
+        "[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Transforming CH3 into CH2OH introduces an alcohol oxygen that functions as an H-bond acceptor, increasing NumHAcceptors by one. CH2OH also adds an H-bond donor and increases polar surface area relative to CH3.",
+      "confidence": 5
+    },
+    {
+      "id": "R10",
+      "edit_op": "transform: COCH3 → COOCH3",
+      "smarts_trigger": [
+        "[#6]-[C](=[O])-[CH3]",
+        "*C(=O)C"
+      ],
+      "direction": "increase",
+      "rationale": "Transforming COCH3 into COOCH3 converts a ketone into a methyl ester, retaining the carbonyl acceptor and adding an ester single-bond oxygen acceptor. This increases NumHAcceptors by one and adds polar surface area.",
+      "confidence": 4
+    },
+    {
+      "id": "R11",
+      "edit_op": "replace: pyridine → phenyl",
+      "smarts_trigger": [
+        "n1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing pyridine with phenyl removes the ring nitrogen and its H-bond-accepting lone pair, decreasing NumHAcceptors by one for the neutral structures. The resulting phenyl ring has no H-bond acceptors and lower polar surface area.",
+      "confidence": 5
+    },
+    {
+      "id": "R12",
+      "edit_op": "replace: pyrimidine → pyridine",
+      "smarts_trigger": [
+        "n1cnccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing pyrimidine with pyridine removes one pyridine-like ring nitrogen, decreasing NumHAcceptors from two to one in the neutral ring. Removing this electron-withdrawing nitrogen lowers polar surface area and increases the basicity of the remaining ring nitrogen.",
+      "confidence": 5
+    },
+    {
+      "id": "R13",
+      "edit_op": "replace: tetrahydropyran → cyclohexane",
+      "smarts_trigger": [
+        "O1CCCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing tetrahydropyran with cyclohexane substitutes a methylene for the ether oxygen, eliminating one H-bond acceptor and decreasing NumHAcceptors by one. Cyclohexane retains the saturated six-membered framework but lacks the ether's polar surface area.",
+      "confidence": 5
+    },
+    {
+      "id": "R14",
+      "edit_op": "replace: tetrahydrofuran → cyclopentane",
+      "smarts_trigger": [
+        "O1CCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing tetrahydrofuran with cyclopentane removes the ring ether oxygen, decreasing NumHAcceptors by one. The cyclopentane product preserves a saturated five-membered ring but has lower polarity and no ring H-bond acceptor.",
+      "confidence": 5
+    },
+    {
+      "id": "R15",
+      "edit_op": "replace: morpholine → piperidine",
+      "smarts_trigger": [
+        "O1CCNCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing morpholine with piperidine removes the ether oxygen while retaining the amine, decreasing NumHAcceptors by one for the neutral structures. Removing the oxygen reduces polar surface area and eliminates its inductive suppression of amine basicity.",
+      "confidence": 5
+    },
+    {
+      "id": "R16",
+      "edit_op": "replace: furan → pyrrole",
+      "smarts_trigger": [
+        "o1cccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing furan with pyrrole exchanges an H-bond-accepting oxygen for a pyrrolic nitrogen whose lone pair participates in aromaticity and is not an H-bond acceptor. NumHAcceptors therefore decreases by one, while an unsubstituted pyrrole nitrogen provides an H-bond donor.",
+      "confidence": 4
+    },
+    {
+      "id": "R17",
+      "edit_op": "replace: oxazole → imidazole",
+      "smarts_trigger": [
+        "o1cncc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing oxazole with imidazole exchanges the accepting ring oxygen for a pyrrolic nitrogen whose lone pair supports aromaticity and does not accept hydrogen bonds. The pyridine-like nitrogen remains an acceptor, so NumHAcceptors decreases from two in oxazole to one in neutral imidazole.",
+      "confidence": 4
+    },
+    {
+      "id": "R18",
+      "edit_op": "transform: COCH3 → CH2CH3",
+      "smarts_trigger": [
+        "[#6]-[C](=[O])-[CH3]",
+        "*C(=O)C"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming COCH3 into CH2CH3 removes the carbonyl oxygen and its H-bond-accepting lone pairs, decreasing NumHAcceptors by one. The resulting CH2CH3 group lacks the carbonyl dipole and contributes no H-bond acceptors.",
+      "confidence": 4
+    },
+    {
+      "id": "R19",
+      "edit_op": "transform: COOCH3 → COCH3",
+      "smarts_trigger": [
+        "[#6]-[C](=[O])-[O]-[CH3]",
+        "*C(=O)OC"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming COOCH3 into COCH3 converts a methyl ester into a ketone, removing the ester single-bond oxygen while retaining the carbonyl oxygen acceptor. This decreases NumHAcceptors by one and reduces polar surface area.",
+      "confidence": 4
+    },
+    {
+      "id": "R20",
+      "edit_op": "transform: CH2OCH3 → CH2CH3",
+      "smarts_trigger": [
+        "[#6]-[CH2]-[O]-[CH3]",
+        "*COC"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming CH2OCH3 into CH2CH3 removes the ether oxygen, decreasing NumHAcceptors by one. The resulting CH2CH3 group contributes no H-bond acceptors and has lower polar surface area than CH2OCH3.",
+      "confidence": 4
+    },
+    {
+      "id": "R21",
+      "edit_op": "+SO2Me@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding SO2Me at para introduces two sulfone oxygen H-bond acceptors, increasing NumHAcceptors by two. The strongly electron-withdrawing SO2Me group also increases polarity and TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R22",
+      "edit_op": "+NMe2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding neutral NMe2 at ortho introduces one nitrogen H-bond acceptor, increasing NumHAcceptors by one. Resonance donation into the aromatic ring reduces nitrogen basicity relative to an aliphatic tertiary amine, while ortho steric crowding can weaken this conjugation.",
+      "confidence": 4
+    },
+    {
+      "id": "R23",
+      "edit_op": "+morpholin-4-yl@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding neutral morpholin-4-yl at para introduces an ether oxygen and a tertiary amine nitrogen, increasing NumHAcceptors by two. These heteroatoms increase polarity and TPSA, while conjugation of the nitrogen with the aromatic ring reduces its basicity.",
+      "confidence": 5
+    },
+    {
+      "id": "R24",
+      "edit_op": "replace: cyclobutane → oxetane",
+      "smarts_trigger": [
+        "C1CCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cyclobutane with oxetane exchanges a ring methylene for an ether oxygen, increasing NumHAcceptors from zero to one. The oxetane oxygen increases polarity and TPSA while retaining a compact four-membered ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R25",
+      "edit_op": "replace: cyclopentane → 1,3-dioxolane",
+      "smarts_trigger": [
+        "C1CCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cyclopentane with 1,3-dioxolane introduces two ether oxygen H-bond acceptors into the five-membered ring, increasing NumHAcceptors by two. These oxygens increase polarity and TPSA relative to the all-carbon ring.",
+      "confidence": 3
+    },
+    {
+      "id": "R26",
+      "edit_op": "replace: cyclohexane → thiomorpholine",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cyclohexane with neutral thiomorpholine introduces a basic amine nitrogen and a polarizable thioether sulfur, both H-bond acceptors, increasing NumHAcceptors by two. The nitrogen also adds a protonation site and increases polarity relative to cyclohexane.",
+      "confidence": 3
+    },
+    {
+      "id": "R27",
+      "edit_op": "replace: cycloheptane → 1,4-diazepane",
+      "smarts_trigger": [
+        "C1CCCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cycloheptane with neutral 1,4-diazepane introduces two basic amine nitrogens in place of ring carbons, increasing NumHAcceptors by two. These nitrogens increase polarity and provide protonation sites, making acceptor availability dependent on protonation state.",
+      "confidence": 3
+    },
+    {
+      "id": "R28",
+      "edit_op": "ring_fusion: furan",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusing a furan ring onto the phenyl scaffold introduces one oxygen H-bond acceptor, increasing NumHAcceptors by one. Although one oxygen lone pair participates in aromaticity, another remains available for H-bond acceptance, and the fusion increases scaffold rigidity.",
+      "confidence": 4
+    },
+    {
+      "id": "R29",
+      "edit_op": "replace: 1,4-dioxane → tetrahydropyran",
+      "smarts_trigger": [
+        "O1CCOCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing 1,4-dioxane with tetrahydropyran removes one ether oxygen by exchanging it for a methylene, decreasing NumHAcceptors from two to one. This reduces TPSA and polarity while retaining a six-membered saturated ring.",
+      "confidence": 3
+    },
+    {
+      "id": "R30",
+      "edit_op": "replace: benzofuran → indole",
+      "smarts_trigger": [
+        "c1ccc2occc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing benzofuran with indole exchanges an accepting furan oxygen for a pyrrolic NH whose lone pair is required for aromaticity, decreasing NumHAcceptors from one to zero. The indole NH instead provides an H-bond donor.",
+      "confidence": 5
+    },
+    {
+      "id": "R31",
+      "edit_op": "transform: CN → CH3",
+      "smarts_trigger": [
+        "[CX2]#[NX1]",
+        "CN"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CN, interpreted as a nitrile, to CH3 removes the nitrile nitrogen H-bond acceptor, decreasing NumHAcceptors by one. The CH3 product lacks an accepting lone pair and removes the strongly polar, electron-withdrawing nitrile functionality.",
+      "confidence": 3
+    },
+    {
+      "id": "R32",
+      "edit_op": "transform: NO2 → NH2",
+      "smarts_trigger": [
+        "[N+](=O)[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting NO2 to neutral NH2 replaces two nitro oxygen H-bond acceptors with one amine nitrogen acceptor, decreasing NumHAcceptors by one. This changes a strongly electron-withdrawing group into a basic, H-bond-donating group that can donate electron density by resonance when attached to an aryl ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R33",
+      "edit_op": "transform: SO2CH3 → SCH3",
+      "smarts_trigger": [
+        "[SX4](=[OX1])(=[OX1])[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting SO2CH3 to SCH3 removes two sulfone oxygen acceptors and introduces one thioether sulfur acceptor, decreasing NumHAcceptors from two to one. The SCH3 group has lower TPSA and weaker electron withdrawal than SO2CH3.",
+      "confidence": 4
+    },
+    {
+      "id": "R34",
+      "edit_op": "transform: CO2CH3 → CONH2",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[OX2][CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CO2CH3 to CONH2 replaces an ester with a primary amide, decreasing NumHAcceptors from two to one because the amide nitrogen lone pair is delocalized into the carbonyl and is not accepting. The CONH2 group retains the carbonyl oxygen acceptor and introduces NH H-bond donation.",
+      "confidence": 5
+    },
+    {
+      "id": "R35",
+      "edit_op": "transform: CH2OH → CH2F",
+      "smarts_trigger": [
+        "[CH2][OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2OH to CH2F removes the alcohol oxygen H-bond acceptor, decreasing NumHAcceptors by one because covalently bound fluorine is not counted as an H-bond acceptor. CH2F retains an inductively polarized bond but eliminates the alcohol's H-bond donation and oxygen-derived TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R36",
+      "edit_op": "transform: OCH3 → CH3",
+      "smarts_trigger": [
+        "[OX2][CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting OCH3 to CH3 removes an ether oxygen and its accepting lone pairs, decreasing NumHAcceptors by one. The CH3 group lowers TPSA and, on an aromatic scaffold, removes the strong resonance donation supplied by OCH3.",
+      "confidence": 5
+    },
+    {
+      "id": "R37",
+      "edit_op": "transform: N(CH3)2 → [NH+](CH3)2",
+      "smarts_trigger": [
+        "[NX3;H0;+0]([CH3])[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Protonating N(CH3)2 to [NH+](CH3)2 consumes the nitrogen lone pair in an N–H bond, decreasing NumHAcceptors by one. The resulting ammonium group has a positive charge and provides H-bond donation rather than acceptance.",
+      "confidence": 5
+    },
+    {
+      "id": "R38",
+      "edit_op": "+NO2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding NO2 at the ortho position introduces two oxygen H-bond acceptors, increasing NumHAcceptors by two. The strongly electron-withdrawing NO2 group also increases polarity and TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R39",
+      "edit_op": "+P(=O)(CH3)2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding P(=O)(CH3)2 at the para position introduces a phosphoryl oxygen H-bond acceptor, increasing NumHAcceptors by one. The polarized P=O bond increases polarity, while the CH3 groups add steric bulk without adding acceptors.",
+      "confidence": 3
+    },
+    {
+      "id": "R40",
+      "edit_op": "replace: pyrrole → oxazole",
+      "smarts_trigger": [
+        "[nH]1cccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing pyrrole with oxazole replaces a nonaccepting pyrrolic NH, whose lone pair participates in aromaticity, with a ring containing an accepting nitrogen and oxygen. These two oxazole heteroatoms increase NumHAcceptors from zero to two.",
+      "confidence": 4
+    },
+    {
+      "id": "R41",
+      "edit_op": "replace: indole → benzofuran",
+      "smarts_trigger": [
+        "c1ccc2[nH]ccc2c1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing indole with benzofuran exchanges the nonaccepting pyrrolic NH for an ether-like ring oxygen that accepts hydrogen bonds. This removes an H-bond donor and increases NumHAcceptors by one while retaining the rigid fused aromatic framework.",
+      "confidence": 4
+    },
+    {
+      "id": "R42",
+      "edit_op": "transform: CH2OH → C(=O)OCH3",
+      "smarts_trigger": [
+        "[CH2][OX2H1]"
+      ],
+      "direction": "increase",
+      "rationale": "Transforming CH2OH into C(=O)OCH3 replaces one alcohol oxygen acceptor with two ester oxygen acceptors, increasing NumHAcceptors by one. The C(=O)OCH3 group removes the alcohol H-bond donor and introduces a polarized carbonyl.",
+      "confidence": 4
+    },
+    {
+      "id": "R43",
+      "edit_op": "replace: 1,3,4-oxadiazole → oxazole",
+      "smarts_trigger": [
+        "o1cnnc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing 1,3,4-oxadiazole with oxazole removes one accepting ring nitrogen while retaining an accepting oxygen and nitrogen. This decreases NumHAcceptors from three to two and reduces the ring's heteroatom-derived TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R44",
+      "edit_op": "replace: thiazole → pyrrole",
+      "smarts_trigger": [
+        "s1cncc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing thiazole with pyrrole removes the accepting thiazole nitrogen and sulfur and introduces a pyrrolic NH whose lone pair participates in aromaticity rather than accepting hydrogen bonds. NumHAcceptors decreases from two to zero, while pyrrole adds an H-bond donor.",
+      "confidence": 3
+    },
+    {
+      "id": "R45",
+      "edit_op": "replace: 1,4-dioxane → cyclohexane",
+      "smarts_trigger": [
+        "O1CCOCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing 1,4-dioxane with cyclohexane exchanges both ether oxygens for methylene groups, eliminating two H-bond acceptors and decreasing NumHAcceptors by two. Removing these polar oxygens also lowers TPSA and increases lipophilicity.",
+      "confidence": 4
+    },
+    {
+      "id": "R46",
+      "edit_op": "replace: quinuclidine → bicyclo[2.2.2]octane",
+      "smarts_trigger": [
+        "C1CN2CCC1CC2"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing quinuclidine with bicyclo[2.2.2]octane exchanges the basic bridgehead tertiary nitrogen for carbon, removing its accepting lone pair and decreasing NumHAcceptors by one for the neutral starting structure. The bicyclo[2.2.2]octane product retains the rigid cage but lacks the nitrogen's basicity and polarity.",
+      "confidence": 3
+    },
+    {
+      "id": "R47",
+      "edit_op": "transform: C#N → CH3",
+      "smarts_trigger": [
+        "[CX2]#[NX1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming C#N into CH3 removes the nitrile nitrogen H-bond acceptor, decreasing NumHAcceptors by one. The CH3 product lacks the strongly polarized nitrile bond and has lower TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R48",
+      "edit_op": "transform: NO2 → NH2",
+      "smarts_trigger": [
+        "[N+X3](=[OX1])[O-]",
+        "[N+](=O)[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming NO2 into NH2 replaces two nitro oxygen acceptors with one neutral amine nitrogen acceptor, decreasing NumHAcceptors by one. The NH2 group adds H-bond donation and replaces the strongly electron-withdrawing NO2 group with a basic or resonance-donating amino group.",
+      "confidence": 5
+    },
+    {
+      "id": "R49",
+      "edit_op": "transform: OCH3 → CH3",
+      "smarts_trigger": [
+        "[OX2H0][CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming OCH3 into CH3 removes the ether oxygen and its accepting lone pairs, decreasing NumHAcceptors by one. The CH3 product has lower TPSA and lacks the ether oxygen's polar H-bonding interaction.",
+      "confidence": 4
+    },
+    {
+      "id": "R50",
+      "edit_op": "transform: N(CH3)2 → [NH+](CH3)2",
+      "smarts_trigger": [
+        "[NX3H0+0]([CH3])[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Protonating N(CH3)2 to [NH+](CH3)2 consumes the tertiary amine's accepting lone pair in an N–H bond, decreasing NumHAcceptors by one. The [NH+](CH3)2 group carries a positive charge and becomes an H-bond donor; its abundance depends on pKa and pH.",
+      "confidence": 5
+    },
+    {
+      "id": "R51",
+      "edit_op": "+OH@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OH at the ortho position introduces a phenolic oxygen with an available lone pair, increasing NumHAcceptors by one. The OH also increases polarity and adds an H-bond donor.",
+      "confidence": 5
+    },
+    {
+      "id": "R52",
+      "edit_op": "+NMe2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding neutral NMe2 at the para position introduces one nitrogen H-bond acceptor, increasing NumHAcceptors by one. Resonance donation of its lone pair into the aromatic ring lowers its basicity relative to an aliphatic tertiary amine without eliminating its acceptor assignment.",
+      "confidence": 5
+    },
+    {
+      "id": "R53",
+      "edit_op": "+CO2Me@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CO2Me at the meta position introduces an ester carbonyl oxygen and an alkoxy oxygen, increasing NumHAcceptors by two. These oxygen atoms also increase polarity, while the ester withdraws electron density inductively from the ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R54",
+      "edit_op": "+P(=O)(Me)2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding P(=O)(Me)2 at the para position introduces one strongly polarized phosphoryl oxygen that acts as an H-bond acceptor, increasing NumHAcceptors by one. The two Me groups add steric bulk but no additional acceptor sites.",
+      "confidence": 3
+    },
+    {
+      "id": "R55",
+      "edit_op": "replace: pyrrole → imidazole",
+      "smarts_trigger": [
+        "[nH]1cccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing pyrrole with imidazole introduces a pyridine-like ring nitrogen whose lone pair is outside the aromatic sextet, increasing NumHAcceptors by one in the neutral product. The pyrrole-like NH in imidazole remains a donor rather than an acceptor because its lone pair participates in aromaticity.",
+      "confidence": 4
+    },
+    {
+      "id": "R56",
+      "edit_op": "transform: CH2Br → CH2OH",
+      "smarts_trigger": [
+        "[CX4H2]-[Br]",
+        "[CH2]Br"
+      ],
+      "direction": "increase",
+      "rationale": "Converting CH2Br to CH2OH replaces a nonaccepting covalently bound Br with an alcohol oxygen, increasing NumHAcceptors by one. The CH2OH group also adds H-bond donation and greater polarity.",
+      "confidence": 5
+    },
+    {
+      "id": "R57",
+      "edit_op": "transform: CH2N(CH3)2 → CH2[NH+](CH3)2",
+      "smarts_trigger": [
+        "[CH2]-[NX3;+0]([CH3])-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2N(CH3)2 to CH2[NH+](CH3)2 protonates the tertiary amine, making its nitrogen lone pair unavailable for H-bond acceptance and decreasing NumHAcceptors by one. The resulting ammonium group has greater ionic polarity and gains H-bond donor character.",
+      "confidence": 5
+    },
+    {
+      "id": "R58",
+      "edit_op": "transform: CH2OH → CH2F",
+      "smarts_trigger": [
+        "[CH2]-[OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2OH to CH2F removes the alcohol oxygen acceptor and donor, decreasing NumHAcceptors by one. Although F strongly withdraws electron density inductively, carbon-bound fluorine is not counted as a conventional H-bond acceptor.",
+      "confidence": 5
+    },
+    {
+      "id": "R59",
+      "edit_op": "transform: CH(OCH3)2 → CHO",
+      "smarts_trigger": [
+        "[CX4H1]([OX2]-[CH3])-[OX2]-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH(OCH3)2 to CHO replaces two acetal ether oxygen acceptors with one aldehyde carbonyl oxygen acceptor, decreasing NumHAcceptors by one. The CHO group concentrates polarity in a single polarized C=O bond.",
+      "confidence": 5
+    },
+    {
+      "id": "R60",
+      "edit_op": "transform: NO2 → NH2",
+      "smarts_trigger": [
+        "[N+](=[OX1])-[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting NO2 to neutral NH2 replaces two nitro oxygen acceptors with one amine nitrogen acceptor, decreasing NumHAcceptors by one. The NH2 group additionally supplies H-bond donation, with its basicity governed by conjugation to the attached scaffold.",
+      "confidence": 5
+    },
+    {
+      "id": "R61",
+      "edit_op": "transform: OCH2CH3 → CH2CH2CH3",
+      "smarts_trigger": [
+        "[#6]-[OX2]-[CH2]-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing OCH2CH3 with CH2CH2CH3 exchanges an ether oxygen for a methylene group, decreasing NumHAcceptors by one. The CH2CH2CH3 chain lacks heteroatom lone pairs and reduces polarity relative to the ether.",
+      "confidence": 4
+    },
+    {
+      "id": "R62",
+      "edit_op": "replace: oxazole → thiophene",
+      "smarts_trigger": [
+        "o1cncc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing oxazole with thiophene exchanges two ring acceptors, oxygen and pyridine-like nitrogen, for one sulfur acceptor, decreasing NumHAcceptors by one under standard descriptor counting. Thiophene provides a more polarizable sulfur-containing ring with lower heteroatom-driven polarity.",
+      "confidence": 4
+    },
+    {
+      "id": "R63",
+      "edit_op": "replace: benzotriazole → indole",
+      "smarts_trigger": [
+        "c1ccc2[nH]nnc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing benzotriazole with indole removes two acceptor ring nitrogens, decreasing NumHAcceptors by two in the neutral structures. The remaining indole NH is nonaccepting because its lone pair participates in aromaticity, while the reduced nitrogen content lowers polarity.",
+      "confidence": 3
+    },
+    {
+      "id": "R64",
+      "edit_op": "transform: CH2OOCH3 → CH2OCH3",
+      "smarts_trigger": [
+        "[CH2]-[OX2]-[OX2]-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2OOCH3 to CH2OCH3 removes one peroxide oxygen and retains one ether oxygen, decreasing NumHAcceptors by one under standard descriptor counting. The CH2OCH3 product has fewer oxygen lone-pair sites and lower oxygen-derived polar surface area.",
+      "confidence": 2
+    },
+    {
+      "id": "R65",
+      "edit_op": "transform: N(CH3)OCH3 → NHCH3",
+      "smarts_trigger": [
+        "[NX3H0;+0]([CH3])-[OX2]-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting N(CH3)OCH3 to neutral NHCH3 removes the methoxy oxygen acceptor while retaining the amine nitrogen acceptor, decreasing NumHAcceptors by one for an amine-like nitrogen. The NHCH3 product gains H-bond donor character, and removal of the inductively withdrawing N–O substituent increases nitrogen basicity.",
+      "confidence": 3
+    },
+    {
+      "id": "R66",
+      "edit_op": "+CN@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CN at the para position introduces an electron-withdrawing nitrile whose nitrogen is a hydrogen-bond acceptor, increasing NumHAcceptors by one.",
+      "confidence": 5
+    },
+    {
+      "id": "R67",
+      "edit_op": "+NO2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding NO2 at the meta position introduces two oxygen hydrogen-bond acceptors and increases polarity through the strongly electron-withdrawing nitro group, increasing NumHAcceptors by two.",
+      "confidence": 4
+    },
+    {
+      "id": "R68",
+      "edit_op": "+C(=O)CH3@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C(=O)CH3 at the ortho position introduces a polar ketone carbonyl whose oxygen is a hydrogen-bond acceptor, increasing NumHAcceptors by one despite the added local steric bulk.",
+      "confidence": 4
+    },
+    {
+      "id": "R69",
+      "edit_op": "+N(CH3)2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding neutral N(CH3)2 at the meta position introduces a tertiary amine nitrogen with a hydrogen-bond-accepting lone pair, increasing NumHAcceptors by one. Resonance donation into the aryl ring reduces its basicity relative to an aliphatic tertiary amine but does not eliminate its acceptor classification.",
+      "confidence": 4
+    },
+    {
+      "id": "R70",
+      "edit_op": "replace: benzene → pyridine",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing benzene with pyridine exchanges an aromatic CH for a ring nitrogen whose lone pair lies outside the aromatic π system. This introduces one hydrogen-bond acceptor and increases ring polarity, raising NumHAcceptors by one.",
+      "confidence": 5
+    },
+    {
+      "id": "R71",
+      "edit_op": "replace: naphthalene → quinazoline",
+      "smarts_trigger": [
+        "c1ccc2ccccc2c1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing naphthalene with quinazoline introduces two pyridine-like ring nitrogens while retaining a rigid fused aromatic framework. Both nitrogens provide hydrogen-bond-accepting lone pairs, increasing NumHAcceptors by two and increasing polarity.",
+      "confidence": 4
+    },
+    {
+      "id": "R72",
+      "edit_op": "replace: cyclobutane → azetidine",
+      "smarts_trigger": [
+        "C1CCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cyclobutane with neutral azetidine exchanges a ring carbon for a basic amine nitrogen, introducing one hydrogen-bond-accepting lone pair and increasing NumHAcceptors by one. The effect is context-dependent on protonation because protonated azetidine is not an acceptor.",
+      "confidence": 5
+    },
+    {
+      "id": "R73",
+      "edit_op": "replace: pyridine → benzene",
+      "smarts_trigger": [
+        "n1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing pyridine with benzene exchanges the hydrogen-bond-accepting ring nitrogen for CH, removing its available lone pair. This lowers ring polarity and decreases NumHAcceptors by one.",
+      "confidence": 5
+    },
+    {
+      "id": "R74",
+      "edit_op": "replace: quinoxaline → naphthalene",
+      "smarts_trigger": [
+        "c1ccc2nccnc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing quinoxaline with naphthalene exchanges two pyridine-like ring nitrogens for CH groups while retaining the fused aromatic framework. Removing these two hydrogen-bond acceptors reduces polarity and decreases NumHAcceptors by two.",
+      "confidence": 3
+    },
+    {
+      "id": "R75",
+      "edit_op": "replace: 1,3,5-triazine → pyrimidine",
+      "smarts_trigger": [
+        "n1cncnc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing 1,3,5-triazine with pyrimidine exchanges one aromatic nitrogen for CH, leaving two hydrogen-bond-accepting ring nitrogens instead of three. This reduces the number of available nitrogen lone pairs and decreases NumHAcceptors by one.",
+      "confidence": 4
+    },
+    {
+      "id": "R76",
+      "edit_op": "replace: thiazole → thiophene",
+      "smarts_trigger": [
+        "s1cncc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing thiazole with thiophene exchanges the pyridine-like ring nitrogen for CH while retaining the sulfur-containing aromatic ring. Loss of the nitrogen hydrogen-bond acceptor decreases NumHAcceptors by one and reduces ring polarity.",
+      "confidence": 4
+    },
+    {
+      "id": "R77",
+      "edit_op": "transform: C≡N → CH3",
+      "smarts_trigger": [
+        "[CX2]#[NX1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming C≡N into CH3 replaces a polar, electron-withdrawing nitrile with a nonaccepting methyl group. Removal of the nitrile nitrogen decreases NumHAcceptors by one.",
+      "confidence": 4
+    },
+    {
+      "id": "R78",
+      "edit_op": "transform: NO2 → NH2",
+      "smarts_trigger": [
+        "[N+](=[O])[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming NO2 into neutral NH2 replaces two nitro oxygen hydrogen-bond acceptors with one amine nitrogen acceptor, decreasing NumHAcceptors by one. The NH2 product also introduces hydrogen-bond donation and is more basic than the NO2 precursor.",
+      "confidence": 5
+    },
+    {
+      "id": "R79",
+      "edit_op": "transform: N(CH3)2 → [NH(CH3)2]+",
+      "smarts_trigger": [
+        "[NX3;H0;+0]([CH3])[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Protonating N(CH3)2 to form [NH(CH3)2]+ consumes the nitrogen lone pair in an N–H bond, eliminating its hydrogen-bond-acceptor capacity. The positively charged ammonium product therefore decreases NumHAcceptors by one and introduces hydrogen-bond donation.",
+      "confidence": 5
+    },
+    {
+      "id": "R80",
+      "edit_op": "+N(CH3)2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding N(CH3)2 at para introduces a tertiary aniline nitrogen with one H-bond-accepting lone pair, increasing NumHAcceptors by one in the neutral product. Resonance donation into the phenyl ring lowers its basicity relative to an aliphatic tertiary amine but does not eliminate its acceptor classification.",
+      "confidence": 5
+    },
+    {
+      "id": "R81",
+      "edit_op": "+SCH3@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding SCH3 at meta introduces a thioether sulfur whose polarizable lone pairs provide one H-bond acceptor. This adds one to NumHAcceptors relative to the unsubstituted phenyl ring.",
+      "confidence": 4
+    },
+    {
+      "id": "R82",
+      "edit_op": "+OC(=O)CH3@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OC(=O)CH3 at ortho introduces an acetate ester with two H-bond acceptors, the carbonyl oxygen and the singly bonded ester oxygen. The added oxygen atoms increase polarity and NumHAcceptors by two; ortho steric crowding affects accessibility rather than the formal acceptor count.",
+      "confidence": 4
+    },
+    {
+      "id": "R83",
+      "edit_op": "replace: thiophene → thiazole",
+      "smarts_trigger": [
+        "s1cccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing thiophene with thiazole introduces a pyridine-like ring nitrogen whose lone pair lies outside the aromatic π system and accepts hydrogen bonds. The sulfur acceptor is retained, so NumHAcceptors increases from one to two while the ring becomes more electron-deficient.",
+      "confidence": 5
+    },
+    {
+      "id": "R84",
+      "edit_op": "replace: furan → 1,3,4-oxadiazole",
+      "smarts_trigger": [
+        "o1cccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing furan with 1,3,4-oxadiazole retains the ring oxygen and introduces two pyridine-like nitrogen acceptors, increasing NumHAcceptors from one to three. The additional nitrogens increase polarity and make the aromatic ring more electron-deficient.",
+      "confidence": 5
+    },
+    {
+      "id": "R85",
+      "edit_op": "transform: NO2 → NH2",
+      "smarts_trigger": [
+        "[N+](=[OX1])[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming NO2 into NH2 replaces two nitro oxygen acceptors with one neutral amine nitrogen acceptor, decreasing NumHAcceptors by one. The NH2 product also introduces H-bond donation and changes the substituent from strongly electron-withdrawing to electron-donating when attached to an aromatic ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R86",
+      "edit_op": "transform: CH2OCH3 → CH2CH3",
+      "smarts_trigger": [
+        "[CH2][OX2][CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming CH2OCH3 into CH2CH3 removes the ether oxygen and its H-bond-accepting lone pairs, decreasing NumHAcceptors by one. The CH2CH3 product has lower polarity because it contains only carbon and hydrogen.",
+      "confidence": 4
+    },
+    {
+      "id": "R87",
+      "edit_op": "transform: CH(OH)CH3 → CH=CH2",
+      "smarts_trigger": [
+        "[CH]([OX2H1])[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming CH(OH)CH3 into CH=CH2 removes the alcohol oxygen, decreasing NumHAcceptors by one and eliminating an H-bond donor. The CH=CH2 product has lower polarity and greater local rigidity from its carbon–carbon double bond.",
+      "confidence": 4
+    },
+    {
+      "id": "R88",
+      "edit_op": "transform: CH2NH2 → CH3",
+      "smarts_trigger": [
+        "[CH2][NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming CH2NH2 into CH3 removes the neutral primary amine nitrogen and its accepting lone pair, decreasing NumHAcceptors by one. The CH3 product also eliminates the basic, protonatable site and reduces polarity.",
+      "confidence": 4
+    },
+    {
+      "id": "R89",
+      "edit_op": "replace: 1H-1,2,4-triazole → pyrrole",
+      "smarts_trigger": [
+        "[nH]1ncnc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing 1H-1,2,4-triazole with pyrrole removes two pyridine-like nitrogen acceptors, decreasing NumHAcceptors from two to zero. The pyrrole nitrogen lone pair participates in aromaticity and is therefore not an H-bond acceptor.",
+      "confidence": 3
+    },
+    {
+      "id": "R90",
+      "edit_op": "transform: NH(OH) → NH2",
+      "smarts_trigger": [
+        "[NX3H1][OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming NH(OH) into NH2 removes the N-bound hydroxyl oxygen and its H-bond-acceptor contribution while retaining the neutral amine nitrogen acceptor, decreasing NumHAcceptors by one. Removing the electronegative oxygen also reduces polarity and increases the availability of the nitrogen lone pair.",
+      "confidence": 3
+    },
+    {
+      "id": "R91",
+      "edit_op": "transform: OOH → OH",
+      "smarts_trigger": [
+        "[OX2H0][OX2H1]",
+        "CCCCC(=O)C1=C(O)C2=C(O)C=C(O)C(O)=C2C(O)=C1O"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming OOH into OH removes one peroxide oxygen, replacing two oxygen acceptor sites with one hydroxyl oxygen acceptor and decreasing NumHAcceptors by one. The OH product retains H-bond donation but has lower oxygen-derived polarity.",
+      "confidence": 2
+    },
+    {
+      "id": "R92",
+      "edit_op": "+C(=O)NH2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C(=O)NH2 at the para position introduces one carbonyl-oxygen H-bond acceptor and increases polarity/TPSA, increasing NumHAcceptors by one. The amide nitrogen is not an acceptor because its lone pair is delocalized into the carbonyl.",
+      "confidence": 5
+    },
+    {
+      "id": "R93",
+      "edit_op": "replace: furan → oxazole",
+      "smarts_trigger": [
+        "o1cccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing furan with oxazole retains the ring-oxygen acceptor and introduces a pyridine-like nitrogen whose lone pair lies outside the aromatic π system. This adds one H-bond acceptor and increases NumHAcceptors from one to two within the ring.",
+      "confidence": 4
+    },
+    {
+      "id": "R94",
+      "edit_op": "transform: CH2CH3 → CH2OCH3",
+      "smarts_trigger": [
+        "[CH2][CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Transforming CH2CH3 into CH2OCH3 inserts an ether oxygen with available lone pairs into an otherwise nonaccepting alkyl group. The CH2OCH3 group increases polarity/TPSA and adds one to NumHAcceptors.",
+      "confidence": 5
+    },
+    {
+      "id": "R95",
+      "edit_op": "ring_fusion: oxazole",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusing an oxazole ring onto phenyl adds a ring-oxygen acceptor and a pyridine-like nitrogen acceptor, increasing NumHAcceptors by two. The fused oxazole also increases rigidity and polarity/TPSA relative to the original phenyl ring.",
+      "confidence": 4
+    },
+    {
+      "id": "R96",
+      "edit_op": "replace: isoxazole → pyrrole",
+      "smarts_trigger": [
+        "o1nccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing isoxazole with pyrrole removes the ring oxygen and replaces its pyridine-like nitrogen environment with a pyrrolic nitrogen whose lone pair sustains aromaticity and is not an H-bond acceptor. Consequently, the ring contribution to NumHAcceptors decreases from two to zero.",
+      "confidence": 3
+    },
+    {
+      "id": "R97",
+      "edit_op": "replace: 1,3,4-oxadiazole → furan",
+      "smarts_trigger": [
+        "o1cnnc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing 1,3,4-oxadiazole with furan removes two pyridine-like nitrogen acceptors while retaining one ring-oxygen acceptor. This reduces the ring contribution to NumHAcceptors from three to one and lowers polarity/TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R98",
+      "edit_op": "replace: benzothiazole → benzothiophene",
+      "smarts_trigger": [
+        "c1ccc2scnc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing benzothiazole with benzothiophene exchanges the pyridine-like ring nitrogen for CH, removing its available lone-pair H-bond acceptor while retaining the aromatic sulfur. This lowers polarity/TPSA and decreases NumHAcceptors by one.",
+      "confidence": 4
+    },
+    {
+      "id": "R99",
+      "edit_op": "transform: CH(OCH3)2 → CH2OCH3",
+      "smarts_trigger": [
+        "[CH]([OX2][CH3])[OX2][CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming CH(OCH3)2 into CH2OCH3 removes one methoxy oxygen, leaving a single ether-oxygen H-bond acceptor. This decreases NumHAcceptors by one and reduces polarity/TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R100",
+      "edit_op": "transform: OCH2CH2OH → OCH2CH3",
+      "smarts_trigger": [
+        "[OX2H0][CH2][CH2][OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming OCH2CH2OH into OCH2CH3 removes the terminal hydroxyl oxygen while retaining the ether oxygen. Removing this alcohol H-bond acceptor decreases NumHAcceptors by one, also eliminating an H-bond donor and lowering polarity/TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R101",
+      "edit_op": "transform: CH2OOCH3 → CH2OCH3",
+      "smarts_trigger": [
+        "[CH2][OX2][OX2][CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming CH2OOCH3 into CH2OCH3 replaces a peroxide linkage containing two oxygen acceptors with an ether containing one oxygen acceptor. Removing one oxygen decreases NumHAcceptors by one and lowers polarity/TPSA.",
+      "confidence": 2
+    },
+    {
+      "id": "R102",
+      "edit_op": "+C(=O)NH2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C(=O)NH2 at the ortho position introduces one carbonyl oxygen H-bond acceptor and increases polarity/TPSA, increasing NumHAcceptors by one. The C(=O)NH2 nitrogen is not an acceptor because its lone pair is delocalized into the carbonyl.",
+      "confidence": 5
+    },
+    {
+      "id": "R103",
+      "edit_op": "+C(=O)CH3@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C(=O)CH3 at the para position introduces a ketone oxygen with available lone pairs for H-bond acceptance, increasing NumHAcceptors by one. The electron-withdrawing carbonyl also increases molecular polarity relative to the unsubstituted phenyl ring.",
+      "confidence": 4
+    },
+    {
+      "id": "R104",
+      "edit_op": "transform: CH2F → CHO",
+      "smarts_trigger": [
+        "[CH2]-F"
+      ],
+      "direction": "increase",
+      "rationale": "The CH2F → CHO transformation introduces an aldehyde carbonyl oxygen that is an H-bond acceptor, whereas carbon-bound fluorine in CH2F is not counted as an acceptor. The polar CHO carbonyl therefore increases NumHAcceptors by one.",
+      "confidence": 2
+    },
+    {
+      "id": "R105",
+      "edit_op": "transform: CH3 → C(=O)OCH2CH3",
+      "smarts_trigger": [
+        "[CH3]-[#6]",
+        "[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing CH3 with C(=O)OCH2CH3 introduces an ester containing two oxygen H-bond acceptors, increasing NumHAcceptors by two. The carbonyl and alkoxy oxygens also increase polarity/TPSA relative to the nonpolar CH3 group.",
+      "confidence": 4
+    },
+    {
+      "id": "R106",
+      "edit_op": "replace: pyridazine → pyrrole",
+      "smarts_trigger": [
+        "n1ncccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing pyridazine with pyrrole removes two pyridine-like nitrogen acceptors and introduces a pyrrole nitrogen whose lone pair participates in aromaticity and is not an H-bond acceptor. This ring contraction and change in lone-pair electronic structure decrease NumHAcceptors by two.",
+      "confidence": 2
+    },
+    {
+      "id": "R107",
+      "edit_op": "replace: purine → indole",
+      "smarts_trigger": [
+        "c1ncnc2[nH]cnc12"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing purine with indole removes the three pyridine-like nitrogen H-bond acceptors of purine, while the indole nitrogen remains nonaccepting because its lone pair participates in aromaticity. This fused-ring replacement decreases NumHAcceptors by three and reduces nitrogen-derived polarity/TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R108",
+      "edit_op": "transform: N=C=O → NH2",
+      "smarts_trigger": [
+        "N=C=O"
+      ],
+      "direction": "decrease",
+      "rationale": "The N=C=O → NH2 transformation removes the carbonyl oxygen and replaces the isocyanate electronic system with a more basic amine, supporting a decrease in NumHAcceptors under counting schemes that count both isocyanate heteroatoms. The numerical effect is context-dependent on the acceptor definition and NH2 protonation state; protonated NH2 is nonaccepting.",
+      "confidence": 3
+    },
+    {
+      "id": "R109",
+      "edit_op": "transform: CH2OH → CH3",
+      "smarts_trigger": [
+        "[CH2]-[O;H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "The CH2OH → CH3 transformation removes the alcohol oxygen H-bond acceptor and replaces it with a nonaccepting hydrocarbon group, decreasing NumHAcceptors by one. The CH3 product also has lower polarity/TPSA and no alcohol H-bond donor.",
+      "confidence": 4
+    },
+    {
+      "id": "R110",
+      "edit_op": "transform: C#N → CH3",
+      "smarts_trigger": [
+        "C#N"
+      ],
+      "direction": "decrease",
+      "rationale": "The C#N → CH3 transformation removes the nitrile nitrogen H-bond acceptor and introduces a nonaccepting methyl group, decreasing NumHAcceptors by one. Replacing the strongly polarized C#N group with CH3 also reduces polarity/TPSA and removes its electron-withdrawing inductive effect.",
+      "confidence": 4
+    },
+    {
+      "id": "R111",
+      "edit_op": "+P(=O)(CH3)2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding P(=O)(CH3)2 at the ortho position introduces a strongly polarized phosphine oxide P=O oxygen that acts as an H-bond acceptor. This adds one acceptor and increases NumHAcceptors; the CH3 groups do not contribute acceptor sites.",
+      "confidence": 3
+    },
+    {
+      "id": "R112",
+      "edit_op": "replace: imidazole → 1,3,5-triazine",
+      "smarts_trigger": [
+        "c1ncc[nH]1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing imidazole with 1,3,5-triazine exchanges one pyridine-like acceptor nitrogen and one nonaccepting pyrrolic NH for three pyridine-like acceptor nitrogens. The electron-poor 1,3,5-triazine ring is less basic, but its three available nitrogen lone pairs increase NumHAcceptors from one to three.",
+      "confidence": 3
+    },
+    {
+      "id": "R113",
+      "edit_op": "replace: quinoline → naphthalene",
+      "smarts_trigger": [
+        "c1ccc2ncccc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing quinoline with naphthalene removes the pyridine-like ring nitrogen and its H-bond-accepting lone pair, replacing it with an aromatic CH. Naphthalene retains the fused aromatic framework but has no heteroatom acceptors, decreasing NumHAcceptors by one and reducing polarity.",
+      "confidence": 3
+    },
+    {
+      "id": "R114",
+      "edit_op": "replace: purine → indazole",
+      "smarts_trigger": [
+        "c1ncnc2[nH]cnc12"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing purine with indazole reduces the number of pyridine-like ring nitrogen acceptors from three to one, while the pyrrolic NH remains nonaccepting because its lone pair participates in aromaticity. This lowers nitrogen-derived polarity and decreases NumHAcceptors by two.",
+      "confidence": 3
+    },
+    {
+      "id": "R115",
+      "edit_op": "transform: N(CH3)2 → [N+](CH3)3",
+      "smarts_trigger": [
+        "[NX3;H0;+0]([CH3])[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting N(CH3)2 to [N+](CH3)3 by methylation consumes the tertiary amine lone pair to form a fourth N–C bond and creates a permanently charged quaternary ammonium center. Despite increasing ionic polarity, [N+](CH3)3 cannot accept an H-bond, so NumHAcceptors decreases by one.",
+      "confidence": 5
+    },
+    {
+      "id": "R116",
+      "edit_op": "transform: CH2OOH → CH2OH",
+      "smarts_trigger": [
+        "[CH2][OX2][OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2OOH to CH2OH removes one oxygen from the hydroperoxide group, leaving a single alcohol oxygen as an H-bond acceptor. This reduces oxygen-derived polarity and decreases NumHAcceptors from two to one while retaining an OH donor.",
+      "confidence": 2
+    },
+    {
+      "id": "R117",
+      "edit_op": "+OC(=O)NH2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OC(=O)NH2 at the ortho position introduces a carbamate with two oxygen H-bond acceptors, increasing NumHAcceptors and polar surface area. The NH2 nitrogen is not an acceptor because its lone pair is delocalized into the carbonyl.",
+      "confidence": 4
+    },
+    {
+      "id": "R118",
+      "edit_op": "+P(=O)(OMe)2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding P(=O)(OMe)2 at the para position introduces a phosphoryl oxygen and two OMe oxygens that serve as H-bond acceptors. These additional polar oxygen sites increase NumHAcceptors relative to the unsubstituted phenyl ring.",
+      "confidence": 3
+    },
+    {
+      "id": "R119",
+      "edit_op": "transform: CH3 → CHO",
+      "smarts_trigger": [
+        "[CX4H3]-[#6]",
+        "[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting CH3 to CHO introduces an aldehyde carbonyl oxygen with an available lone pair for H-bond acceptance. This increases NumHAcceptors by one and adds a polar, electron-withdrawing carbonyl.",
+      "confidence": 4
+    },
+    {
+      "id": "R120",
+      "edit_op": "transform: CH2CH2 → CH(OH)CH(OH)",
+      "smarts_trigger": [
+        "[CX4H2]-[CX4H2]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting CH2CH2 to CH(OH)CH(OH) introduces two alcohol oxygens, each providing an H-bond acceptor site. The vicinal diol therefore increases NumHAcceptors by two while also adding H-bond donors and polar surface area.",
+      "confidence": 3
+    },
+    {
+      "id": "R121",
+      "edit_op": "transform: SCH3 → S(=O)(=O)CH3",
+      "smarts_trigger": [
+        "[#6]-[SX2]-[CX4H3]",
+        "*SC"
+      ],
+      "direction": "increase",
+      "rationale": "Oxidizing SCH3 to S(=O)(=O)CH3 replaces one thioether sulfur acceptor with two sulfone oxygen acceptors, increasing NumHAcceptors by one under standard counting conventions. The two strongly polar S–O bonds also increase polar surface area.",
+      "confidence": 5
+    },
+    {
+      "id": "R122",
+      "edit_op": "transform: P(CH3)2 → P(=O)(CH3)2",
+      "smarts_trigger": [
+        "[#6]-[PX3]([CX4H3])[CX4H3]",
+        "*P(C)C"
+      ],
+      "direction": "increase",
+      "rationale": "Oxidizing P(CH3)2 to P(=O)(CH3)2 introduces a strongly polar phosphoryl oxygen that is an H-bond acceptor, increasing NumHAcceptors in descriptor schemes that exclude phosphine phosphorus. The net count is context-dependent because schemes counting the original phosphorus lone pair as an acceptor instead give no change.",
+      "confidence": 2
+    },
+    {
+      "id": "R123",
+      "edit_op": "transform: N=N → CH=CH",
+      "smarts_trigger": [
+        "[#6]-[NX2]=[NX2]-[#6]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing N=N with CH=CH removes the two azo nitrogen H-bond acceptor sites and introduces no new heteroatom acceptors. The resulting CH=CH linkage therefore decreases NumHAcceptors and reduces heteroatom-derived polarity.",
+      "confidence": 2
+    },
+    {
+      "id": "R124",
+      "edit_op": "transform: C(=O)OC(=O) → C(=O)CH2C(=O)",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[OX2][CX3](=[OX1])"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing C(=O)OC(=O) with C(=O)CH2C(=O) removes the bridging oxygen acceptor while retaining both carbonyl oxygen acceptors. For the depicted diketo form, NumHAcceptors decreases by one because CH2 cannot accept a hydrogen bond.",
+      "confidence": 1
+    },
+    {
+      "id": "R125",
+      "edit_op": "transform: N=C=O → NHCHO",
+      "smarts_trigger": [
+        "[NX2]=[CX2]=[OX1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting N=C=O to NHCHO retains a carbonyl oxygen acceptor but makes the nitrogen amide-like, with its lone pair delocalized into the carbonyl and unavailable for H-bond acceptance. The decrease in NumHAcceptors is context-dependent: it occurs in counting schemes that recognize the starting isocyanate nitrogen as an acceptor.",
+      "confidence": 2
+    },
+    {
+      "id": "R126",
+      "edit_op": "transform: C(=O)C(=O) → CH=CH",
+      "smarts_trigger": [
+        "[CX3](=[OX1])-[CX3](=[OX1])"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing C(=O)C(=O) with CH=CH removes both carbonyl oxygen H-bond acceptors and introduces no replacement acceptor sites. NumHAcceptors therefore decreases by two, alongside loss of the two polar carbonyl groups.",
+      "confidence": 1
+    },
+    {
+      "id": "R127",
+      "edit_op": "+SMe@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding SMe at the para position introduces a thioether sulfur whose polarizable lone pairs provide one additional H-bond acceptor, increasing NumHAcceptors by one.",
+      "confidence": 4
+    },
+    {
+      "id": "R128",
+      "edit_op": "+OCF3@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OCF3 at the para position introduces one ether oxygen H-bond acceptor, increasing NumHAcceptors by one. The CF3 group's inductive withdrawal weakens oxygen basicity, but neither removes its acceptor classification nor makes the fluorines additional acceptors.",
+      "confidence": 4
+    },
+    {
+      "id": "R129",
+      "edit_op": "replace: imidazole → 1,2,4-triazole",
+      "smarts_trigger": [
+        "[nH]1ccnc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing imidazole with 1,2,4-triazole adds a pyridine-like ring nitrogen, increasing NumHAcceptors from one to two in the neutral NH forms. The additional nitrogen increases ring polarity and withdraws electron density, reducing basicity while retaining the two acceptor sites.",
+      "confidence": 5
+    },
+    {
+      "id": "R130",
+      "edit_op": "transform: CH2CH3 → C(=O)CH3",
+      "smarts_trigger": [
+        "[CH2][CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting CH2CH3 to C(=O)CH3 introduces a ketone carbonyl oxygen, adding one H-bond acceptor and increasing NumHAcceptors by one. The polarized C=O bond also increases local polarity relative to the ethyl group.",
+      "confidence": 5
+    },
+    {
+      "id": "R131",
+      "edit_op": "transform: CH2CH2F → CH2C#N",
+      "smarts_trigger": [
+        "[CH2][CH2]F"
+      ],
+      "direction": "increase",
+      "rationale": "Converting CH2CH2F to CH2C#N replaces a nonaccepting carbon-bound fluorine with a nitrile nitrogen H-bond acceptor, increasing NumHAcceptors by one. The strongly polarized C#N bond introduces a directional acceptor despite the nitrile nitrogen's low basicity.",
+      "confidence": 4
+    },
+    {
+      "id": "R132",
+      "edit_op": "transform: CH2CH2CH3 → CH2OCH2CH3",
+      "smarts_trigger": [
+        "[CH2][CH2][CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting CH2CH2CH3 to CH2OCH2CH3 introduces an ether oxygen whose lone pairs supply one H-bond acceptor, increasing NumHAcceptors by one. This oxygen also increases polarity relative to the hydrocarbon chain.",
+      "confidence": 5
+    },
+    {
+      "id": "R133",
+      "edit_op": "replace: quinoxaline → quinoline",
+      "smarts_trigger": [
+        "c1ccc2nccnc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing quinoxaline with quinoline removes one pyridine-like ring nitrogen, decreasing NumHAcceptors from two to one while retaining the fused aromatic scaffold. Removing that electron-withdrawing nitrogen reduces ring polarity and increases the basicity of the remaining nitrogen.",
+      "confidence": 4
+    },
+    {
+      "id": "R134",
+      "edit_op": "replace: azetidine → cyclobutane",
+      "smarts_trigger": [
+        "[NH]1[CH2][CH2][CH2]1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing azetidine with cyclobutane substitutes a ring carbon for the basic amine nitrogen, removing its lone-pair H-bond acceptor and decreasing NumHAcceptors by one for neutral azetidine. Cyclobutane retains the four-membered ring but eliminates the nitrogen-associated basicity and H-bonding.",
+      "confidence": 4
+    },
+    {
+      "id": "R135",
+      "edit_op": "replace: thiolane → cyclopentane",
+      "smarts_trigger": [
+        "S1CCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing thiolane with cyclopentane substitutes a methylene for the polarizable thioether sulfur, removing one H-bond acceptor and decreasing NumHAcceptors by one. The five-membered carbocycle lacks the sulfur lone pairs responsible for thiolane's acceptor character.",
+      "confidence": 3
+    },
+    {
+      "id": "R136",
+      "edit_op": "replace: pyridine → cyclohexane",
+      "smarts_trigger": [
+        "n1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing pyridine with cyclohexane removes the pyridine nitrogen H-bond acceptor, decreasing NumHAcceptors by one and eliminating its basicity. The edit also replaces a planar aromatic ring with a nonpolar, nonplanar saturated ring.",
+      "confidence": 4
+    },
+    {
+      "id": "R137",
+      "edit_op": "transform: OOCH3 → OCH3",
+      "smarts_trigger": [
+        "[O;X2][O;X2][CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting OOCH3 to OCH3 removes one peroxide oxygen while retaining the methoxy ether oxygen, decreasing NumHAcceptors from two to one for the indicated neutral linkage. Removing an oxygen also reduces the number of polar H-bonding sites.",
+      "confidence": 2
+    },
+    {
+      "id": "R138",
+      "edit_op": "transform: CH2N(CH3)CH2CH3 → CH2CH(CH3)CH2CH3",
+      "smarts_trigger": [
+        "[CH2][N;X3]([CH3])[CH2][CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2N(CH3)CH2CH3 to CH2CH(CH3)CH2CH3 replaces a tertiary amine nitrogen with a methine carbon, eliminating its lone-pair H-bond acceptor and decreasing NumHAcceptors by one for the neutral amine. The branched hydrocarbon product also loses the amine's basicity and associated polarity.",
+      "confidence": 4
+    },
+    {
+      "id": "R139",
+      "edit_op": "+S(=O)(=O)CH3@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding S(=O)(=O)CH3 at the meta position introduces two sulfone oxygen H-bond acceptors, increasing NumHAcceptors by two. The strongly electron-withdrawing methylsulfonyl group also increases polarity and TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R140",
+      "edit_op": "replace: benzene → pyrimidine",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing benzene with pyrimidine introduces two pyridine-like ring nitrogens whose lone pairs lie outside the aromatic π system. These nitrogens add two H-bond acceptors and increase NumHAcceptors while increasing ring polarity.",
+      "confidence": 5
+    },
+    {
+      "id": "R141",
+      "edit_op": "replace: pyridine → 1,3,5-triazine",
+      "smarts_trigger": [
+        "n1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing pyridine with 1,3,5-triazine increases the number of pyridine-like ring nitrogens from one to three, raising NumHAcceptors by two. The additional electron-withdrawing nitrogens lower ring basicity but retain lone pairs available for H-bond acceptance.",
+      "confidence": 4
+    },
+    {
+      "id": "R142",
+      "edit_op": "replace: imidazole → 1,2,4-triazole",
+      "smarts_trigger": [
+        "[nH]1cncc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing imidazole with neutral 1,2,4-triazole increases the number of pyridine-like nitrogen H-bond acceptors from one to two, raising NumHAcceptors by one. The pyrrole-like nitrogen remains nonaccepting because its lone pair participates in aromaticity.",
+      "confidence": 5
+    },
+    {
+      "id": "R143",
+      "edit_op": "transform: N(CH3)2 → CH(CH3)2",
+      "smarts_trigger": [
+        "[NX3;H0](-[CH3])-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing N(CH3)2 with CH(CH3)2 removes the tertiary-amine nitrogen lone pair and replaces it with a nonaccepting carbon center, decreasing NumHAcceptors by one for a neutral amine. The CH(CH3)2 group also removes amine basicity and reduces polarity.",
+      "confidence": 3
+    },
+    {
+      "id": "R144",
+      "edit_op": "transform: OOH → OH",
+      "smarts_trigger": [
+        "[OX2;H0]-[OX2;H1]",
+        "CCCCC(=O)C1=C(O)C2=C(O)C=C(O)C(O)=C2C(O)=C1O"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting OOH to OH removes one peroxide oxygen while retaining a hydroxyl oxygen, decreasing NumHAcceptors by one under standard neutral-group counting. Removing that oxygen also reduces TPSA while preserving an H-bond donor.",
+      "confidence": 2
+    },
+    {
+      "id": "R145",
+      "edit_op": "transform: N=C=O → NHC(=O)H",
+      "smarts_trigger": [
+        "[NX2]=[CX2]=[OX1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting N=C=O to NHC(=O)H produces a formamide whose nitrogen lone pair is delocalized into the carbonyl and is therefore nonaccepting, while its carbonyl oxygen remains an H-bond acceptor. The NumHAcceptors decrease is context-dependent on the counting convention assigning acceptor status to the starting isocyanate nitrogen.",
+      "confidence": 2
+    },
+    {
+      "id": "R146",
+      "edit_op": "replace: 1,2,4-triazine → pyridine",
+      "smarts_trigger": [
+        "n1ncncc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing 1,2,4-triazine with pyridine removes two pyridine-like ring nitrogens, decreasing NumHAcceptors from three to one. The pyridine product retains one accepting nitrogen but has lower heteroatom-derived polarity and generally greater ring basicity.",
+      "confidence": 4
+    },
+    {
+      "id": "R147",
+      "edit_op": "replace: sulfolane → cyclopentane",
+      "smarts_trigger": [
+        "O=S1(=O)CCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing sulfolane with cyclopentane removes both sulfone oxygen H-bond acceptors and introduces no accepting atoms, decreasing NumHAcceptors by two. The hydrocarbon cyclopentane ring also has substantially lower TPSA than sulfolane.",
+      "confidence": 3
+    },
+    {
+      "id": "R148",
+      "edit_op": "replace: 1,4,7-triazacyclononane → cyclononane",
+      "smarts_trigger": [
+        "[NH]1CC[NH]CC[NH]CC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing 1,4,7-triazacyclononane with cyclononane replaces three secondary-amine nitrogens with carbon centers, removing three H-bond acceptors in the neutral structure and decreasing NumHAcceptors. The cyclononane product also lacks the amine basicity and nitrogen-derived polarity of the original ring.",
+      "confidence": 1
+    },
+    {
+      "id": "R149",
+      "edit_op": "+OH@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OH at the meta position introduces a phenolic oxygen that acts as a hydrogen-bond acceptor and donor, increasing NumHAcceptors by one. Resonance donation into the aromatic ring weakens its acceptor basicity relative to an aliphatic alcohol but does not remove its acceptor classification.",
+      "confidence": 5
+    },
+    {
+      "id": "R150",
+      "edit_op": "+SCH3@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding SCH3 at the ortho position introduces a thioether sulfur with available lone pairs, increasing NumHAcceptors by one. The polarizable sulfur remains an acceptor despite the increased steric bulk adjacent to the aromatic ring.",
+      "confidence": 4
+    },
+    {
+      "id": "R151",
+      "edit_op": "+OCF3@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OCF3 at the meta position introduces an ether oxygen, increasing NumHAcceptors by one. Strong inductive withdrawal by CF3 reduces the oxygen's acceptor basicity, while the fluorine atoms do not add conventional hydrogen-bond acceptors.",
+      "confidence": 4
+    },
+    {
+      "id": "R152",
+      "edit_op": "+S(=O)(=O)CH3@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding S(=O)(=O)CH3 at the para position introduces two sulfone oxygen acceptors, increasing NumHAcceptors by two. The strongly polar sulfone raises TPSA and withdraws electron density from the aromatic ring.",
+      "confidence": 4
+    },
+    {
+      "id": "R153",
+      "edit_op": "ring_fusion: imidazole",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusing an imidazole ring to the benzene scaffold introduces a pyridine-like nitrogen whose lone pair accepts hydrogen bonds, increasing NumHAcceptors by one. The pyrrole-like nitrogen contributes its lone pair to aromaticity and is not an acceptor, while fusion increases scaffold rigidity.",
+      "confidence": 4
+    },
+    {
+      "id": "R154",
+      "edit_op": "replace: carbazole → acridine",
+      "smarts_trigger": [
+        "c1ccc2c(c1)[nH]c1ccccc12"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing carbazole with acridine converts a pyrrole-like NH, whose lone pair supports aromaticity, into a pyridine-like nitrogen with an available lone pair. Neutral acridine therefore increases NumHAcceptors by one relative to carbazole and removes the NH hydrogen-bond donor.",
+      "confidence": 2
+    },
+    {
+      "id": "R155",
+      "edit_op": "replace: furan → cyclopentadiene",
+      "smarts_trigger": [
+        "c1ccoc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing furan with cyclopentadiene removes the ring oxygen acceptor and substitutes a methylene group, decreasing NumHAcceptors by one. Cyclopentadiene lacks heteroatom hydrogen-bonding sites and has lower TPSA than furan.",
+      "confidence": 1
+    },
+    {
+      "id": "R156",
+      "edit_op": "transform: CH2OH → CH3",
+      "smarts_trigger": [
+        "[CH2][OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming CH2OH into CH3 removes the alcohol oxygen, decreasing NumHAcceptors by one and eliminating a hydrogen-bond donor. The resulting CH3 group has no acceptor lone pairs and lowers TPSA relative to CH2OH.",
+      "confidence": 4
+    },
+    {
+      "id": "R157",
+      "edit_op": "+NO2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding NO2 at the para position introduces two nitro oxygen H-bond acceptors, increasing NumHAcceptors by two. The NO2 group also withdraws electron density through induction and resonance and increases polar surface area.",
+      "confidence": 4
+    },
+    {
+      "id": "R158",
+      "edit_op": "+P(=O)(CH3)2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding P(=O)(CH3)2 at the meta position introduces one phosphoryl oxygen H-bond acceptor, increasing NumHAcceptors by one. The strongly polarized P=O bond increases polarity, while the two CH3 groups add steric bulk without adding acceptors.",
+      "confidence": 3
+    },
+    {
+      "id": "R159",
+      "edit_op": "+OCH3@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OCH3 at the ortho position introduces one ether oxygen H-bond acceptor, increasing NumHAcceptors by one. The OCH3 group donates electron density into the aromatic ring through resonance and adds local steric bulk.",
+      "confidence": 5
+    },
+    {
+      "id": "R160",
+      "edit_op": "transform: COOH → COOCH3",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[OX2H1]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting COOH to COOCH3 replaces the acidic hydroxyl with an ester methoxy oxygen, giving two ester H-bond acceptors rather than the single acceptor conventionally assigned to neutral COOH. This increases NumHAcceptors by one and removes the acidic H-bond donor.",
+      "confidence": 5
+    },
+    {
+      "id": "R161",
+      "edit_op": "transform: SH → SCN",
+      "smarts_trigger": [
+        "[#6][SX2H1]",
+        "[SH]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting SH to SCN introduces a terminal nitrile nitrogen H-bond acceptor while retaining a polarizable sulfur atom, increasing NumHAcceptors under standard counting conventions. The SCN group also removes the thiol H-bond donor and introduces a strongly polarized C≡N bond.",
+      "confidence": 2
+    },
+    {
+      "id": "R162",
+      "edit_op": "+NHCH3@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding NHCH3 at the alpha position introduces a secondary amine whose neutral nitrogen supplies one H-bond acceptor, increasing NumHAcceptors by one. NHCH3 also adds an H-bond donor and a basic site; its acceptor availability is context-dependent because protonation removes nitrogen acceptor character.",
+      "confidence": 5
+    },
+    {
+      "id": "R163",
+      "edit_op": "+SCH3@beta",
+      "smarts_trigger": [
+        "C1CCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding SCH3 at the beta position introduces a thioether sulfur H-bond acceptor, increasing NumHAcceptors by one. The polarizable sulfur and methyl group add steric bulk and lipophilic surface, but only the sulfur contributes to the acceptor count.",
+      "confidence": 4
+    },
+    {
+      "id": "R164",
+      "edit_op": "ring_fusion: pyrazine",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusion of a pyrazine ring introduces two pyridine-like aromatic nitrogens whose lone pairs remain available for H-bond acceptance, increasing NumHAcceptors by two. The fused pyrazine also increases scaffold rigidity and polar surface area relative to the hydrocarbon ring.",
+      "confidence": 3
+    },
+    {
+      "id": "R165",
+      "edit_op": "transform: COOCH3 → C(=O)NH2",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[OX2][CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting COOCH3 to C(=O)NH2 replaces the ester methoxy oxygen acceptor with an amide nitrogen whose lone pair is delocalized into the carbonyl and is not an H-bond acceptor. The C(=O)NH2 product retains one carbonyl oxygen acceptor, decreasing NumHAcceptors from two to one while adding H-bond donation.",
+      "confidence": 5
+    },
+    {
+      "id": "R166",
+      "edit_op": "transform: NO2 → NH2",
+      "smarts_trigger": [
+        "[#6][N+](=[OX1])[O-]",
+        "[N+](=O)[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting NO2 to NH2 replaces two nitro oxygen H-bond acceptors with one neutral amine nitrogen acceptor, decreasing NumHAcceptors by one. The NH2 group adds H-bond donation and replaces the strongly electron-withdrawing NO2 group with an electron-donating substituent.",
+      "confidence": 5
+    },
+    {
+      "id": "R167",
+      "edit_op": "transform: OOH → OH",
+      "smarts_trigger": [
+        "[#6][OX2][OX2H1]",
+        "CCCCC(=O)C1=C(O)C2=C(O)C=C(O)C(O)=C2C(O)=C1O"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting OOH to OH removes one oxygen from the hydroperoxide group, leaving a single hydroxyl oxygen and decreasing NumHAcceptors by one under standard counting conventions. The OH product retains H-bond donation but has lower polar surface area than OOH.",
+      "confidence": 2
+    },
+    {
+      "id": "R168",
+      "edit_op": "transform: N=N → CH=CH",
+      "smarts_trigger": [
+        "[#6][NX2]=[NX2][#6]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting N=N to CH=CH removes the two azo nitrogen H-bond acceptors and replaces them with nonaccepting alkene carbons, decreasing NumHAcceptors by two. The CH=CH product retains an unsaturated, conformationally restricted linkage while reducing polar surface area.",
+      "confidence": 2
+    },
+    {
+      "id": "R169",
+      "edit_op": "transform: N(OCH3)CH3 → NHCH3",
+      "smarts_trigger": [
+        "[#6][NX3]([OX2][CH3])[CH3]",
+        "[*]N(OC)C"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting N(OCH3)CH3 to NHCH3 removes the methoxy oxygen acceptor while retaining the neutral amine nitrogen acceptor, decreasing NumHAcceptors by one. The NHCH3 product gains an H-bond donor and loses the inductive influence of the N–O substituent on nitrogen basicity.",
+      "confidence": 3
+    },
+    {
+      "id": "R170",
+      "edit_op": "transform: CH(OCH3)2 → CH=O",
+      "smarts_trigger": [
+        "[CH]([OX2][CH3])([OX2][CH3])[#6]",
+        "[*]C(OC)OC"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH(OCH3)2 to CH=O replaces two acetal ether oxygen acceptors with one aldehyde carbonyl oxygen acceptor, decreasing NumHAcceptors by one. The CH=O product also removes two methoxy groups, reducing steric bulk and replacing the tetrahedral acetal center with a planar carbonyl center.",
+      "confidence": 5
+    },
+    {
+      "id": "R171",
+      "edit_op": "+C(=O)NH2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C(=O)NH2 at the meta position introduces a carbonyl oxygen H-bond acceptor, increasing NumHAcceptors by one and increasing polarity/TPSA. The amide nitrogen is not an acceptor because its lone pair is delocalized into the carbonyl.",
+      "confidence": 5
+    },
+    {
+      "id": "R172",
+      "edit_op": "+C(=O)OCH3@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C(=O)OCH3 at the ortho position introduces two ester oxygen H-bond acceptors, increasing NumHAcceptors by two and increasing polarity/TPSA. Ortho steric crowding can alter ester orientation but does not remove either oxygen from the acceptor count.",
+      "confidence": 5
+    },
+    {
+      "id": "R173",
+      "edit_op": "+S(=O)2NH2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding S(=O)2NH2 at the para position introduces two sulfonyl oxygen H-bond acceptors, increasing NumHAcceptors by two and increasing polarity/TPSA. The sulfonamide nitrogen is not an acceptor because its lone pair is delocalized into the strongly electron-withdrawing sulfonyl group.",
+      "confidence": 5
+    },
+    {
+      "id": "R174",
+      "edit_op": "+CH=NOH@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CH=NOH at the ortho position introduces oxime H-bond-accepting functionality, including the imine-like nitrogen, and increases NumHAcceptors and polarity/TPSA. The oxime OH also provides an H-bond donor, while ortho placement can influence conformation through intramolecular H-bonding when a suitable neighboring group is present.",
+      "confidence": 3
+    },
+    {
+      "id": "R175",
+      "edit_op": "transform: CN → C#CH",
+      "smarts_trigger": [
+        "[CX2]#[NX1]",
+        "CN"
+      ],
+      "direction": "decrease",
+      "rationale": "For CN → C#CH interpreted as nitrile-to-terminal-alkyne replacement, the product C#CH lacks the nitrile nitrogen H-bond acceptor, decreasing NumHAcceptors by one. The terminal alkyne retains a linear geometry but removes the polar nitrogen and reduces TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R176",
+      "edit_op": "transform: OOH → OH",
+      "smarts_trigger": [
+        "[#6]-[OX2]-[OX2H1]",
+        "CCCCC(=O)C1=C(O)C2=C(O)C=C(O)C(O)=C2C(O)=C1O"
+      ],
+      "direction": "decrease",
+      "rationale": "The OOH → OH transformation replaces a hydroperoxide with a hydroxyl group, removing one oxygen H-bond acceptor and decreasing NumHAcceptors by one. The product OH retains H-bond-donor capability while the loss of an oxygen reduces polarity/TPSA.",
+      "confidence": 2
+    },
+    {
+      "id": "R177",
+      "edit_op": "transform: N(CHO)CHO → NHCHO",
+      "smarts_trigger": [
+        "[#6]-[NX3]([CX3H1]=[OX1])[CX3H1]=[OX1]",
+        "[*]N(C=O)C=O"
+      ],
+      "direction": "decrease",
+      "rationale": "The N(CHO)CHO → NHCHO transformation removes one formyl carbonyl oxygen, leaving one carbonyl H-bond acceptor in the product NHCHO and decreasing NumHAcceptors by one. The remaining amide nitrogen is resonance-deactivated as an acceptor, while its new N–H bond adds H-bond-donor capability.",
+      "confidence": 2
+    },
+    {
+      "id": "R179",
+      "edit_op": "+*CC(=O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CC(=O)O at para introduces an acetic acid side chain whose carbonyl oxygen supplies one H-bond acceptor in the neutral form, increasing NumHAcceptors. The carboxylic acid increases polarity and is predominantly deprotonated above its pKa.",
+      "confidence": 5
+    },
+    {
+      "id": "R180",
+      "edit_op": "+*C(=O)CCCCCCC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)CCCCCCC at para introduces a ketone carbonyl oxygen, increasing NumHAcceptors by one. The carbonyl adds a polar H-bond-accepting site, whereas the seven-carbon alkyl segment adds hydrophobic bulk without additional acceptors.",
+      "confidence": 2
+    },
+    {
+      "id": "R181",
+      "edit_op": "+*N1CCCC1@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *N1CCCC1 at ortho introduces an N-linked pyrrolidine whose neutral tertiary nitrogen contributes one H-bond acceptor, increasing NumHAcceptors by one. Conjugation with the phenyl ring lowers nitrogen basicity relative to an aliphatic pyrrolidine, while ortho steric crowding can reduce that conjugation.",
+      "confidence": 4
+    },
+    {
+      "id": "R182",
+      "edit_op": "+OMe@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OMe at meta introduces one ether oxygen with available lone pairs, increasing NumHAcceptors by one. OMe adds oxygen-derived polar surface area without adding an H-bond donor.",
+      "confidence": 5
+    },
+    {
+      "id": "R184",
+      "edit_op": "+*CCCN@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CCCN at meta introduces a three-carbon side chain terminating in a primary amine, whose neutral nitrogen increases NumHAcceptors by one. The alkyl spacer prevents direct conjugation with the phenyl ring, preserving amine basicity; protonation removes that nitrogen's acceptor ability.",
+      "confidence": 4
+    },
+    {
+      "id": "R186",
+      "edit_op": "+*OC@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *OC at meta installs a methoxy ether whose oxygen contributes one H-bond acceptor, increasing NumHAcceptors by one. The *OC group adds polar surface area without H-bond donation and donates electron density into the aromatic ring by resonance.",
+      "confidence": 5
+    },
+    {
+      "id": "R187",
+      "edit_op": "+*C(=O)C=C@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)C=C at ortho introduces an alpha,beta-unsaturated ketone whose carbonyl oxygen increases NumHAcceptors by one. Conjugation polarizes the enone and creates an electrophilic beta carbon, while the carbonyl supplies the added H-bond-accepting site.",
+      "confidence": 3
+    },
+    {
+      "id": "R188",
+      "edit_op": "+*NC(=N)N@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *NC(=N)N at meta installs a guanidine group whose neutral imine nitrogen adds one H-bond acceptor, increasing NumHAcceptors. This increase is context-dependent because guanidine is strongly basic and its resonance-stabilized protonated guanidinium form is not an H-bond acceptor.",
+      "confidence": 4
+    },
+    {
+      "id": "R189",
+      "edit_op": "+*C(=O)C(C)C@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)C(C)C at para installs an isopropyl ketone whose carbonyl oxygen increases NumHAcceptors by one. The carbonyl adds polarity, while the branched isopropyl segment adds steric bulk without introducing further acceptors.",
+      "confidence": 3
+    },
+    {
+      "id": "R190",
+      "edit_op": "+*CCC(=O)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CCC(=O)O at meta introduces a propionic acid side chain whose neutral carboxyl carbonyl contributes one H-bond acceptor, increasing NumHAcceptors. The carboxylic acid increases polarity and undergoes deprotonation above its pKa, while the two methylene groups add flexibility.",
+      "confidence": 5
+    },
+    {
+      "id": "R192",
+      "edit_op": "+*C(=O)C(F)(F)F@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)C(F)(F)F at para introduces a trifluoromethyl ketone whose carbonyl oxygen increases NumHAcceptors by one; its carbon-bound fluorines do not count as conventional H-bond acceptors. Strong inductive withdrawal by C(F)(F)F increases carbonyl electrophilicity and reduces the oxygen's acceptor basicity without removing its acceptor classification.",
+      "confidence": 3
+    },
+    {
+      "id": "R193",
+      "edit_op": "+*CS(C)(=O)=O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CS(C)(=O)=O at ortho installs a methylsulfonylmethyl group with two sulfone oxygen acceptors, increasing NumHAcceptors by two. The strongly polarized sulfone raises TPSA, while its methylene linker adds conformational flexibility.",
+      "confidence": 4
+    },
+    {
+      "id": "R194",
+      "edit_op": "+*[C@@H](C)C(=O)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *[C@@H](C)C(=O)O at meta installs a stereodefined propionic acid substituent whose neutral carboxyl carbonyl increases NumHAcceptors by one. The acid adds polarity and ionizability, while the chiral methyl-bearing carbon adds steric bulk without adding acceptors.",
+      "confidence": 4
+    },
+    {
+      "id": "R196",
+      "edit_op": "+*S(=O)(=O)C1CC1@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *S(=O)(=O)C1CC1 at ortho installs a cyclopropyl sulfone whose two sulfone oxygens increase NumHAcceptors by two. The sulfone raises polarity, whereas the compact, rigid cyclopropyl ring adds steric volume but no H-bond acceptors.",
+      "confidence": 3
+    },
+    {
+      "id": "R197",
+      "edit_op": "+*n1cnc2c(N)ncnc21@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *n1cnc2c(N)ncnc21 at meta installs an N-linked adenine ring system with multiple nitrogen H-bond acceptors, increasing NumHAcceptors. Its pyridine-like ring nitrogens and exocyclic amino nitrogen add acceptor sites and polar surface area, whereas the attachment nitrogen's lone pair participates in aromaticity and is not an acceptor.",
+      "confidence": 3
+    },
+    {
+      "id": "R198",
+      "edit_op": "+*CC#N@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CC#N at para introduces a cyanomethyl group whose nitrile nitrogen contributes one H-bond acceptor, increasing NumHAcceptors by one. The polar, electron-withdrawing nitrile is separated from the aromatic ring by a methylene group, preventing direct resonance conjugation.",
+      "confidence": 4
+    },
+    {
+      "id": "R200",
+      "edit_op": "transform: N=C=O → *[N+](C)(C)C",
+      "smarts_trigger": [
+        "N=C=O"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing N=C=O with *[N+](C)(C)C removes the isocyanate acceptor functionality and introduces a permanently charged trimethylammonium group. The quaternary nitrogen has no available lone pair and is not an H-bond acceptor, decreasing NumHAcceptors despite increased ionic polarity.",
+      "confidence": 1
+    },
+    {
+      "id": "R201",
+      "edit_op": "transform: N=C=O → *CC#N",
+      "smarts_trigger": [
+        "N=C=O"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing N=C=O with *CC#N introduces a polar cyanomethyl group with one nitrile nitrogen acceptor and removes the isocyanate carbonyl oxygen. The decrease in NumHAcceptors is context-dependent: it occurs in counting schemes assigning two acceptors to N=C=O, whereas schemes assigning one give no net change.",
+      "confidence": 2
+    },
+    {
+      "id": "R203",
+      "edit_op": "+*N1CCC1@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *N1CCC1 at ortho introduces an azetidin-1-yl ring with one neutral tertiary nitrogen acceptor, increasing NumHAcceptors by one. Nitrogen lone-pair donation into the aromatic ring reduces basicity, while ortho steric crowding alters conjugation without adding further acceptor sites.",
+      "confidence": 4
+    },
+    {
+      "id": "R204",
+      "edit_op": "+*CC(=O)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CC(=O)O at ortho introduces a carboxymethyl group with one neutral carboxylic-acid carbonyl acceptor, increasing NumHAcceptors by one. The acid increases polarity and adds an H-bond donor, while its methylene spacer prevents direct conjugation with the aromatic ring.",
+      "confidence": 4
+    },
+    {
+      "id": "R206",
+      "edit_op": "+*CO@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CO at meta introduces a hydroxymethyl group whose alcohol oxygen contributes one H-bond acceptor, increasing NumHAcceptors by one. The methylene spacer prevents oxygen lone-pair conjugation with the ring, and the alcohol adds polarity and one H-bond donor.",
+      "confidence": 5
+    },
+    {
+      "id": "R207",
+      "edit_op": "transform: N=C=O → CN",
+      "smarts_trigger": [
+        "N=C=O"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing N=C=O with CN, interpreted as a methylamine fragment rather than a nitrile, removes the carbonyl oxygen and retains one neutral amine acceptor with greater basicity. The decrease in NumHAcceptors is context-dependent on assigning two acceptors to the starting isocyanate; a one-acceptor definition gives no net change for neutral CN.",
+      "confidence": 2
+    },
+    {
+      "id": "R208",
+      "edit_op": "transform: CN → CC(C)C",
+      "smarts_trigger": [
+        "CN"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CN, an amine-containing fragment, with CC(C)C removes the nitrogen lone-pair acceptor and introduces a nonaccepting isobutane fragment, decreasing NumHAcceptors by one for a neutral starting amine. The branched hydrocarbon adds steric bulk and nonpolar surface while removing amine basicity and H-bonding capacity.",
+      "confidence": 3
+    },
+    {
+      "id": "R209",
+      "edit_op": "+*[C@H]1CO[C@H]2OCC[C@H]21@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *[C@H]1CO[C@H]2OCC[C@H]21 at para introduces a rigid bicyclic diether with two ether oxygen acceptors, increasing NumHAcceptors by two. The saturated ring system adds conformational rigidity and oxygen-derived polar surface without adding H-bond donors.",
+      "confidence": 2
+    },
+    {
+      "id": "R211",
+      "edit_op": "+*C(=O)C(F)(F)F@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)C(F)(F)F at meta introduces a trifluoroacetyl group with one carbonyl oxygen acceptor, increasing NumHAcceptors by one in the depicted ketone form. The CF3 group withdraws electron density inductively and weakens carbonyl oxygen basicity, but its covalently bound fluorines do not add conventional H-bond acceptors.",
+      "confidence": 3
+    },
+    {
+      "id": "R213",
+      "edit_op": "+*OP(=O)(O)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *OP(=O)(O)O at ortho introduces a phosphate monoester with oxygen H-bond acceptor sites, increasing NumHAcceptors relative to the unsubstituted aromatic ring. The phosphoryl and ester oxygens add substantial polarity, while acidic phosphate hydroxyl ionization makes the precise acceptor count protonation-dependent.",
+      "confidence": 3
+    },
+    {
+      "id": "R214",
+      "edit_op": "+*CCCCC(=O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CCCCC(=O)O at para introduces a carboxylic-acid-terminated alkyl chain with one neutral carbonyl acceptor, increasing NumHAcceptors by one. The alkyl spacer adds nonpolar surface but no acceptors, while the terminal acid contributes polarity and an H-bond donor.",
+      "confidence": 3
+    },
+    {
+      "id": "R215",
+      "edit_op": "+*N1CCC(C)CC1@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *N1CCC(C)CC1 at ortho introduces a 4-methylpiperidin-1-yl ring with one neutral tertiary amine acceptor, increasing NumHAcceptors by one. The ring and methyl substituent add steric bulk without additional acceptors, while nitrogen conjugation with the aromatic ring lowers basicity relative to an aliphatic tertiary amine.",
+      "confidence": 4
+    },
+    {
+      "id": "R216",
+      "edit_op": "+*C(=O)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)O at ortho introduces a directly attached carboxylic acid whose carbonyl oxygen adds one H-bond acceptor, increasing NumHAcceptors by one in the neutral form. The acid increases polar surface and H-bond donation, while resonance renders its protonated hydroxyl oxygen nonaccepting.",
+      "confidence": 5
+    },
+    {
+      "id": "R218",
+      "edit_op": "+*OC(F)F@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the difluoromethoxy group *OC(F)F at meta introduces one ether oxygen H-bond acceptor, increasing NumHAcceptors by one. The two fluorines withdraw electron density inductively and weaken oxygen basicity without adding conventional H-bond acceptors themselves.",
+      "confidence": 4
+    },
+    {
+      "id": "R219",
+      "edit_op": "+*O[P@@](=O)(O)OP(=O)(O)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the diphosphate group *O[P@@](=O)(O)OP(=O)(O)O at meta introduces multiple oxygen H-bond acceptors, increasing NumHAcceptors and polar surface area. Its acidic phosphate OH groups also introduce ionization-dependent charge and strong hydration.",
+      "confidence": 2
+    },
+    {
+      "id": "R220",
+      "edit_op": "+OCF3@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OCF3 at ortho introduces one ether oxygen acceptor, increasing NumHAcceptors by one. The CF3 unit withdraws electron density inductively, reducing oxygen basicity, while its fluorines do not count as conventional H-bond acceptors.",
+      "confidence": 4
+    },
+    {
+      "id": "R223",
+      "edit_op": "+*C(=O)CCC@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the butanoyl group *C(=O)CCC at meta introduces one carbonyl oxygen H-bond acceptor, increasing NumHAcceptors by one. Its polarized carbonyl increases polar surface area and withdraws electron density from the aromatic ring.",
+      "confidence": 3
+    },
+    {
+      "id": "R224",
+      "edit_op": "+*[C@@H]1CCCNC1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the carbon-linked piperidine ring *[C@@H]1CCCNC1 at para introduces one neutral secondary amine acceptor, increasing NumHAcceptors by one. The saturated ring prevents direct conjugation of the nitrogen lone pair with the phenyl ring and introduces a basic, protonatable site.",
+      "confidence": 4
+    },
+    {
+      "id": "R225",
+      "edit_op": "+*OC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *OC, the OMe group, at para introduces one ether oxygen H-bond acceptor, increasing NumHAcceptors by one. The oxygen increases polar surface area and donates electron density into the aromatic ring through resonance.",
+      "confidence": 5
+    },
+    {
+      "id": "R228",
+      "edit_op": "+*N1CCNCC1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the piperazine ring *N1CCNCC1 at para introduces two neutral amine nitrogen acceptors, increasing NumHAcceptors by two. Conjugation lowers the basicity of the aryl-bound nitrogen relative to the distal nitrogen but does not remove its neutral-state acceptor classification.",
+      "confidence": 5
+    },
+    {
+      "id": "R230",
+      "edit_op": "+*C(=O)[O-]@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the carboxylate group *C(=O)[O-] at meta introduces oxygen H-bond acceptors, increasing NumHAcceptors relative to the unsubstituted ring. Its resonance-delocalized negative charge strongly increases polarity and hydration.",
+      "confidence": 5
+    },
+    {
+      "id": "R232",
+      "edit_op": "+*[C@@H](CC(C)C)C(=O)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *[C@@H](CC(C)C)C(=O)O at meta introduces a carboxylic acid carbonyl acceptor, increasing neutral-state NumHAcceptors by one. The carboxylic acid adds polarity and an acidic ionization site, while the branched alkyl portion adds steric bulk without additional acceptors.",
+      "confidence": 2
+    },
+    {
+      "id": "R234",
+      "edit_op": "+*CCCO@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the 3-hydroxypropyl group *CCCO at para introduces one alcohol oxygen acceptor, increasing NumHAcceptors by one. The terminal OH also adds H-bond donation and polar surface area, while the propyl linker adds flexibility without additional acceptors.",
+      "confidence": 4
+    },
+    {
+      "id": "R235",
+      "edit_op": "+*OS(=O)(=O)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the sulfate monoester group *OS(=O)(=O)O at meta introduces multiple oxygen acceptor sites, increasing NumHAcceptors. Its polarized sulfur–oxygen bonds and acidic OH substantially increase polarity and introduce an anionic ionization state.",
+      "confidence": 3
+    },
+    {
+      "id": "R236",
+      "edit_op": "+CN@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CN, interpreted as the cyano group, at ortho introduces one nitrile nitrogen H-bond acceptor, increasing NumHAcceptors by one. The strongly polarized nitrile withdraws electron density inductively and increases molecular dipole without adding an H-bond donor.",
+      "confidence": 5
+    },
+    {
+      "id": "R237",
+      "edit_op": "+*S(C)(=O)=O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the methylsulfonyl group *S(C)(=O)=O at para introduces two sulfone oxygen H-bond acceptors, increasing NumHAcceptors by two. The strongly polarized S=O bonds increase polar surface area, and the sulfone withdraws electron density from the aromatic ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R238",
+      "edit_op": "+*C(=O)C(=O)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)C(=O)O at ortho introduces a ketone carbonyl and a carboxylic acid carbonyl, increasing NumHAcceptors by two in the neutral product. These oxygen acceptors increase polarity, while the acidic OH adds H-bond donation rather than another acceptor.",
+      "confidence": 3
+    },
+    {
+      "id": "R241",
+      "edit_op": "+*CC#N@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CC#N at ortho introduces one nitrile nitrogen acceptor, increasing NumHAcceptors by one. The nitrile adds a strong dipole and inductive electron withdrawal, while the intervening methylene prevents direct conjugation with the aromatic ring.",
+      "confidence": 4
+    },
+    {
+      "id": "R242",
+      "edit_op": "+*CCCCCC(=O)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CCCCCC(=O)O at ortho introduces a carboxylic acid carbonyl acceptor, increasing NumHAcceptors by one in the neutral product. The acid increases polarity and adds H-bond donation, whereas the hydrocarbon linker adds nonpolar bulk without additional acceptors.",
+      "confidence": 2
+    },
+    {
+      "id": "R244",
+      "edit_op": "+*C(=O)CCCCCCCCC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)CCCCCCCCC at para introduces one ketone oxygen acceptor, increasing NumHAcceptors by one. The carbonyl withdraws electron density through conjugation with the aromatic ring, while its long alkyl chain adds lipophilic bulk but no acceptors.",
+      "confidence": 2
+    },
+    {
+      "id": "R247",
+      "edit_op": "+*[C@@H]1CCCNC1@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *[C@@H]1CCCNC1 at ortho introduces a piperidine ring containing one neutral secondary-amine acceptor, increasing NumHAcceptors by one. The saturated ring constrains conformation, and its basic nitrogen also acts as an H-bond donor but ceases to accept upon protonation.",
+      "confidence": 4
+    },
+    {
+      "id": "R248",
+      "edit_op": "+*CCCC(=O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CCCC(=O)O at para introduces one neutral carboxylic acid carbonyl acceptor, increasing NumHAcceptors by one. The terminal acid adds polarity and H-bond donation, while the alkyl linker separates its electronic effects from the aromatic ring.",
+      "confidence": 3
+    },
+    {
+      "id": "R249",
+      "edit_op": "+*CCCC(=O)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CCCC(=O)O at meta introduces one neutral carboxylic acid carbonyl acceptor, increasing NumHAcceptors by one. The terminal acid increases polarity and adds an acidic H-bond donor, whereas the hydrocarbon linker introduces no further acceptors.",
+      "confidence": 3
+    },
+    {
+      "id": "R250",
+      "edit_op": "+*N(C)C@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *N(C)C at meta introduces one neutral dimethylamino nitrogen acceptor, increasing NumHAcceptors by one. Resonance donation of its lone pair into the aromatic ring reduces basicity relative to an aliphatic tertiary amine without removing its neutral-state acceptor classification.",
+      "confidence": 5
+    },
+    {
+      "id": "R252",
+      "edit_op": "+*C(=O)C1=C(O)CCCC1=O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)C1=C(O)CCCC1=O at ortho introduces two carbonyl acceptors and one enolic oxygen acceptor in the depicted tautomer, increasing NumHAcceptors by three. The unsaturated six-membered ring constrains conformation, while its conjugated oxygen-containing groups add polarity and H-bonding sites.",
+      "confidence": 1
+    },
+    {
+      "id": "R255",
+      "edit_op": "transform: CN → C",
+      "smarts_trigger": [
+        "CN"
+      ],
+      "direction": "decrease",
+      "rationale": "Interpreting CN as the literal single-bonded aminomethyl fragment, conversion to C removes its neutral amine nitrogen acceptor and leaves a nonaccepting methyl group, decreasing NumHAcceptors by one. The C product removes the basic H-bonding site and reduces nitrogen-derived polarity.",
+      "confidence": 3
+    },
+    {
+      "id": "R256",
+      "edit_op": "+*C(=O)CCCCCCCCCCCCCCCCC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)CCCCCCCCCCCCCCCCC at para introduces one ketone oxygen acceptor, increasing NumHAcceptors by one. The carbonyl adds a polar, electron-withdrawing site, while the long hydrocarbon chain substantially increases lipophilic bulk without adding acceptors.",
+      "confidence": 1
+    },
+    {
+      "id": "R258",
+      "edit_op": "+*[C@H]1CCCO1@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the tetrahydrofuran group *[C@H]1CCCO1 at ortho introduces one ether oxygen H-bond acceptor, increasing NumHAcceptors by one. The saturated ring adds conformational constraint and oxygen-derived polarity without adding an H-bond donor.",
+      "confidence": 4
+    },
+    {
+      "id": "R259",
+      "edit_op": "+*[C@@H](CC(=O)O)C(=O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *[C@@H](CC(=O)O)C(=O)O at para introduces two carboxylic acid carbonyl oxygen acceptors, increasing NumHAcceptors in the neutral structure. These acidic groups also increase polar surface area and introduce ionization-dependent H-bonding.",
+      "confidence": 2
+    },
+    {
+      "id": "R260",
+      "edit_op": "+*OC(F)(F)F@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the trifluoromethoxy group *OC(F)(F)F at para introduces one ether oxygen acceptor, increasing NumHAcceptors by one; the covalently bound fluorines do not add conventional H-bond acceptors. The CF3 group withdraws electron density inductively and reduces oxygen basicity without removing its acceptor classification.",
+      "confidence": 5
+    },
+    {
+      "id": "R261",
+      "edit_op": "+*S(=O)(=O)C1CC1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the cyclopropylsulfonyl group *S(=O)(=O)C1CC1 at para introduces two sulfone oxygen acceptors, increasing NumHAcceptors by two. The strongly polarized sulfone increases polar surface area, while the cyclopropyl ring adds no additional acceptors.",
+      "confidence": 4
+    },
+    {
+      "id": "R262",
+      "edit_op": "+*C(=O)CCCCCCCCCCC@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)CCCCCCCCCCC at meta introduces a ketone carbonyl oxygen acceptor, increasing NumHAcceptors by one. The carbonyl adds a polarized H-bonding site, whereas the long hydrocarbon chain adds lipophilic bulk without additional acceptors.",
+      "confidence": 1
+    },
+    {
+      "id": "R263",
+      "edit_op": "+*[C@H]1CC[C@H](O)CC1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the hydroxycyclohexyl group *[C@H]1CC[C@H](O)CC1 at meta introduces one alcohol oxygen acceptor, increasing NumHAcceptors by one. The OH also adds H-bond donation, while the cyclohexyl ring constrains its spatial presentation without contributing acceptor sites.",
+      "confidence": 3
+    },
+    {
+      "id": "R264",
+      "edit_op": "+*CCN@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the aminoethyl group *CCN at meta introduces one neutral primary amine nitrogen acceptor, increasing NumHAcceptors by one. The amine adds H-bond donation and basicity; its protonated form is not an H-bond acceptor.",
+      "confidence": 5
+    },
+    {
+      "id": "R267",
+      "edit_op": "+*CN@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the aminomethyl group *CN at para introduces one neutral primary amine nitrogen acceptor, increasing NumHAcceptors by one. The methylene separates the nitrogen lone pair from aromatic resonance, preserving aliphatic amine basicity and adding H-bond donation.",
+      "confidence": 5
+    },
+    {
+      "id": "R268",
+      "edit_op": "transform: CN → CC",
+      "smarts_trigger": [
+        "CN"
+      ],
+      "direction": "decrease",
+      "rationale": "Interpreting CN as the supplied single-bonded carbon–nitrogen pattern, converting CN to CC replaces an amine nitrogen acceptor with a nonaccepting carbon atom, decreasing NumHAcceptors by one for a neutral amine. The CC product removes nitrogen-derived basicity and polarity.",
+      "confidence": 3
+    },
+    {
+      "id": "R271",
+      "edit_op": "+*CC(C)=O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the ketone-containing group *CC(C)=O at ortho introduces one carbonyl oxygen acceptor, increasing NumHAcceptors by one. The intervening methylene prevents direct carbonyl conjugation with the aromatic ring, while the carbonyl adds a strong dipole and H-bond acceptance.",
+      "confidence": 3
+    },
+    {
+      "id": "R272",
+      "edit_op": "+*C(=O)CC@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the propionyl group *C(=O)CC at meta introduces one ketone carbonyl oxygen acceptor, increasing NumHAcceptors by one. The carbonyl withdraws electron density from the aromatic ring and adds a polarized H-bond-accepting site.",
+      "confidence": 4
+    },
+    {
+      "id": "R275",
+      "edit_op": "+*C(O)C(=O)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the alpha-hydroxy acid group *C(O)C(=O)O at meta introduces an alcohol oxygen acceptor and a carboxylic acid carbonyl oxygen acceptor, increasing NumHAcceptors by two in the neutral structure. The group also adds H-bond donation, acidic ionization, and polar surface area.",
+      "confidence": 3
+    },
+    {
+      "id": "R277",
+      "edit_op": "+*CP(=O)(O)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the phosphonomethyl group *CP(=O)(O)O at ortho introduces a phosphoryl oxygen H-bond acceptor, increasing NumHAcceptors relative to the unsubstituted ring. The phosphonic acid group adds substantial polar surface area and acidic ionization, with the precise acceptor count dependent on protonation and counting convention.",
+      "confidence": 3
+    },
+    {
+      "id": "R279",
+      "edit_op": "+*[C@H]1CO[C@H]2OCC[C@H]21@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the bicyclic diether *[C@H]1CO[C@H]2OCC[C@H]21 at meta introduces two ether oxygen H-bond acceptors, increasing NumHAcceptors by two. Its fused-ring framework adds conformational rigidity, while its oxygen atoms increase polar surface area.",
+      "confidence": 2
+    },
+    {
+      "id": "R282",
+      "edit_op": "+*C(C)=O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding acetyl *C(C)=O at meta introduces one ketone oxygen H-bond acceptor, increasing NumHAcceptors by one. The polarized carbonyl increases TPSA and withdraws electron density from the aromatic ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R284",
+      "edit_op": "+*O[P@@](=O)(O)OP(=O)(O)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the diphosphate ester *O[P@@](=O)(O)OP(=O)(O)O at ortho introduces multiple oxygen H-bond acceptors, increasing NumHAcceptors. Its acidic phosphate groups strongly increase polarity and undergo ionization, making the precise acceptor count protonation-dependent.",
+      "confidence": 2
+    },
+    {
+      "id": "R285",
+      "edit_op": "+*CC(C)=O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the 2-oxopropyl group *CC(C)=O at meta introduces one ketone oxygen H-bond acceptor, increasing NumHAcceptors by one. Its polarized carbonyl increases TPSA, while the intervening methylene prevents direct carbonyl conjugation with the aromatic ring.",
+      "confidence": 4
+    },
+    {
+      "id": "R287",
+      "edit_op": "+*O[P@](=O)(O)OP(=O)(O)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the diphosphate ester *O[P@](=O)(O)OP(=O)(O)O at meta introduces multiple oxygen H-bond acceptors, increasing NumHAcceptors. The phosphate groups increase TPSA and acidity, with their ionization state determining the precise acceptor count.",
+      "confidence": 2
+    },
+    {
+      "id": "R288",
+      "edit_op": "+*CCS(=O)(=O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the 2-sulfoethyl group *CCS(=O)(=O)O at para introduces sulfonyl oxygen H-bond acceptors, increasing NumHAcceptors. The sulfonic acid markedly increases polarity and is predominantly ionized at physiological pH.",
+      "confidence": 3
+    },
+    {
+      "id": "R289",
+      "edit_op": "+*OC@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding methoxy *OC at ortho introduces one ether oxygen H-bond acceptor, increasing NumHAcceptors by one. The oxygen increases TPSA and donates electron density into the aromatic ring by resonance without losing its acceptor classification.",
+      "confidence": 5
+    },
+    {
+      "id": "R290",
+      "edit_op": "transform: C#N → CC",
+      "smarts_trigger": [
+        "C#N"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing C#N with ethyl CC removes the nitrile nitrogen H-bond acceptor, decreasing NumHAcceptors by one. The ethyl group lacks the strongly polarized nitrile bond and lowers TPSA while adding nonpolar surface area.",
+      "confidence": 3
+    },
+    {
+      "id": "R291",
+      "edit_op": "+*N1CCCCC1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding piperidin-1-yl *N1CCCCC1 at para introduces one neutral tertiary amine H-bond acceptor, increasing NumHAcceptors by one. Direct attachment to the aromatic ring allows lone-pair resonance donation, lowering nitrogen basicity relative to an N-alkylpiperidine.",
+      "confidence": 5
+    },
+    {
+      "id": "R292",
+      "edit_op": "+*C[C@@H](O)CO@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the dihydroxypropyl group *C[C@@H](O)CO at meta introduces two alcohol oxygen H-bond acceptors, increasing NumHAcceptors by two. These hydroxyl groups also introduce two H-bond donors and increase TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R293",
+      "edit_op": "+*CC(=O)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the carboxymethyl group *CC(=O)O at meta introduces a carboxylic-acid carbonyl acceptor, increasing NumHAcceptors by one in the neutral representation. Its acidic OH increases H-bond donation and enables carboxylate formation, increasing polarity upon ionization.",
+      "confidence": 5
+    },
+    {
+      "id": "R295",
+      "edit_op": "+*CCS(=O)(=O)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the 2-sulfoethyl group *CCS(=O)(=O)O at meta introduces sulfonyl oxygen H-bond acceptors, increasing NumHAcceptors. Its strongly acidic sulfonic acid increases TPSA and forms a highly polar sulfonate at physiological pH.",
+      "confidence": 3
+    },
+    {
+      "id": "R296",
+      "edit_op": "+COO@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding hydroperoxymethyl COO at para introduces two peroxide oxygen H-bond acceptors, increasing NumHAcceptors by two. The OOH terminus also adds H-bond donation and increases polarity; COO here denotes a hydroperoxide rather than a carboxylic acid.",
+      "confidence": 1
+    },
+    {
+      "id": "R298",
+      "edit_op": "+*CO@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CO at the para position introduces a hydroxymethyl group (–CH2OH), whose oxygen provides one H-bond acceptor and increases NumHAcceptors by one. The hydroxymethyl group also adds an H-bond donor and increases oxygen-derived polar surface area.",
+      "confidence": 5
+    },
+    {
+      "id": "R299",
+      "edit_op": "transform: C#N → CC(C)C",
+      "smarts_trigger": [
+        "C#N"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing C#N with CC(C)C removes the nitrile nitrogen H-bond acceptor and introduces a branched hydrocarbon group with no acceptor atoms, decreasing NumHAcceptors by one. The CC(C)C group also removes the strongly polarized nitrile bond, lowers TPSA, and increases nonpolar bulk.",
+      "confidence": 3
+    },
+    {
+      "id": "R6",
+      "edit_op": "replace: cyclohexane → oxane",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cyclohexane with oxane introduces an ether oxygen whose lone pairs support H-bond acceptance, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R7",
+      "edit_op": "replace: cyclopentane → oxolane",
+      "smarts_trigger": [
+        "C1CCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cyclopentane with oxolane introduces one ether oxygen H-bond acceptor into the ring, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R12",
+      "edit_op": "replace: oxane → cyclohexane",
+      "smarts_trigger": [
+        "O1CCCCC1",
+        "C1COCCO1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing oxane with cyclohexane removes an ether oxygen H-bond acceptor and introduces nonaccepting CH2, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(2/2)"
+    },
+    {
+      "id": "R13",
+      "edit_op": "replace: oxolane → cyclopentane",
+      "smarts_trigger": [
+        "O1CCCC1",
+        "C1COCO1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing oxolane with cyclopentane removes the ring oxygen H-bond acceptor; the replacement CH2 is nonaccepting, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R16",
+      "edit_op": "replace: oxazole → furan",
+      "smarts_trigger": [
+        "o1cncc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing oxazole with furan removes the nitrogen H-bond acceptor while retaining the ring oxygen acceptor, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R17",
+      "edit_op": "transform: OCH3 → CH3",
+      "smarts_trigger": [
+        "[#6]-[O;X2]-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing OCH3 with CH3 removes the ether oxygen H-bond acceptor; the product methyl group is nonaccepting, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R18",
+      "edit_op": "transform: OH → H",
+      "smarts_trigger": [
+        "[C;X4]-[O;X2;H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing OH with H removes the alcohol oxygen H-bond acceptor and produces a nonaccepting C–H bond, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R20",
+      "edit_op": "transform: NO2 → H",
+      "smarts_trigger": [
+        "[N+;X3](=[O;X1])-[O-;X1]",
+        "[N+](=O)[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing NO2 with H removes both nitro oxygen H-bond acceptors and produces a nonaccepting C–H bond, decreasing NumHAcceptors by two. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R23",
+      "edit_op": "+NH2@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding neutral NH2 at alpha introduces an amine nitrogen whose lone pair accepts hydrogen bonds, increasing NumHAcceptors by one; protonation makes this effect context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R24",
+      "edit_op": "+SO2CH3@beta",
+      "smarts_trigger": [
+        "C1CCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding SO2CH3 at beta introduces two sulfone oxygen H-bond acceptors, increasing NumHAcceptors by two; the oxidized sulfur contributes no additional acceptor. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R25",
+      "edit_op": "transform: CH3 → CH2OCH3",
+      "smarts_trigger": [
+        "[#6]-[CH3]",
+        "[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing CH3 with CH2OCH3 introduces an ether oxygen with available lone pairs, adding one H-bond acceptor and increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R26",
+      "edit_op": "transform: CH2CH3 → CH2CN",
+      "smarts_trigger": [
+        "[CH2]-[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing CH2CH3 with CH2CN introduces a nitrile nitrogen in place of a nonaccepting terminal carbon, increasing NumHAcceptors by one through added H-bond acceptance. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R27",
+      "edit_op": "transform: CHO → CO2CH3",
+      "smarts_trigger": [
+        "[CH;X3](=[O;X1])",
+        "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing CHO with CO2CH3 retains the carbonyl oxygen acceptor and adds an ester alkoxy oxygen acceptor, increasing NumHAcceptors from one to two locally. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 3,
+      "_verify": "pass(2/2)"
+    },
+    {
+      "id": "R28",
+      "edit_op": "transform: SCH3 → SO2CH3",
+      "smarts_trigger": [
+        "[S;X2;+0]-[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Oxidizing SCH3 to SO2CH3 replaces one thioether sulfur acceptor with two sulfone oxygen acceptors, increasing NumHAcceptors by one through the changed sulfur oxidation state. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(2/2)"
+    },
+    {
+      "id": "R29",
+      "edit_op": "replace: morpholine → piperidine",
+      "smarts_trigger": [
+        "[O;X2]1CC[N;X3;+0]CC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing morpholine with piperidine replaces the ring ether oxygen with CH2, removing one H-bond acceptor while retaining the neutral amine acceptor and decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R30",
+      "edit_op": "replace: tetrahydrofuran → cyclopentane",
+      "smarts_trigger": [
+        "[O;X2]1CCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing tetrahydrofuran with cyclopentane substitutes CH2 for the ring ether oxygen, eliminating its H-bond acceptance and decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R31",
+      "edit_op": "transform: OCH3 → CH3",
+      "smarts_trigger": [
+        "[O;X2;H0]-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing OCH3 with CH3 removes the ether oxygen and its H-bond acceptor lone pairs, leaving a nonaccepting methyl group and decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R32",
+      "edit_op": "transform: CH2OH → CH3",
+      "smarts_trigger": [
+        "[CH2]-[O;X2;H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CH2OH with CH3 removes the alcohol oxygen, eliminating one H-bond acceptor and one donor; NumHAcceptors decreases by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R33",
+      "edit_op": "transform: COCH3 → CH2CH3",
+      "smarts_trigger": [
+        "[C;X3](=[O;X1])-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing COCH3 with CH2CH3 removes the ketone carbonyl oxygen, eliminating its H-bond acceptance and decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R34",
+      "edit_op": "transform: CO2CH3 → COCH3",
+      "smarts_trigger": [
+        "[C;X3](=[O;X1])-[O;X2]-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CO2CH3 with COCH3 removes the ester alkoxy oxygen while retaining the carbonyl oxygen acceptor, decreasing NumHAcceptors from two to one locally. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R35",
+      "edit_op": "transform: CONH2 → CH3",
+      "smarts_trigger": [
+        "[C;X3](=[O;X1])-[N;X3;H2;+0]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CONH2 with CH3 removes the amide carbonyl oxygen acceptor; the resonance-delocalized amide nitrogen was nonaccepting, so NumHAcceptors decreases by one. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R38",
+      "edit_op": "+OH@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OH at para introduces a phenolic oxygen counted as one H-bond acceptor, increasing NumHAcceptors by one despite resonance reducing its basicity. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R39",
+      "edit_op": "+OCH3@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OCH3 at meta introduces an ether oxygen with an available lone pair for H-bond acceptance, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R40",
+      "edit_op": "+NH2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding neutral NH2 at ortho introduces one nitrogen H-bond acceptor; resonance donation into the phenyl ring reduces basicity but preserves the NumHAcceptors increase of one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R46",
+      "edit_op": "replace: pyridazine → pyridine",
+      "smarts_trigger": [
+        "n1ncccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing pyridazine with pyridine removes one ring nitrogen with an H-bond-accepting lone pair, decreasing NumHAcceptors from two to one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R47",
+      "edit_op": "replace: isoxazole → thiophene",
+      "smarts_trigger": [
+        "o1nccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing isoxazole with thiophene exchanges oxygen and nitrogen H-bond acceptors for one sulfur acceptor, decreasing NumHAcceptors from two to one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R49",
+      "edit_op": "transform: NO2 → H",
+      "smarts_trigger": [
+        "[N+X3](=[OX1])[O-]",
+        "[N+](=O)[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing NO2 with H removes both nitro oxygen H-bond acceptors; the resulting C–H site contributes none, decreasing NumHAcceptors by two. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R53",
+      "edit_op": "+C#N@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C#N at meta introduces a nitrile nitrogen with an available lone pair, increasing NumHAcceptors by one through added H-bond acceptor functionality. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R54",
+      "edit_op": "+S(=O)(=O)NH2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding S(=O)(=O)NH2 at ortho increases NumHAcceptors by two through its sulfonyl oxygens; the sulfonamide nitrogen is excluded because of lone-pair delocalization. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R56",
+      "edit_op": "+N(CH3)2@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding neutral N(CH3)2 at alpha introduces a tertiary-amine lone pair, increasing NumHAcceptors by one; protonation removes this nitrogen's H-bond acceptor functionality. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R60",
+      "edit_op": "transform: CH2CH3 → CH2COOH",
+      "smarts_trigger": [
+        "[CH2]-[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "CH2CH3 → CH2COOH introduces a carboxylic-acid carbonyl oxygen, increasing NumHAcceptors by one in the neutral form; acidic OH is excluded from accepting. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R61",
+      "edit_op": "transform: CH2CH2OH → CH=CH2",
+      "smarts_trigger": [
+        "[CH2]-[CH2]-[O;H1;+0]"
+      ],
+      "direction": "decrease",
+      "rationale": "CH2CH2OH → CH=CH2 removes the alcohol oxygen and produces an alkene without a conventional H-bond acceptor, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R62",
+      "edit_op": "transform: C#N → C#CH",
+      "smarts_trigger": [
+        "[C;X2]#[N;X1;+0]"
+      ],
+      "direction": "decrease",
+      "rationale": "C#N → C#CH replaces the nitrile nitrogen with terminal alkyne carbon, eliminating its accepting lone pair and decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R65",
+      "edit_op": "replace: piperazine → piperidine",
+      "smarts_trigger": [
+        "N1CCNCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Piperazine → piperidine replaces one ring nitrogen with CH2, removing one accepting lone pair and decreasing NumHAcceptors by one for the neutral parent rings. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R67",
+      "edit_op": "+OCH3@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OCH3 at para introduces an ether oxygen with an available lone pair, increasing NumHAcceptors by one despite resonance donation into the aromatic ring. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R72",
+      "edit_op": "transform: CH3 → CH2OH",
+      "smarts_trigger": [
+        "[CH3]-[CX4]",
+        "[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Transforming CH3 into CH2OH introduces an alcohol oxygen that accepts hydrogen bonds, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R73",
+      "edit_op": "ring_fusion: 1,3-dioxole",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusing a 1,3-dioxole ring onto benzene adds two ether oxygens with hydrogen-bond-accepting lone pairs, increasing NumHAcceptors by two. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R74",
+      "edit_op": "transform: OCH3 → CH3",
+      "smarts_trigger": [
+        "[OX2H0;!$([O]-[C,S,P]=[O,S,N])]-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing OCH3 with CH3 removes the ether oxygen and its hydrogen-bond-accepting lone pairs; the resulting CH3 contributes no acceptor, decreasing NumHAcceptors by one. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R76",
+      "edit_op": "transform: NO2 → F",
+      "smarts_trigger": [
+        "[N+X3](=[OX1])-[O-]",
+        "[N+](=O)[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing NO2 with F removes two oxygen acceptors; covalently bound F contributes no conventional hydrogen-bond acceptor despite its inductive electron withdrawal, decreasing NumHAcceptors by two. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R80",
+      "edit_op": "+S(=O)(=O)CH3@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding ortho S(=O)(=O)CH3 introduces two sulfone oxygen HBAs, increasing NumHAcceptors by two through the added polar S=O bonds. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R81",
+      "edit_op": "+P(=O)(OCH3)2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para P(=O)(OCH3)2 introduces three oxygen HBAs through its phosphoryl and two methoxy oxygens, increasing NumHAcceptors by three. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 2,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R82",
+      "edit_op": "+N1CCOCC1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta N1CCOCC1 introduces a morpholine ether oxygen and tertiary amine nitrogen, increasing NumHAcceptors by two in the neutral product. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R85",
+      "edit_op": "ring_fusion: 1,2,5-oxadiazole",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusing 1,2,5-oxadiazole onto benzene adds two aromatic nitrogen HBAs and one oxygen HBA, increasing NumHAcceptors by three in the fused ring system. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 2,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R86",
+      "edit_op": "transform: C#N → CH2F",
+      "smarts_trigger": [
+        "[C;X2]#[N;X1;+0]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing C#N with CH2F removes the nitrile nitrogen HBA; covalently bound fluorine is not counted as an HBA despite C–F bond polarity, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 2,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R90",
+      "edit_op": "+CH2NH2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CH2NH2 at ortho introduces a basic amine whose neutral nitrogen lone pair supplies one HBA, increasing NumHAcceptors by one; protonation makes this context-dependent. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R91",
+      "edit_op": "+C(=O)OCH3@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C(=O)OCH3 at para introduces an electron-withdrawing ester with carbonyl and alkoxy oxygen HBAs, increasing NumHAcceptors by two. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R95",
+      "edit_op": "replace: 1,3-dioxolane → 1,3,5-trioxane",
+      "smarts_trigger": [
+        "O1COCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing 1,3-dioxolane with 1,3,5-trioxane expands the ring and adds one ether oxygen with accepting lone pairs, increasing NumHAcceptors from two to three. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py?utm_source=openai))",
+      "confidence": 1,
+      "_verify": "pass(1/1)"
+    },
+    {
+      "id": "R96",
+      "edit_op": "ring_fusion: pyrimidine",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusing pyrimidine onto the phenyl ring adds two aromatic nitrogen HBAs whose lone pairs lie outside the aromatic π system, increasing NumHAcceptors by two. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R106",
+      "edit_op": "+N(CH3)2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding neutral N(CH3)2 at ortho introduces one nitrogen H-bond acceptor, increasing NumHAcceptors by 1. Acceptor availability is context-dependent on protonation, which removes that nitrogen's acceptor capacity. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R107",
+      "edit_op": "replace: naphthalene → quinoxaline",
+      "smarts_trigger": [
+        "c1ccc2ccccc2c1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing naphthalene with quinoxaline introduces two pyridine-like ring nitrogens with lone pairs available for H-bond acceptance, increasing NumHAcceptors from 0 to 2. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R108",
+      "edit_op": "replace: cyclopentane → imidazolidin-2-one",
+      "smarts_trigger": [
+        "C1CCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cyclopentane with imidazolidin-2-one adds one carbonyl oxygen H-bond acceptor, increasing NumHAcceptors from 0 to 1; both urea nitrogens remain nonacceptors. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 2,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R112",
+      "edit_op": "replace: 1H-1,2,4-triazole → 1H-imidazole",
+      "smarts_trigger": [
+        "[nH]1ncnc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing neutral 1H-1,2,4-triazole with neutral 1H-imidazole removes one pyridine-like nitrogen acceptor, decreasing NumHAcceptors from 2 to 1; each ring's [nH] remains nonaccepting. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(1/1)"
+    },
+    {
+      "id": "R115",
+      "edit_op": "+*CC#N@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta *CC#N (cyanomethyl) introduces a nitrile nitrogen with an H-bond-accepting lone pair, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R116",
+      "edit_op": "+*CC=O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta *CC=O (a CH2CHO side chain) introduces an aldehyde carbonyl oxygen whose lone pairs accept H-bonds, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 2,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R117",
+      "edit_op": "+*[C@H](C)CCCC(C)(C)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta *[C@H](C)CCCC(C)(C)O introduces a tertiary alcohol whose oxygen accepts H-bonds, increasing NumHAcceptors by one despite surrounding alkyl bulk. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 1,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R118",
+      "edit_op": "+*CCN@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para *CCN (2-aminoethyl) introduces a neutral primary amine with an accepting lone pair, increasing NumHAcceptors by one; protonation makes this context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R119",
+      "edit_op": "+*C1C[C@@H](O)C(=C)[C@H](O)C1@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding ortho *C1C[C@@H](O)C(=C)[C@H](O)C1 introduces a methylenecyclohexane diol with two alcohol oxygen acceptors, increasing NumHAcceptors by two. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 1,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R120",
+      "edit_op": "+*C(=O)CCC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para *C(=O)CCC (butanoyl) introduces a ketone carbonyl oxygen with H-bond-accepting lone pairs, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R121",
+      "edit_op": "+*C(O)C(=O)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding ortho *C(O)C(=O)O introduces an alpha-hydroxycarboxylic acid with alcohol and carbonyl oxygen acceptors, increasing neutral-form NumHAcceptors by two. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R123",
+      "edit_op": "+*CCCCN@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding alpha *CCCCN (4-aminobutyl) introduces a neutral primary amine with an accepting lone pair, increasing NumHAcceptors by one; protonation makes this context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R124",
+      "edit_op": "+*n1cnc2c(N)ncnc21@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para *n1cnc2c(N)ncnc21 (N9-linked adenine) introduces three pyridine-like ring nitrogen acceptors and an amino nitrogen acceptor, increasing neutral-form NumHAcceptors by four. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 2,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R126",
+      "edit_op": "+*NC(=N)N@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding alpha *NC(=N)N (guanidino) introduces one neutral imine nitrogen acceptor, increasing NumHAcceptors by one; protonation to resonance-stabilized guanidinium makes this context-dependent. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R127",
+      "edit_op": "+*O[P@@](=O)(O)O[P@](=O)(O)OP(=O)(O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para *O[P@@](=O)(O)O[P@](=O)(O)OP(=O)(O)O introduces an O-linked triphosphate with phosphoryl and bridging oxygen acceptors, increasing NumHAcceptors; acidic hydroxyl ionization makes the magnitude context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 1,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R128",
+      "edit_op": "+*C(=O)C(=O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para *C(=O)C(=O)O introduces an alpha-keto acid with two carbonyl oxygen acceptors, increasing neutral-form NumHAcceptors by two. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 2,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R130",
+      "edit_op": "+*CC#N@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding alpha *CC#N (cyanomethyl) introduces a nitrile nitrogen with an H-bond-accepting lone pair, increasing NumHAcceptors by one. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R131",
+      "edit_op": "+*N1CCCCCC1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para *N1CCCCCC1 (azepan-1-yl) introduces a neutral cyclic amine nitrogen acceptor, increasing NumHAcceptors by one despite lone-pair conjugation with phenyl. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R132",
+      "edit_op": "+*N1CCC1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta *N1CCC1 (azetidin-1-yl) introduces a neutral cyclic amine nitrogen acceptor, increasing NumHAcceptors by one despite lone-pair conjugation with phenyl. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R133",
+      "edit_op": "+*CP(=O)(O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para *CP(=O)(O)O (phosphonomethyl) introduces a phosphoryl oxygen acceptor, increasing neutral-form NumHAcceptors by one; acidic hydroxyl ionization makes the magnitude context-dependent. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R135",
+      "edit_op": "+*N1CCCCC1@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding alpha N1CCCCC1 introduces a piperidin-1-yl ring whose neutral tertiary amine lone pair increases NumHAcceptors by one; protonation makes this effect context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R136",
+      "edit_op": "+*CC=O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding ortho CC=O introduces a CH2CHO aldehyde side chain whose polar carbonyl oxygen accepts hydrogen bonds, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R137",
+      "edit_op": "+*CN@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding ortho CN introduces an aminomethyl group, CH2NH2, whose neutral amine lone pair increases NumHAcceptors by one; protonation makes this effect context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R140",
+      "edit_op": "+*N(C)C@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para N(C)C introduces a dimethylamino group whose neutral nitrogen remains one hydrogen-bond acceptor despite lone-pair resonance donation into the phenyl ring, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R141",
+      "edit_op": "+*[C@H]1CCCNC1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta [C@H]1CCCNC1 introduces a carbon-linked piperidine ring whose neutral secondary amine accepts hydrogen bonds, increasing NumHAcceptors by one; protonation makes this effect context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R142",
+      "edit_op": "+*[C@H]1CC[C@H](O)CC1@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding ortho [C@H]1CC[C@H](O)CC1 introduces a hydroxycyclohexyl ring whose alcohol oxygen adds hydrogen-bond acceptance, increasing NumHAcceptors by one; its carbocyclic atoms contribute no acceptors. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R144",
+      "edit_op": "+*C(=O)CC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para C(=O)CC introduces a propionyl group whose electron-withdrawing carbonyl supplies one hydrogen-bond acceptor oxygen, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R145",
+      "edit_op": "+*N1CCCC1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para N1CCCC1 introduces a pyrrolidin-1-yl ring whose neutral nitrogen remains a hydrogen-bond acceptor despite resonance donation into the phenyl ring, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R146",
+      "edit_op": "+*N1CCCC1@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding alpha N1CCCC1 introduces a pyrrolidin-1-yl ring whose neutral tertiary amine lone pair increases NumHAcceptors by one; protonation makes this effect context-dependent. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R147",
+      "edit_op": "+NMe2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta NMe2 introduces a dimethylamino group whose neutral nitrogen accepts hydrogen bonds despite resonance donation into the phenyl ring, increasing NumHAcceptors by one. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R148",
+      "edit_op": "+*N1CCC1@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding alpha N1CCC1 introduces an azetidin-1-yl ring whose neutral tertiary amine accepts hydrogen bonds, increasing NumHAcceptors by one; protonation makes this effect context-dependent. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R149",
+      "edit_op": "+*OC(F)F@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para OC(F)F introduces a difluoromethoxy group whose ether oxygen increases NumHAcceptors by one; fluorine induction weakens oxygen basicity, while the fluorines contribute no acceptors. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R150",
+      "edit_op": "+*CN@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta CN introduces an aminomethyl group, CH2NH2, whose neutral amine lone pair increases NumHAcceptors by one; protonation makes this effect context-dependent. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R37",
+      "edit_op": "transform: OCH2CH2OCH3 → CH2CH2CH2CH3",
+      "smarts_trigger": [
+        "[O;X2;H0]-[CH2]-[CH2]-[O;X2;H0]-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing OCH2CH2OCH3 with CH2CH2CH2CH3 eliminates both ether oxygen H-bond acceptors, leaving a nonaccepting hydrocarbon chain and decreasing NumHAcceptors by two. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html))",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R45",
+      "edit_op": "replace: quinazoline → quinoline",
+      "smarts_trigger": [
+        "c1ccc2ncncc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing quinazoline with quinoline substitutes CH for one pyridine-like nitrogen, removing an H-bond acceptor and decreasing NumHAcceptors from two to one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R58",
+      "edit_op": "transform: CH2Br → CH2NH2",
+      "smarts_trigger": [
+        "[CH2]-Br"
+      ],
+      "direction": "increase",
+      "rationale": "CH2Br → CH2NH2 replaces nonaccepting covalent bromine with a neutral primary-amine lone pair, increasing NumHAcceptors by one through added nitrogen H-bond acceptance. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R64",
+      "edit_op": "transform: CH2N3 → CH3",
+      "smarts_trigger": [
+        "[CH2]-[N;X2;+0]=[N+;X2]=[N-;X1]"
+      ],
+      "direction": "decrease",
+      "rationale": "CH2N3 → CH3 removes azide nitrogen H-bond acceptor functionality and leaves a nonaccepting methyl group, decreasing NumHAcceptors. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 2,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R66",
+      "edit_op": "replace: purine → benzimidazole",
+      "smarts_trigger": [
+        "c1ncnc2[nH]cnc12"
+      ],
+      "direction": "decrease",
+      "rationale": "Purine → benzimidazole replaces two pyridine-like ring nitrogens with carbons, decreasing neutral-ring NumHAcceptors from three to one; the aromatic [nH] lone pair remains nonaccepting. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R75",
+      "edit_op": "transform: CH(OCH3)2 → CHO",
+      "smarts_trigger": [
+        "[CH](-[OX2]-[CH3])-[OX2]-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH(OCH3)2 into CHO replaces two ether acceptors with one polar aldehyde carbonyl acceptor, decreasing NumHAcceptors by one. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R77",
+      "edit_op": "transform: CH2OOH → CH2OH",
+      "smarts_trigger": [
+        "[CH2]-[OX2H0]-[OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2OOH into CH2OH replaces two peroxide oxygen acceptors with one alcohol oxygen acceptor under standard descriptor rules, decreasing NumHAcceptors by one. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 1,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R78",
+      "edit_op": "transform: CH2ONO2 → CH2OH",
+      "smarts_trigger": [
+        "[CH2]-[OX2]-[N+X3](=[OX1])-[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2ONO2 into CH2OH replaces three nitrate-ester oxygen acceptors with one alcohol oxygen acceptor, decreasing NumHAcceptors by two under standard descriptor rules. ([pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov/compound/11724?utm_source=openai))",
+      "confidence": 2,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R84",
+      "edit_op": "transform: CH2Cl → CH2NHCH3",
+      "smarts_trigger": [
+        "[C;H2;X4]-[Cl]",
+        "[CH2]Cl"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing CH2Cl with CH2NHCH3 introduces a basic secondary amine nitrogen HBA in place of nonaccepting chlorine, increasing NumHAcceptors by one for the neutral product. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R87",
+      "edit_op": "transform: CH(OCH3)2 → CHO",
+      "smarts_trigger": [
+        "[C;H1;X4](-[O;X2]-[C;H3;X4])-[O;X2]-[C;H3;X4]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH(OCH3)2 to CHO replaces two ether oxygen HBAs with one aldehyde carbonyl oxygen HBA, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R88",
+      "edit_op": "transform: CH2OOH → CH2OH",
+      "smarts_trigger": [
+        "[C;H2;X4]-[O;X2;H0]-[O;X2;H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2OOH to CH2OH removes one peroxide oxygen while retaining an alcohol oxygen HBA, decreasing NumHAcceptors from two to one for these neutral groups. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 1,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R94",
+      "edit_op": "replace: azepane → 1,4-diazepane",
+      "smarts_trigger": [
+        "[NH;X3]1CCCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing azepane with 1,4-diazepane introduces another basic ring nitrogen, increasing neutral-form NumHAcceptors from one to two; protonation makes the effect context-dependent. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R100",
+      "edit_op": "replace: piperazine → pyrrolidine",
+      "smarts_trigger": [
+        "[NH;X3]1CC[NH;X3]CC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing piperazine with pyrrolidine contracts the ring and reduces basic amine nitrogens from two to one, decreasing neutral-form NumHAcceptors by one. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html?highlight=logp&utm_source=openai))",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R101",
+      "edit_op": "replace: 1,2,4,5-tetrazine → 1,3,5-triazine",
+      "smarts_trigger": [
+        "n1ncnnc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing 1,2,4,5-tetrazine with 1,3,5-triazine reduces aromatic nitrogen HBAs from four to three; their accepting lone pairs remain outside the aromatic π system, decreasing NumHAcceptors by one. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html?highlight=logp&utm_source=openai))",
+      "confidence": 1,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R110",
+      "edit_op": "replace: acridine → anthracene",
+      "smarts_trigger": [
+        "c1ccc2nc3ccccc3cc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing acridine with anthracene exchanges its pyridine-like nitrogen for CH, removing one H-bond acceptor and decreasing NumHAcceptors from 1 to 0. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 2,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R113",
+      "edit_op": "replace: 1H-tetrazole → 1H-pyrazole",
+      "smarts_trigger": [
+        "[nH]1nnnc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing neutral 1H-tetrazole with neutral 1H-pyrazole removes two pyridine-like nitrogen acceptors, decreasing NumHAcceptors from 3 to 1; each ring retains one nonaccepting [nH]. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    }
+  ],
+  "provenance": {
+    "kind": "regenerated_not_author_original",
+    "merged_utc": "2026-11-08T16:23:00.657641+00:00",
+    "strategy": "old_258 (breadth) + verified_97 (quality), dedup",
+    "verification": {
+      "kind": "regenerated_not_author_original",
+      "model": "gpt-6.1-sol",
+      "verified_utc": "2026-11-08T16:23:00.657641+00:00",
+      "property": "NumHAcceptors",
+      "total_verified": 119,
+      "passed": 112,
+      "failed_rejected": 7,
+      "unverified_kept": 16,
+      "direction_effects_experimentally_validated": true
+    },
+    "backup": "/home/lyw/ellm_mom_20261106/upstream/ELLM-MOM/rules_regenerated_20261106/NumHAcceptors.json.bak_20261108"
+  }
+}

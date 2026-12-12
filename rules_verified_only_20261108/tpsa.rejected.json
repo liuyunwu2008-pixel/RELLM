@@ -1,0 +1,632 @@
+[
+  {
+    "id": "R169",
+    "edit_op": "transform: CHO → OH",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with OH changes a carbonyl oxygen acceptor into a hydroxyl oxygen with H-bond-donor and acceptor functionality. The hydroxyl oxygen has a larger conventional TPSA contribution than the aldehyde oxygen, so TPSA increases.",
+    "confidence": 4
+  },
+  {
+    "id": "R170",
+    "edit_op": "transform: CHO → *C[C@@H](O)CO",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with *C[C@@H](O)CO introduces a diol containing two hydroxyl oxygens in place of one carbonyl oxygen. The additional oxygen and two H-bond-donor sites increase TPSA despite the added nonpolar carbon chain.",
+    "confidence": 2
+  },
+  {
+    "id": "R171",
+    "edit_op": "transform: OOH → *OCP(=O)(O)O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with *OCP(=O)(O)O introduces a phosphonic acid-containing fragment with four oxygens instead of the two peroxide oxygens. These additional polar oxygens increase TPSA, while the acidic P–OH groups also support ionization and greater ionic polarity.",
+    "confidence": 2
+  },
+  {
+    "id": "R173",
+    "edit_op": "transform: CHO → *C1CCOCC1",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing CHO with *C1CCOCC1 exchanges an aldehyde carbonyl oxygen for the ether oxygen of a tetrahydropyran ring. The ether oxygen has a smaller TPSA contribution than the carbonyl oxygen, and the added ring carbons contribute no polar surface, so TPSA decreases.",
+    "confidence": 3
+  },
+  {
+    "id": "R175",
+    "edit_op": "transform: NO2 → *CF",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NO2 with *CF, a fluoromethyl group, removes the nitro nitrogen–oxygen polar functionality and its oxygen acceptors. The C–F bond retains inductive electron withdrawal but contributes no conventional TPSA, so TPSA decreases.",
+    "confidence": 3
+  },
+  {
+    "id": "R176",
+    "edit_op": "transform: NHNH2 → *CCCN",
+    "smarts_trigger": [
+      "NHNH2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NHNH2 with *CCCN, a 3-aminopropyl group, reduces the number of polar nitrogens from two to one while retaining a primary amine donor and acceptor. The propyl carbons add no polar surface, so the loss of one nitrogen decreases TPSA.",
+    "confidence": 3
+  },
+  {
+    "id": "R178",
+    "edit_op": "transform: NHNH2 → *[C@@H]1CCCNC1",
+    "smarts_trigger": [
+      "NHNH2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NHNH2 with *[C@@H]1CCCNC1 exchanges a two-nitrogen hydrazine unit for a piperidine ring containing one secondary amine nitrogen. The reduction in polar nitrogen atoms decreases TPSA, while the added ring carbons provide bulk and conformational restriction without polar surface.",
+    "confidence": 3
+  },
+  {
+    "id": "R180",
+    "edit_op": "transform: NHOH → NO2",
+    "smarts_trigger": [
+      "NHOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing NHOH with NO2 introduces a second oxygen and converts the hydroxylamine into a strongly electron-withdrawing nitro group. Although H-bond-donor functionality is lost, the nitro group's combined polar atom contributions are larger, increasing TPSA.",
+    "confidence": 2
+  },
+  {
+    "id": "R183",
+    "edit_op": "transform: NHOH → *C1CCN(C)CC1",
+    "smarts_trigger": [
+      "NHOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NHOH with *C1CCN(C)CC1 removes the hydroxyl oxygen and replaces the hydroxylamine nitrogen with a tertiary amine in an N-methylpiperidine ring. Loss of the oxygen and H-bond donors decreases TPSA, while the added ring carbons and methyl group contribute no polar surface.",
+    "confidence": 3
+  },
+  {
+    "id": "R185",
+    "edit_op": "transform: OOH → *C(=O)C(F)(F)F",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with *C(=O)C(F)(F)F exchanges two peroxide oxygens for one ketone oxygen and removes the hydroperoxide H-bond donor. The CF3 group withdraws electron density inductively but its fluorines contribute no conventional TPSA, so the net loss of oxygen decreases TPSA.",
+    "confidence": 2
+  },
+  {
+    "id": "R187",
+    "edit_op": "transform: CONH2 → *[C@H]1CC[C@H](N)CC1",
+    "smarts_trigger": [
+      "CONH2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing CONH2 with *[C@H]1CC[C@H](N)CC1 removes the amide carbonyl oxygen while retaining a primary amine H-bond donor and acceptor on a cyclohexane ring. The amino nitrogen contributes less TPSA than the combined amide nitrogen and oxygen, and the ring carbons add no polar surface, so TPSA decreases.",
+    "confidence": 3
+  },
+  {
+    "id": "R188",
+    "edit_op": "transform: CONH2 → *[C@H]1CCCNC1",
+    "smarts_trigger": [
+      "CONH2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing CONH2 with *[C@H]1CCCNC1 exchanges a primary amide for a piperidine ring containing one secondary amine donor and acceptor. Removing the carbonyl oxygen reduces the total polar atom contribution, and the added ring carbons contribute no polar surface, decreasing TPSA.",
+    "confidence": 3
+  },
+  {
+    "id": "R189",
+    "edit_op": "transform: NHOH → *n1cnc2c(N)ncnc21",
+    "smarts_trigger": [
+      "NHOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing NHOH with the adenine-like *n1cnc2c(N)ncnc21 ring system introduces multiple nitrogen H-bond acceptors and an exocyclic NH2 donor. These nitrogen contributions exceed the polar surface lost with NHOH, increasing TPSA.",
+    "confidence": 2
+  },
+  {
+    "id": "R196",
+    "edit_op": "transform: NO2 → *NC(=N)N",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing NO2 with the guanidine group *NC(=N)N exchanges two nitro oxygens for three nitrogen atoms with multiple H-bond donor sites, increasing TPSA. Guanidine basicity also favors protonation and greater ionic polarity.",
+    "confidence": 2
+  },
+  {
+    "id": "R197",
+    "edit_op": "transform: CHO → *C(=O)O",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Converting CHO to the carboxylic acid *C(=O)O retains the carbonyl acceptor and adds an acidic hydroxyl oxygen with H-bond donor capacity, increasing TPSA.",
+    "confidence": 5
+  },
+  {
+    "id": "R198",
+    "edit_op": "transform: CHO → *O[P@](=O)(O)OP(=O)(O)O",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with the diphosphate ester *O[P@](=O)(O)OP(=O)(O)O introduces seven oxygen atoms with extensive H-bonding functionality, substantially increasing TPSA. Its acidic phosphate hydroxyls also favor anionic charge in aqueous physiological conditions.",
+    "confidence": 1
+  },
+  {
+    "id": "R201",
+    "edit_op": "transform: OOH → *C(=O)C(C)C",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with the isobutyryl group *C(=O)C(C)C removes the hydroperoxide donor and replaces two peroxide oxygens with one ketone acceptor, decreasing TPSA. The branched alkyl portion adds nonpolar bulk rather than polar surface.",
+    "confidence": 1
+  },
+  {
+    "id": "R202",
+    "edit_op": "transform: CONH2 → *N1CCCCC1",
+    "smarts_trigger": [
+      "CONH2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing CONH2 with the piperidin-1-yl ring *N1CCCCC1 removes the amide carbonyl oxygen and NH2 donor, leaving a tertiary amine nitrogen with a smaller polar surface contribution and decreasing TPSA. The saturated ring adds nonpolar bulk while increasing nitrogen basicity relative to the amide.",
+    "confidence": 3
+  },
+  {
+    "id": "R203",
+    "edit_op": "transform: CHO → *C(C)(C)O",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with the tertiary alcohol *C(C)(C)O changes a carbonyl acceptor into a hydroxyl donor and acceptor, giving a modest increase in TPSA. The two methyl groups add steric bulk but no polar surface.",
+    "confidence": 3
+  },
+  {
+    "id": "R204",
+    "edit_op": "transform: CHO → *C(=O)C1=C(O)CCCC1=O",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with *C(=O)C1=C(O)CCCC1=O introduces an additional ketone oxygen and an enolic hydroxyl alongside the linking carbonyl, increasing TPSA. The oxygenated cyclohexenone ring adds H-bond acceptor and donor functionality as well as conformational restriction.",
+    "confidence": 1
+  },
+  {
+    "id": "R206",
+    "edit_op": "transform: CONH2 → *CCCCN",
+    "smarts_trigger": [
+      "CONH2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing CONH2 with the 4-aminobutyl group *CCCCN removes the amide carbonyl oxygen while retaining a nitrogen donor and acceptor, decreasing TPSA. The alkyl spacer adds nonpolar bulk, and the more basic terminal amine does not restore the lost carbonyl contribution to topological polar surface.",
+    "confidence": 2
+  },
+  {
+    "id": "R213",
+    "edit_op": "transform: NO2 → *CCCl",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NO2 with the 2-chloroethyl group *CCCl removes the nitro nitrogen–oxygen functionality and its oxygen H-bond acceptors, decreasing TPSA. The chloroethyl group adds nonpolar carbon bulk and a polarizable chlorine atom, none of which contributes conventional TPSA.",
+    "confidence": 2
+  },
+  {
+    "id": "R214",
+    "edit_op": "transform: OOH → *C(C)C(=O)O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with the carboxylic-acid-containing group *C(C)C(=O)O changes the peroxide oxygens into carbonyl and acidic hydroxyl environments whose combined fragment contributions give a modest TPSA increase. The product retains H-bond donor and acceptor functionality and introduces carboxylic acidity.",
+    "confidence": 1
+  },
+  {
+    "id": "R216",
+    "edit_op": "transform: CHO → *CCO",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with the hydroxyethyl group *CCO converts an aldehyde oxygen environment into an alcohol oxygen environment, adding H-bond donor capacity. The alcohol oxygen has a larger conventional TPSA contribution than the aldehyde oxygen, so TPSA increases despite retaining one oxygen.",
+    "confidence": 3
+  },
+  {
+    "id": "R219",
+    "edit_op": "transform: NO2 → *[C@H]1CCCNC1",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NO2 with the piperidinyl group *[C@H]1CCCNC1 removes two nitro oxygens and leaves a single secondary amine nitrogen, decreasing TPSA. The saturated ring adds nonpolar bulk and a basic H-bond donor/acceptor site, but its nitrogen contributes less TPSA than NO2.",
+    "confidence": 3
+  },
+  {
+    "id": "R220",
+    "edit_op": "transform: OOH → OCF3",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with OCF3 removes one oxygen and the hydroperoxide H-bond donor, leaving a single ether oxygen and decreasing TPSA. The CF3 group adds inductive electron withdrawal and nonpolar bulk, while its fluorines contribute no conventional TPSA.",
+    "confidence": 1
+  },
+  {
+    "id": "R225",
+    "edit_op": "transform: CHO → *CCCCCC(=O)O",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with the carboxylic-acid-terminated chain *CCCCCC(=O)O adds an acidic hydroxyl oxygen alongside the carbonyl oxygen, increasing TPSA and introducing H-bond donor capacity. The intervening alkyl chain adds flexibility and nonpolar bulk without contributing to TPSA.",
+    "confidence": 2
+  },
+  {
+    "id": "R227",
+    "edit_op": "transform: NO2 → *NC",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NO2 with the methylamino group *NC removes both nitro oxygens and retains only a secondary amine nitrogen, decreasing TPSA. The methylamino group provides H-bond donor and acceptor capacity, but its nitrogen contributes less polar surface than the original NO2 group.",
+    "confidence": 4
+  },
+  {
+    "id": "R228",
+    "edit_op": "transform: NO2 → *CCN",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NO2 with the 2-aminoethyl group *CCN removes two nitro oxygens and introduces a single primary amine nitrogen, decreasing TPSA. The aminoethyl group adds a basic H-bond donor/acceptor site and a nonpolar carbon spacer, but its amine contributes less TPSA than NO2.",
+    "confidence": 3
+  },
+  {
+    "id": "R229",
+    "edit_op": "transform: CHO → *CCCC(=O)O",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with *CCCC(=O)O introduces a terminal carboxylic acid with two oxygen atoms instead of one aldehyde oxygen, increasing TPSA and adding an acidic H-bond donor. The intervening alkyl chain adds nonpolar surface but does not offset the added polar-atom contribution to TPSA.",
+    "confidence": 3
+  },
+  {
+    "id": "R230",
+    "edit_op": "transform: NHOH → *NC(N)=[NH2+]",
+    "smarts_trigger": [
+      "NHOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing NHOH with the guanidinium group *NC(N)=[NH2+] introduces three resonance-coupled nitrogen atoms and multiple H-bond donor sites. These nitrogen contributions increase TPSA despite removal of the hydroxyl oxygen, while the positive charge increases ionic polarity.",
+    "confidence": 2
+  },
+  {
+    "id": "R232",
+    "edit_op": "transform: NHOH → *N1CCC1",
+    "smarts_trigger": [
+      "NHOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NHOH with the N-linked azetidine ring *N1CCC1 removes the hydroxyl oxygen and all N–H/O–H donor sites, leaving one tertiary amine nitrogen. The ring adds conformational constraint but no additional polar atoms, so TPSA decreases.",
+    "confidence": 2
+  },
+  {
+    "id": "R234",
+    "edit_op": "transform: OOH → *[C@@H](O)CO",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with the vicinal diol *[C@@H](O)CO converts one peroxide linkage into two alcohol groups, increasing the number of hydroxyl H-bond donors from one to two. Two alcohol oxygens contribute more TPSA than the original hydroperoxide oxygens.",
+    "confidence": 1
+  },
+  {
+    "id": "R235",
+    "edit_op": "transform: NO2 → *N1CCCC1",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NO2 with the N-linked pyrrolidine ring *N1CCCC1 removes both nitro oxygens and leaves one tertiary amine nitrogen, sharply decreasing TPSA. The saturated ring introduces a basic center and conformational constraint without replacing the lost oxygen contributions.",
+    "confidence": 3
+  },
+  {
+    "id": "R237",
+    "edit_op": "transform: CONH2 → *N1CCCCCC1",
+    "smarts_trigger": [
+      "CONH2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing CONH2 with the N-linked azepane ring *N1CCCCCC1 removes the amide carbonyl oxygen and NH2 donor sites, retaining only a tertiary amine nitrogen. The larger saturated ring adds nonpolar surface and a basic center while decreasing TPSA through loss of the amide polar atoms.",
+    "confidence": 2
+  },
+  {
+    "id": "R238",
+    "edit_op": "transform: OOH → *C1COC1",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with the oxetane ring *C1COC1 reduces the oxygen count from two to one and removes the hydroxyl H-bond donor, decreasing TPSA. The constrained four-membered ring retains one ether acceptor but adds no other polar atoms.",
+    "confidence": 2
+  },
+  {
+    "id": "R240",
+    "edit_op": "transform: OOH → *CC=O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with the aldehyde-containing fragment *CC=O reduces two oxygens to one carbonyl oxygen and removes the hydroxyl H-bond donor. Retention of only one aldehyde acceptor decreases TPSA.",
+    "confidence": 1
+  },
+  {
+    "id": "R241",
+    "edit_op": "transform: NHNH2 → *N1CCCCCC1",
+    "smarts_trigger": [
+      "NHNH2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NHNH2 with the N-linked azepane ring *N1CCCCCC1 removes one nitrogen and all N–H donor sites, decreasing TPSA. The saturated ring adds nonpolar carbon atoms while retaining only one basic tertiary amine nitrogen.",
+    "confidence": 2
+  },
+  {
+    "id": "R242",
+    "edit_op": "transform: CHO → *C(=O)CO",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with the hydroxy ketone *C(=O)CO retains a carbonyl acceptor and adds an alcohol oxygen with H-bond donor and acceptor capacity. The additional hydroxyl polar-atom contribution increases TPSA.",
+    "confidence": 3
+  },
+  {
+    "id": "R243",
+    "edit_op": "transform: OOH → *CCS(=O)(=O)O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with the sulfonic acid fragment *CCS(=O)(=O)O introduces three sulfonic acid oxygens in place of two peroxide oxygens, increasing TPSA. The strongly acidic sulfonic acid also introduces substantial ionic polarity upon deprotonation.",
+    "confidence": 1
+  },
+  {
+    "id": "R244",
+    "edit_op": "transform: OOH → *CCCO",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with the terminal alcohol fragment *CCCO reduces the oxygen count from two to one while retaining one hydroxyl H-bond donor, decreasing TPSA. The three-carbon chain adds nonpolar surface without additional polar-atom contributions.",
+    "confidence": 2
+  },
+  {
+    "id": "R245",
+    "edit_op": "transform: OOH → *C(=O)CCCCCCC",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with the ketone fragment *C(=O)CCCCCCC removes one oxygen and the hydroxyl H-bond donor, leaving only one carbonyl acceptor and decreasing TPSA. The long alkyl chain increases nonpolar surface but contributes no TPSA.",
+    "confidence": 1
+  },
+  {
+    "id": "R246",
+    "edit_op": "transform: CHO → *C(O)C(=O)O",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with the alpha-hydroxy acid *C(O)C(=O)O increases the oxygen count from one to three, introducing an alcohol and a carboxylic acid. The added hydroxyl donor sites and carboxyl polar-atom contributions increase TPSA.",
+    "confidence": 3
+  },
+  {
+    "id": "R247",
+    "edit_op": "transform: CHO → *[C@@H](CC(C)C)C(=O)O",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with *[C@@H](CC(C)C)C(=O)O introduces a carboxylic acid containing two oxygens instead of the single aldehyde oxygen, increasing TPSA and adding an acidic H-bond donor. The isobutyl branch adds steric bulk and nonpolar surface without reducing the acid group's TPSA contribution.",
+    "confidence": 2
+  },
+  {
+    "id": "R248",
+    "edit_op": "transform: OOH → *[C@@H](CCC(=O)O)C(=O)O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with the dicarboxylic acid fragment *[C@@H](CCC(=O)O)C(=O)O introduces four oxygen atoms and two acidic hydroxyl donor sites instead of two peroxide oxygens and one donor. The two carboxylic acid groups increase TPSA substantially despite the intervening nonpolar carbon chain.",
+    "confidence": 1
+  },
+  {
+    "id": "R250",
+    "edit_op": "transform: NHNH2 → NMe2",
+    "smarts_trigger": [
+      "NHNH2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NHNH2 with NMe2 removes one nitrogen and all N–H donor sites while retaining a tertiary amine H-bond acceptor. The reduced polar-atom count and methyl substitution decrease TPSA.",
+    "confidence": 3
+  },
+  {
+    "id": "R252",
+    "edit_op": "transform: OOH → *C(=O)CCCCCCCCC",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with *C(=O)CCCCCCCCC exchanges a two-oxygen hydroperoxide for a single ketone H-bond acceptor and removes the O–H donor, decreasing TPSA. The long alkyl chain adds nonpolar bulk and lipophilicity without adding polar surface.",
+    "confidence": 1
+  },
+  {
+    "id": "R259",
+    "edit_op": "transform: NHNH2 → *N1CCC1",
+    "smarts_trigger": [
+      "NHNH2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NHNH2 with *N1CCC1 installs an N-linked azetidine ring, removes one nitrogen, and eliminates the N–H donor sites, decreasing TPSA. The ring adds conformational constraint and nonpolar carbon atoms while retaining only one tertiary amine H-bond acceptor.",
+    "confidence": 2
+  },
+  {
+    "id": "R260",
+    "edit_op": "transform: OOH → *C(=O)CCC(=O)O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with *C(=O)CCC(=O)O introduces a ketone plus a carboxylic acid, increasing the oxygen count from two to three and increasing TPSA. The product provides two carbonyl H-bond acceptors and an acidic hydroxyl donor.",
+    "confidence": 1
+  },
+  {
+    "id": "R263",
+    "edit_op": "transform: OCH3 → C",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OCH3 with C, a methyl group at this attachment site, removes the methoxy ether oxygen and its H-bond acceptor contribution. The resulting carbon-only substituent adds no polar surface, decreasing TPSA.",
+    "confidence": 5
+  },
+  {
+    "id": "R265",
+    "edit_op": "transform: OOH → *CC(C)=O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with *CC(C)=O installs a 2-oxopropyl group, exchanging two hydroperoxide oxygens for one ketone H-bond acceptor and removing the hydroxyl donor, decreasing TPSA. The added carbon atoms contribute nonpolar bulk without adding polar surface.",
+    "confidence": 1
+  },
+  {
+    "id": "R269",
+    "edit_op": "transform: OOH → *OS(=O)(=O)O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with the sulfate monoester *OS(=O)(=O)O introduces additional oxygen atoms, including strongly polar sulfonyl oxygens and an acidic OH. These added polar-atom contributions increase TPSA.",
+    "confidence": 2
+  },
+  {
+    "id": "R272",
+    "edit_op": "transform: CONH2 → *C1CCN(C)CC1",
+    "smarts_trigger": [
+      "CONH2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing CONH2 with the N-methylpiperidinyl group *C1CCN(C)CC1 removes the amide carbonyl oxygen and NH donor functionality, leaving one tertiary amine acceptor. This lowers TPSA despite introducing a more basic nitrogen and a bulkier saturated ring.",
+    "confidence": 2
+  },
+  {
+    "id": "R276",
+    "edit_op": "transform: OOH → *C(=O)CCC",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with the butanoyl group *C(=O)CCC replaces two peroxide oxygens with one ketone oxygen and removes the OH donor. The loss of one oxygen and donor functionality decreases TPSA, while the propyl segment adds nonpolar bulk.",
+    "confidence": 1
+  },
+  {
+    "id": "R277",
+    "edit_op": "transform: CHO → *C1C[C@@H](O)C[C@H](O)C1=C",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with the dihydroxy methylenecyclohexyl group *C1C[C@@H](O)C[C@H](O)C1=C replaces one carbonyl acceptor with two alcohol oxygens that provide H-bond donor and acceptor functionality. These two OH groups increase TPSA despite the added nonpolar ring bulk.",
+    "confidence": 1
+  },
+  {
+    "id": "R280",
+    "edit_op": "transform: NHOH → *[C@@H]1CCCN1",
+    "smarts_trigger": [
+      "NHOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NHOH with the pyrrolidin-2-yl group *[C@@H]1CCCN1 removes the hydroxyl oxygen while retaining a secondary amine donor and acceptor. The oxygen loss decreases TPSA, whereas the saturated ring adds nonpolar bulk and conformational restriction.",
+    "confidence": 2
+  },
+  {
+    "id": "R285",
+    "edit_op": "transform: CHO → *OC(F)F",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing CHO with the difluoromethoxy group *OC(F)F replaces a carbonyl oxygen with an ether oxygen, whose standard TPSA contribution is smaller. The fluorines withdraw electron density inductively but contribute no conventional TPSA, so the net TPSA decreases.",
+    "confidence": 3
+  },
+  {
+    "id": "R286",
+    "edit_op": "transform: NHOH → NMe2",
+    "smarts_trigger": [
+      "NHOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NHOH with NMe2 removes the hydroxyl oxygen and all H-bond donor functionality, leaving a tertiary amine acceptor. The oxygen loss and lower polar contribution of the tertiary nitrogen decrease TPSA, while the two methyl groups add nonpolar bulk.",
+    "confidence": 3
+  },
+  {
+    "id": "R287",
+    "edit_op": "transform: NHOH → *CN",
+    "smarts_trigger": [
+      "NHOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NHOH with *CN introduces an aminomethyl group, not a nitrile, retaining a primary amine donor and acceptor but removing the hydroxyl oxygen. Loss of that oxygen decreases TPSA despite the change in nitrogen basicity.",
+    "confidence": 2
+  },
+  {
+    "id": "R288",
+    "edit_op": "transform: CHO → *[C@H](CCC(=O)O)C(=O)O",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with the dicarboxylic acid group *[C@H](CCC(=O)O)C(=O)O replaces one aldehyde oxygen with four carboxylic acid oxygens. The two carbonyl acceptors and two acidic OH donors increase TPSA substantially.",
+    "confidence": 2
+  },
+  {
+    "id": "R295",
+    "edit_op": "transform: OOH → *OC(F)(F)F",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing hydroperoxide OOH with the trifluoromethoxy group *OC(F)(F)F removes one oxygen and eliminates the O–H hydrogen-bond donor, decreasing TPSA. The fluorines exert strong electron withdrawal but do not contribute to standard TPSA, leaving only the ether oxygen's polar surface contribution.",
+    "confidence": 1
+  },
+  {
+    "id": "R298",
+    "edit_op": "transform: OCH3 → CC",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing methoxy OCH3 with ethyl CC removes an ether oxygen H-bond acceptor and its TPSA contribution. The resulting CC group contains only nonpolar carbon and hydrogen, decreasing TPSA while increasing hydrocarbon character.",
+    "confidence": 5
+  },
+  {
+    "id": "R299",
+    "edit_op": "transform: CHO → *S(=O)(=O)CC",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing aldehyde CHO with the ethylsulfonyl group *S(=O)(=O)CC replaces one carbonyl oxygen with a sulfone containing two strongly polar S=O bonds and two oxygen H-bond acceptors. The sulfone provides a larger TPSA contribution than the aldehyde, increasing TPSA despite the added nonpolar ethyl group.",
+    "confidence": 3
+  }
+]

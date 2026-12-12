@@ -1,0 +1,39 @@
+{
+  "source": {
+    "path_relative_to_paper": "review/supplementary_experiments_20261124/p05_rule_semantics_audit.json",
+    "sha256": "96a083dbc9741de194b2d61c13ca5d8f4ba46b4e7633b6fb6ef99962d4dc3eb6",
+    "status": "Preserved historical aggregate; not independently recomputed here."
+  },
+  "extraction_script_sha256": "b1a27fb81e94adc12f99641948ad0d1564a0e5d2854de99b26d69fd7a2a96f49",
+  "unit": "Recorded execution entry, retries included; not an independent molecule or run.",
+  "supported_aggregates": {
+    "recorded_executions": 82945,
+    "valid_edited_candidates": 54620,
+    "rdkit_parse": {
+      "ok": 54620,
+      "n": 54620,
+      "rate": 100.0
+    },
+    "complete_atom_mapping": {
+      "complete": 2656,
+      "n": 54620,
+      "rate": 4.86
+    },
+    "cumulative_SA_change_from_original_run_input": {
+      "n": 54620,
+      "mean": 0.6636084582111852,
+      "median": 0.4057105525807856
+    }
+  },
+  "interpretation": {
+    "mapping": "Map coverage does not measure rationale fidelity.",
+    "trigger": "Success does not establish SMARTS matching for trigger-free rules.",
+    "parse": "Parse validity does not establish medicinal-chemistry plausibility.",
+    "SA": "Execution-weighted cumulative input-to-candidate change; not a per-step causal effect or synthesis validation."
+  },
+  "excluded_fields": {
+    "aggregate.D5_direction": "Inconsistent declared-direction/property-bank metadata and cumulative deltas do not establish rule-declaration agreement.",
+    "rule_table": "Rule IDs collide across property banks; rule attribution and denominator conventions do not support rankings."
+  },
+  "separate_evidence": "The measured property-specific QED audit in manuscript Section 5.6 is a separate analysis and is not withdrawn."
+}

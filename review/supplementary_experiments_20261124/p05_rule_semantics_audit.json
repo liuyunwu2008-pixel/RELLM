@@ -1,0 +1,3706 @@
+{
+ "aggregate": {
+  "n_records": 82945,
+  "n_success": 54620,
+  "D1_valid_parse": {
+   "ok": 54620,
+   "n": 54620,
+   "rate": 100.0
+  },
+  "D3_mapping": {
+   "complete": 2656,
+   "n": 54620,
+   "rate": 4.86
+  },
+  "D5_direction": {
+   "consistent": 36482,
+   "n": 54163,
+   "rate": 67.36
+  },
+  "D6_SA_delta": {
+   "n": 54620,
+   "mean": 0.6636084582111852,
+   "median": 0.4057105525807856
+  }
+ },
+ "rule_table": {
+  "11": {
+   "edit_op": "replace: phenyl → oxetane",
+   "direction": null,
+   "n_exec": 479,
+   "n_consistent": 479,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 1.7629123389963786,
+   "median_delta": -1.3973000000000022,
+   "n_positive": 182,
+   "n_negative": 297,
+   "tasks": [
+    101,
+    102,
+    104,
+    105,
+    106,
+    108
+   ]
+  },
+  "30": {
+   "edit_op": "transform: CH2CH3 → CH2OH",
+   "direction": null,
+   "n_exec": 296,
+   "n_consistent": 250,
+   "n_inconsistent": 46,
+   "consistency_rate": 84.5,
+   "mean_delta": -0.3913852861084849,
+   "median_delta": -0.5678500000000002,
+   "n_positive": 46,
+   "n_negative": 250,
+   "tasks": [
+    101,
+    102,
+    103,
+    105,
+    106,
+    108
+   ]
+  },
+  "52": {
+   "edit_op": "replace: piperidine → piperazine",
+   "direction": null,
+   "n_exec": 22,
+   "n_consistent": 22,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -1.8197181818181838,
+   "median_delta": -1.7395000000000016,
+   "n_positive": 0,
+   "n_negative": 22,
+   "tasks": [
+    101
+   ]
+  },
+  "27": {
+   "edit_op": "transform: COCH3 → CH(OH)CH3",
+   "direction": null,
+   "n_exec": 49,
+   "n_consistent": 28,
+   "n_inconsistent": 21,
+   "consistency_rate": 57.1,
+   "mean_delta": 4.147130612244897,
+   "median_delta": 5.549999999999997,
+   "n_positive": 35,
+   "n_negative": 14,
+   "tasks": [
+    101,
+    105,
+    106,
+    107
+   ]
+  },
+  "3": {
+   "edit_op": "replace: benzene → pyridine",
+   "direction": null,
+   "n_exec": 7249,
+   "n_consistent": 5081,
+   "n_inconsistent": 2157,
+   "consistency_rate": 70.1,
+   "mean_delta": 1.4794933758608193,
+   "median_delta": 0.6119000000000003,
+   "n_positive": 8388,
+   "n_negative": 4033,
+   "tasks": [
+    101,
+    102,
+    105,
+    106,
+    107,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206
+   ]
+  },
+  "47": {
+   "edit_op": "transform: CH2CH3 → CH2NH2",
+   "direction": null,
+   "n_exec": 60,
+   "n_consistent": 60,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -1.209526666666668,
+   "median_delta": -1.1037000000000026,
+   "n_positive": 0,
+   "n_negative": 60,
+   "tasks": [
+    101
+   ]
+  },
+  "64": {
+   "edit_op": "transform: CH2CH3 → CH2NH2",
+   "direction": null,
+   "n_exec": 262,
+   "n_consistent": 262,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 1.2881641221374043,
+   "median_delta": 2.0,
+   "n_positive": 204,
+   "n_negative": 58,
+   "tasks": [
+    101,
+    107
+   ]
+  },
+  "70": {
+   "edit_op": "transform: CH2CH3 → CH2OH",
+   "direction": null,
+   "n_exec": 50,
+   "n_consistent": 48,
+   "n_inconsistent": 2,
+   "consistency_rate": 96.0,
+   "mean_delta": -0.4974520000000012,
+   "median_delta": -1.4176999999999997,
+   "n_positive": 6,
+   "n_negative": 44,
+   "tasks": [
+    101,
+    106
+   ]
+  },
+  "R12": {
+   "edit_op": "+CN@meta",
+   "direction": null,
+   "n_exec": 46,
+   "n_consistent": 46,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -1.9729640382803106,
+   "median_delta": -1.4087999999999976,
+   "n_positive": 0,
+   "n_negative": 46,
+   "tasks": [
+    101,
+    104,
+    105
+   ]
+  },
+  "R15": {
+   "edit_op": "replace: benzene → pyrimidine",
+   "direction": null,
+   "n_exec": 49,
+   "n_consistent": 28,
+   "n_inconsistent": 21,
+   "consistency_rate": 57.1,
+   "mean_delta": 113.98339048736455,
+   "median_delta": -0.18162602697058106,
+   "n_positive": 21,
+   "n_negative": 28,
+   "tasks": [
+    101,
+    104,
+    105
+   ]
+  },
+  "37": {
+   "edit_op": "transform: CH2CH3 → CH2CH2OH",
+   "direction": null,
+   "n_exec": 96,
+   "n_consistent": 92,
+   "n_inconsistent": 4,
+   "consistency_rate": 95.8,
+   "mean_delta": -0.45609750000000066,
+   "median_delta": -0.599250000000001,
+   "n_positive": 22,
+   "n_negative": 74,
+   "tasks": [
+    101,
+    102,
+    108
+   ]
+  },
+  "58": {
+   "edit_op": "transform: C#N → C(=O)NHOH",
+   "direction": null,
+   "n_exec": 872,
+   "n_consistent": 576,
+   "n_inconsistent": 296,
+   "consistency_rate": 66.1,
+   "mean_delta": 0.04820541351698948,
+   "median_delta": 0.011926377808201605,
+   "n_positive": 576,
+   "n_negative": 296,
+   "tasks": [
+    101,
+    102,
+    103,
+    105,
+    106
+   ]
+  },
+  "57": {
+   "edit_op": "replace: cyclopentane → oxolane",
+   "direction": null,
+   "n_exec": 6,
+   "n_consistent": 6,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -1.6805666666666674,
+   "median_delta": -1.612200000000001,
+   "n_positive": 0,
+   "n_negative": 6,
+   "tasks": [
+    101
+   ]
+  },
+  "61": {
+   "edit_op": "replace: thiophene → oxazole",
+   "direction": null,
+   "n_exec": 12,
+   "n_consistent": 12,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -5.84739,
+   "median_delta": -1.2277100000000007,
+   "n_positive": 0,
+   "n_negative": 12,
+   "tasks": [
+    101,
+    105
+   ]
+  },
+  "16": {
+   "edit_op": "chain_length: (target=backbone) -2C",
+   "direction": null,
+   "n_exec": 118,
+   "n_consistent": 80,
+   "n_inconsistent": 38,
+   "consistency_rate": 67.8,
+   "mean_delta": 0.01608650931738537,
+   "median_delta": 0.009400209912801993,
+   "n_positive": 68,
+   "n_negative": 50,
+   "tasks": [
+    101,
+    102,
+    103
+   ]
+  },
+  "4": {
+   "edit_op": "replace: benzene → pyrimidine",
+   "direction": null,
+   "n_exec": 6435,
+   "n_consistent": 4242,
+   "n_inconsistent": 2189,
+   "consistency_rate": 65.9,
+   "mean_delta": 1.1540446469359185,
+   "median_delta": 0.3761000000000001,
+   "n_positive": 7082,
+   "n_negative": 3953,
+   "tasks": [
+    101,
+    104,
+    107,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206
+   ]
+  },
+  "42": {
+   "edit_op": "replace: thiophene → 1,3,4-oxadiazole",
+   "direction": null,
+   "n_exec": 112,
+   "n_consistent": 84,
+   "n_inconsistent": 22,
+   "consistency_rate": 75.0,
+   "mean_delta": 8.720963928571427,
+   "median_delta": 3.1599999999999966,
+   "n_positive": 98,
+   "n_negative": 8,
+   "tasks": [
+    101,
+    102,
+    105,
+    106,
+    107,
+    108
+   ]
+  },
+  "9": {
+   "edit_op": "chain_length: (target=sidechain) -2C",
+   "direction": null,
+   "n_exec": 748,
+   "n_consistent": 574,
+   "n_inconsistent": 168,
+   "consistency_rate": 76.7,
+   "mean_delta": -2.230556741544553,
+   "median_delta": 0.009343561384941967,
+   "n_positive": 452,
+   "n_negative": 290,
+   "tasks": [
+    101,
+    103,
+    105,
+    106,
+    107,
+    108
+   ]
+  },
+  "R80": {
+   "edit_op": "replace: thiophene → 1,3,4-oxadiazole",
+   "direction": null,
+   "n_exec": 13,
+   "n_consistent": 11,
+   "n_inconsistent": 0,
+   "consistency_rate": 84.6,
+   "mean_delta": 0.13480923076923046,
+   "median_delta": 0.0,
+   "n_positive": 6,
+   "n_negative": 5,
+   "tasks": [
+    101,
+    108
+   ]
+  },
+  "R113": {
+   "edit_op": "replace: thiophene → oxazole",
+   "direction": null,
+   "n_exec": 5,
+   "n_consistent": 5,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -1.2450760000000005,
+   "median_delta": -1.0194199999999998,
+   "n_positive": 0,
+   "n_negative": 5,
+   "tasks": [
+    101
+   ]
+  },
+  "73": {
+   "edit_op": "transform: OCH3 → OH",
+   "direction": null,
+   "n_exec": 52,
+   "n_consistent": 30,
+   "n_inconsistent": 20,
+   "consistency_rate": 57.7,
+   "mean_delta": -9.894383810639702,
+   "median_delta": -0.11266865101480894,
+   "n_positive": 14,
+   "n_negative": 36,
+   "tasks": [
+    101,
+    103,
+    105,
+    108
+   ]
+  },
+  "74": {
+   "edit_op": "transform: N(CH3)2 → [N+](CH3)2[O-]",
+   "direction": null,
+   "n_exec": 12,
+   "n_consistent": 8,
+   "n_inconsistent": 4,
+   "consistency_rate": 66.7,
+   "mean_delta": -3.0728999999999975,
+   "median_delta": -0.0012999999999996348,
+   "n_positive": 4,
+   "n_negative": 8,
+   "tasks": [
+    101,
+    105
+   ]
+  },
+  "6": {
+   "edit_op": "transform: COOCH3 → COOH",
+   "direction": null,
+   "n_exec": 32,
+   "n_consistent": 32,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -6.298589272951801,
+   "median_delta": -0.5526195109938792,
+   "n_positive": 8,
+   "n_negative": 24,
+   "tasks": [
+    101,
+    104,
+    105,
+    107
+   ]
+  },
+  "R17": {
+   "edit_op": "transform: COOCH3 → COOH",
+   "direction": null,
+   "n_exec": 163,
+   "n_consistent": 37,
+   "n_inconsistent": 126,
+   "consistency_rate": 22.7,
+   "mean_delta": -1.1404296971606567,
+   "median_delta": -0.4306033466885426,
+   "n_positive": 28,
+   "n_negative": 135,
+   "tasks": [
+    101,
+    103,
+    105
+   ]
+  },
+  "R45": {
+   "edit_op": "transform: COOCH3 → CONH2",
+   "direction": null,
+   "n_exec": 90,
+   "n_consistent": 9,
+   "n_inconsistent": 81,
+   "consistency_rate": 10.0,
+   "mean_delta": -0.5431383598778032,
+   "median_delta": -0.584311321460868,
+   "n_positive": 5,
+   "n_negative": 85,
+   "tasks": [
+    101,
+    103
+   ]
+  },
+  "R71": {
+   "edit_op": "transform: COOCH3 → CONH2",
+   "direction": null,
+   "n_exec": 4,
+   "n_consistent": 4,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.7986,
+   "median_delta": -0.7986,
+   "n_positive": 0,
+   "n_negative": 4,
+   "tasks": [
+    101
+   ]
+  },
+  "R81": {
+   "edit_op": "transform: COOCH3 → CONHCH3",
+   "direction": null,
+   "n_exec": 7,
+   "n_consistent": 4,
+   "n_inconsistent": 3,
+   "consistency_rate": 57.1,
+   "mean_delta": -0.3794713688520966,
+   "median_delta": -0.5379,
+   "n_positive": 0,
+   "n_negative": 7,
+   "tasks": [
+    101,
+    103
+   ]
+  },
+  "R135": {
+   "edit_op": "transform: OCH3 → OH",
+   "direction": null,
+   "n_exec": 9,
+   "n_consistent": 9,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.6707666666666666,
+   "median_delta": -0.5022999999999995,
+   "n_positive": 0,
+   "n_negative": 9,
+   "tasks": [
+    101
+   ]
+  },
+  "25": {
+   "edit_op": "transform: CH2CH3 → CH2OH",
+   "direction": null,
+   "n_exec": 68,
+   "n_consistent": 62,
+   "n_inconsistent": 6,
+   "consistency_rate": 91.2,
+   "mean_delta": -2.1443074042272943,
+   "median_delta": -0.7991000000000005,
+   "n_positive": 8,
+   "n_negative": 60,
+   "tasks": [
+    101,
+    102,
+    104,
+    105,
+    108
+   ]
+  },
+  "119": {
+   "edit_op": "transform: C#N → *CCCC[C@H](N)C(=O)O",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 0,
+   "n_inconsistent": 2,
+   "consistency_rate": 0.0,
+   "mean_delta": 0.25302000000000024,
+   "median_delta": 0.25302000000000024,
+   "n_positive": 2,
+   "n_negative": 0,
+   "tasks": [
+    101
+   ]
+  },
+  "29": {
+   "edit_op": "transform: CHO → CH2OH",
+   "direction": null,
+   "n_exec": 228,
+   "n_consistent": 228,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 1.6633357894736864,
+   "median_delta": 1.7923000000000022,
+   "n_positive": 224,
+   "n_negative": 4,
+   "tasks": [
+    101,
+    102
+   ]
+  },
+  "46": {
+   "edit_op": "transform: CHO → CH2OH",
+   "direction": null,
+   "n_exec": 12,
+   "n_consistent": 12,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.31580180100647626,
+   "median_delta": -0.3201999999999998,
+   "n_positive": 0,
+   "n_negative": 12,
+   "tasks": [
+    101,
+    104
+   ]
+  },
+  "54": {
+   "edit_op": "transform: CHO → CH2OH",
+   "direction": null,
+   "n_exec": 71,
+   "n_consistent": 71,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -3.161606221794096,
+   "median_delta": -0.14573134618890238,
+   "n_positive": 32,
+   "n_negative": 39,
+   "tasks": [
+    101,
+    104,
+    105,
+    107
+   ]
+  },
+  "59": {
+   "edit_op": "replace: benzene → pyridazine",
+   "direction": null,
+   "n_exec": 44,
+   "n_consistent": 28,
+   "n_inconsistent": 16,
+   "consistency_rate": 63.6,
+   "mean_delta": 3.64138475800202,
+   "median_delta": 0.030455382853640633,
+   "n_positive": 22,
+   "n_negative": 22,
+   "tasks": [
+    101,
+    102,
+    103,
+    106
+   ]
+  },
+  "132": {
+   "edit_op": "replace: thiophene → thiazole",
+   "direction": null,
+   "n_exec": 6,
+   "n_consistent": 4,
+   "n_inconsistent": 0,
+   "consistency_rate": 66.7,
+   "mean_delta": 0.028860000000000108,
+   "median_delta": 0.0,
+   "n_positive": 2,
+   "n_negative": 2,
+   "tasks": [
+    101,
+    108
+   ]
+  },
+  "137": {
+   "edit_op": "replace: thiophene → 1,3,4-oxadiazole",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 2,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -1.78154,
+   "median_delta": -1.78154,
+   "n_positive": 0,
+   "n_negative": 2,
+   "tasks": [
+    101
+   ]
+  },
+  "R44": {
+   "edit_op": "replace: thiophene → thiazole",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 2,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.5509199999999996,
+   "median_delta": -0.5509199999999996,
+   "n_positive": 0,
+   "n_negative": 2,
+   "tasks": [
+    101
+   ]
+  },
+  "R64": {
+   "edit_op": "replace: thiophene → 1,3,4-oxadiazole",
+   "direction": null,
+   "n_exec": 185,
+   "n_consistent": 33,
+   "n_inconsistent": 152,
+   "consistency_rate": 17.8,
+   "mean_delta": 6.217822846461351,
+   "median_delta": -0.39432541227290163,
+   "n_positive": 37,
+   "n_negative": 148,
+   "tasks": [
+    101,
+    103,
+    105
+   ]
+  },
+  "17": {
+   "edit_op": "+SO2NH2@para",
+   "direction": null,
+   "n_exec": 40,
+   "n_consistent": 22,
+   "n_inconsistent": 18,
+   "consistency_rate": 55.0,
+   "mean_delta": -7.295517872248733,
+   "median_delta": -0.7574542765685994,
+   "n_positive": 2,
+   "n_negative": 38,
+   "tasks": [
+    101,
+    102,
+    103,
+    105
+   ]
+  },
+  "R11": {
+   "edit_op": "+OH@para",
+   "direction": null,
+   "n_exec": 64,
+   "n_consistent": 47,
+   "n_inconsistent": 17,
+   "consistency_rate": 73.4,
+   "mean_delta": -1.782665151800928,
+   "median_delta": -0.3094921838299733,
+   "n_positive": 8,
+   "n_negative": 56,
+   "tasks": [
+    101,
+    103,
+    104,
+    105
+   ]
+  },
+  "R13": {
+   "edit_op": "+CONH2@para",
+   "direction": null,
+   "n_exec": 11,
+   "n_consistent": 11,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -3.02628181818182,
+   "median_delta": -2.2984000000000036,
+   "n_positive": 0,
+   "n_negative": 11,
+   "tasks": [
+    101,
+    105
+   ]
+  },
+  "R14": {
+   "edit_op": "replace: benzene → pyridine",
+   "direction": null,
+   "n_exec": 18,
+   "n_consistent": 13,
+   "n_inconsistent": 5,
+   "consistency_rate": 72.2,
+   "mean_delta": -1.1127269318800235,
+   "median_delta": -1.516699999999998,
+   "n_positive": 3,
+   "n_negative": 15,
+   "tasks": [
+    101,
+    103
+   ]
+  },
+  "R60": {
+   "edit_op": "transform: CH2CH3 → CH2OH",
+   "direction": null,
+   "n_exec": 29,
+   "n_consistent": 21,
+   "n_inconsistent": 8,
+   "consistency_rate": 72.4,
+   "mean_delta": -0.8564683447437852,
+   "median_delta": -0.294841112732115,
+   "n_positive": 8,
+   "n_negative": 21,
+   "tasks": [
+    101,
+    104
+   ]
+  },
+  "R72": {
+   "edit_op": "transform: CH2CH3 → CH2CH2OH",
+   "direction": null,
+   "n_exec": 14,
+   "n_consistent": 14,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -1.3654285714285728,
+   "median_delta": -1.2775500000000017,
+   "n_positive": 0,
+   "n_negative": 14,
+   "tasks": [
+    101
+   ]
+  },
+  "R107": {
+   "edit_op": "replace: cyclopentane → oxolane",
+   "direction": null,
+   "n_exec": 3,
+   "n_consistent": 3,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -2.196900000000001,
+   "median_delta": -1.9282000000000015,
+   "n_positive": 0,
+   "n_negative": 3,
+   "tasks": [
+    101
+   ]
+  },
+  "R136": {
+   "edit_op": "transform: N(CH3)2 → [N+](CH3)2[O-]",
+   "direction": null,
+   "n_exec": 6,
+   "n_consistent": 6,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.27694999999999953,
+   "median_delta": -0.11220000000000052,
+   "n_positive": 2,
+   "n_negative": 4,
+   "tasks": [
+    101,
+    108
+   ]
+  },
+  "33": {
+   "edit_op": "replace: cyclohexane → morpholine",
+   "direction": null,
+   "n_exec": 286,
+   "n_consistent": 286,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.8673300699300699,
+   "median_delta": 1.0,
+   "n_positive": 276,
+   "n_negative": 10,
+   "tasks": [
+    101,
+    102,
+    107,
+    108
+   ]
+  },
+  "21": {
+   "edit_op": "replace: cyclohexane → oxane",
+   "direction": null,
+   "n_exec": 22,
+   "n_consistent": 20,
+   "n_inconsistent": 2,
+   "consistency_rate": 90.9,
+   "mean_delta": -0.07516111664043158,
+   "median_delta": 0.08800255411502478,
+   "n_positive": 18,
+   "n_negative": 4,
+   "tasks": [
+    101,
+    103
+   ]
+  },
+  "20": {
+   "edit_op": "+SO2NH2@meta",
+   "direction": null,
+   "n_exec": 204,
+   "n_consistent": 190,
+   "n_inconsistent": 4,
+   "consistency_rate": 93.1,
+   "mean_delta": 0.8286233333333334,
+   "median_delta": 1.0,
+   "n_positive": 186,
+   "n_negative": 8,
+   "tasks": [
+    101,
+    102,
+    105,
+    108
+   ]
+  },
+  "R79": {
+   "edit_op": "+CN@para",
+   "direction": null,
+   "n_exec": 41,
+   "n_consistent": 41,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.2995503849971263,
+   "median_delta": 0.1641095543517488,
+   "n_positive": 36,
+   "n_negative": 5,
+   "tasks": [
+    101,
+    103,
+    108
+   ]
+  },
+  "R287": {
+   "edit_op": "+CN@ortho",
+   "direction": null,
+   "n_exec": 5,
+   "n_consistent": 5,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -2.2027600000000023,
+   "median_delta": -2.094500000000002,
+   "n_positive": 0,
+   "n_negative": 5,
+   "tasks": [
+    101
+   ]
+  },
+  "R29": {
+   "edit_op": "transform: CH2CH3 → CH2CH2OH",
+   "direction": null,
+   "n_exec": 11,
+   "n_consistent": 8,
+   "n_inconsistent": 0,
+   "consistency_rate": 72.7,
+   "mean_delta": -10.828381818181818,
+   "median_delta": -2.6169000000000002,
+   "n_positive": 0,
+   "n_negative": 8,
+   "tasks": [
+    101,
+    105
+   ]
+  },
+  "R49": {
+   "edit_op": "transform: CH2CH3 → CH2OH",
+   "direction": null,
+   "n_exec": 3,
+   "n_consistent": 3,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -2.897500000000001,
+   "median_delta": -2.883300000000002,
+   "n_positive": 0,
+   "n_negative": 3,
+   "tasks": [
+    101
+   ]
+  },
+  "R90": {
+   "edit_op": "transform: CH2CH3 → CH2NH2",
+   "direction": null,
+   "n_exec": 3,
+   "n_consistent": 3,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -2.9310999999999994,
+   "median_delta": -2.916900000000002,
+   "n_positive": 0,
+   "n_negative": 3,
+   "tasks": [
+    101
+   ]
+  },
+  "R19": {
+   "edit_op": "ring_contraction",
+   "direction": null,
+   "n_exec": 13,
+   "n_consistent": 13,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -29.81503100829621,
+   "median_delta": -34.14,
+   "n_positive": 0,
+   "n_negative": 13,
+   "tasks": [
+    101,
+    104,
+    105
+   ]
+  },
+  "R43": {
+   "edit_op": "replace: cyclohexane → oxane",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 2,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -2.7922500000000037,
+   "median_delta": -2.7922500000000037,
+   "n_positive": 0,
+   "n_negative": 2,
+   "tasks": [
+    101
+   ]
+  },
+  "R68": {
+   "edit_op": "replace: cyclohexane → morpholine",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 2,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -3.2192500000000037,
+   "median_delta": -3.2192500000000037,
+   "n_positive": 0,
+   "n_negative": 2,
+   "tasks": [
+    101
+   ]
+  },
+  "7": {
+   "edit_op": "ring_fusion: benzene",
+   "direction": null,
+   "n_exec": 508,
+   "n_consistent": 470,
+   "n_inconsistent": 38,
+   "consistency_rate": 92.5,
+   "mean_delta": 1.0216755018365913,
+   "median_delta": 1.153200000000001,
+   "n_positive": 466,
+   "n_negative": 42,
+   "tasks": [
+    102,
+    103,
+    104,
+    106,
+    107,
+    108
+   ]
+  },
+  "2": {
+   "edit_op": "+CH3@meta",
+   "direction": null,
+   "n_exec": 7524,
+   "n_consistent": 5040,
+   "n_inconsistent": 2482,
+   "consistency_rate": 67.0,
+   "mean_delta": 1.0175366981324347,
+   "median_delta": 0.3084200000000008,
+   "n_positive": 8051,
+   "n_negative": 4497,
+   "tasks": [
+    102,
+    103,
+    105,
+    107,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206
+   ]
+  },
+  "60": {
+   "edit_op": "transform: CH2OH → CHO",
+   "direction": null,
+   "n_exec": 30,
+   "n_consistent": 30,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 2.9079600000000037,
+   "median_delta": 3.229900000000005,
+   "n_positive": 30,
+   "n_negative": 0,
+   "tasks": [
+    102,
+    107
+   ]
+  },
+  "40": {
+   "edit_op": "transform: CH2OH → CH2Cl",
+   "direction": null,
+   "n_exec": 20,
+   "n_consistent": 20,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 1.289190000000001,
+   "median_delta": 1.246500000000001,
+   "n_positive": 20,
+   "n_negative": 0,
+   "tasks": [
+    102,
+    107
+   ]
+  },
+  "31": {
+   "edit_op": "transform: COCH3 → CH2CH3",
+   "direction": null,
+   "n_exec": 126,
+   "n_consistent": 126,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.5537777777777779,
+   "median_delta": 1.0,
+   "n_positive": 124,
+   "n_negative": 2,
+   "tasks": [
+    102,
+    105,
+    108
+   ]
+  },
+  "13": {
+   "edit_op": "transform: OH → OCH3",
+   "direction": null,
+   "n_exec": 33,
+   "n_consistent": 26,
+   "n_inconsistent": 7,
+   "consistency_rate": 78.8,
+   "mean_delta": -6.320538815115114,
+   "median_delta": -0.16570000000000107,
+   "n_positive": 15,
+   "n_negative": 18,
+   "tasks": [
+    102,
+    103,
+    105,
+    107
+   ]
+  },
+  "36": {
+   "edit_op": "transform: OCH3 → CH3",
+   "direction": null,
+   "n_exec": 936,
+   "n_consistent": 262,
+   "n_inconsistent": 674,
+   "consistency_rate": 28.0,
+   "mean_delta": 2.2932661775480208,
+   "median_delta": -0.006671761523371567,
+   "n_positive": 280,
+   "n_negative": 656,
+   "tasks": [
+    102,
+    103,
+    104,
+    105
+   ]
+  },
+  "86": {
+   "edit_op": "+C@para",
+   "direction": null,
+   "n_exec": 42,
+   "n_consistent": 42,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.2231615660943646,
+   "median_delta": 0.30842000000000036,
+   "n_positive": 34,
+   "n_negative": 8,
+   "tasks": [
+    102,
+    104,
+    105
+   ]
+  },
+  "72": {
+   "edit_op": "+CCC@para",
+   "direction": null,
+   "n_exec": 6,
+   "n_consistent": 6,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.25598593451542023,
+   "median_delta": -0.09018925764219698,
+   "n_positive": 2,
+   "n_negative": 4,
+   "tasks": [
+    102,
+    104
+   ]
+  },
+  "12": {
+   "edit_op": "replace: morpholine → piperidine",
+   "direction": null,
+   "n_exec": 28,
+   "n_consistent": 10,
+   "n_inconsistent": 18,
+   "consistency_rate": 35.7,
+   "mean_delta": 0.25129763535791805,
+   "median_delta": -0.01833183020791085,
+   "n_positive": 10,
+   "n_negative": 18,
+   "tasks": [
+    102,
+    103,
+    108
+   ]
+  },
+  "5": {
+   "edit_op": "replace: furan → thiophene",
+   "direction": null,
+   "n_exec": 72,
+   "n_consistent": 72,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.7470521719661986,
+   "median_delta": 0.46850000000000036,
+   "n_positive": 66,
+   "n_negative": 6,
+   "tasks": [
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108
+   ]
+  },
+  "0": {
+   "edit_op": "+Cl@ortho",
+   "direction": null,
+   "n_exec": 9681,
+   "n_consistent": 6663,
+   "n_inconsistent": 3009,
+   "consistency_rate": 68.8,
+   "mean_delta": 0.5749618722707412,
+   "median_delta": 0.0,
+   "n_positive": 7804,
+   "n_negative": 5529,
+   "tasks": [
+    102,
+    103,
+    105,
+    106,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206
+   ]
+  },
+  "22": {
+   "edit_op": "transform: CH2OH → CHO",
+   "direction": null,
+   "n_exec": 28,
+   "n_consistent": 28,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 9.673394747453532,
+   "median_delta": 0.5587383495079805,
+   "n_positive": 24,
+   "n_negative": 4,
+   "tasks": [
+    102,
+    103,
+    104,
+    106,
+    107
+   ]
+  },
+  "R8": {
+   "edit_op": "ring_fusion: benzene",
+   "direction": null,
+   "n_exec": 45,
+   "n_consistent": 45,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.9342769255112203,
+   "median_delta": 0.10934755582403743,
+   "n_positive": 45,
+   "n_negative": 0,
+   "tasks": [
+    102,
+    103,
+    107,
+    108
+   ]
+  },
+  "14": {
+   "edit_op": "ring_fusion: benzene",
+   "direction": null,
+   "n_exec": 228,
+   "n_consistent": 226,
+   "n_inconsistent": 2,
+   "consistency_rate": 99.1,
+   "mean_delta": 1.039984210526316,
+   "median_delta": 1.0,
+   "n_positive": 222,
+   "n_negative": 6,
+   "tasks": [
+    102,
+    105,
+    106,
+    107,
+    108
+   ]
+  },
+  "R1": {
+   "edit_op": "+Cl@ortho",
+   "direction": null,
+   "n_exec": 723,
+   "n_consistent": 292,
+   "n_inconsistent": 431,
+   "consistency_rate": 40.4,
+   "mean_delta": -0.14781372574142695,
+   "median_delta": -0.010092487664634109,
+   "n_positive": 292,
+   "n_negative": 431,
+   "tasks": [
+    102,
+    103,
+    106,
+    107,
+    108
+   ]
+  },
+  "R2": {
+   "edit_op": "+CF3@para",
+   "direction": null,
+   "n_exec": 241,
+   "n_consistent": 214,
+   "n_inconsistent": 27,
+   "consistency_rate": 88.8,
+   "mean_delta": -0.8049117842323652,
+   "median_delta": 2.0,
+   "n_positive": 214,
+   "n_negative": 27,
+   "tasks": [
+    102,
+    106,
+    107,
+    108
+   ]
+  },
+  "R3": {
+   "edit_op": "+CH3@meta",
+   "direction": null,
+   "n_exec": 308,
+   "n_consistent": 117,
+   "n_inconsistent": 191,
+   "consistency_rate": 38.0,
+   "mean_delta": -1.694981882713944,
+   "median_delta": -0.04923384794288199,
+   "n_positive": 117,
+   "n_negative": 191,
+   "tasks": [
+    102,
+    103,
+    106,
+    107,
+    108
+   ]
+  },
+  "R21": {
+   "edit_op": "+CF3@meta",
+   "direction": null,
+   "n_exec": 152,
+   "n_consistent": 80,
+   "n_inconsistent": 72,
+   "consistency_rate": 52.6,
+   "mean_delta": -0.11672599225705002,
+   "median_delta": 0.001963552791623524,
+   "n_positive": 80,
+   "n_negative": 72,
+   "tasks": [
+    102,
+    103,
+    106,
+    108
+   ]
+  },
+  "24": {
+   "edit_op": "+Br@alpha",
+   "direction": null,
+   "n_exec": 59,
+   "n_consistent": 59,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.05456987435526571,
+   "median_delta": -0.1749145991009604,
+   "n_positive": 8,
+   "n_negative": 51,
+   "tasks": [
+    102,
+    104,
+    108
+   ]
+  },
+  "83": {
+   "edit_op": "+Cl@alpha",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 2,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.21729999999999983,
+   "median_delta": 0.21729999999999983,
+   "n_positive": 2,
+   "n_negative": 0,
+   "tasks": [
+    102
+   ]
+  },
+  "8": {
+   "edit_op": "ring_expansion",
+   "direction": null,
+   "n_exec": 452,
+   "n_consistent": 452,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.21986769911504425,
+   "median_delta": 1.0,
+   "n_positive": 442,
+   "n_negative": 10,
+   "tasks": [
+    102,
+    105,
+    107,
+    108
+   ]
+  },
+  "26": {
+   "edit_op": "transform: NH2 → N(CH3)2",
+   "direction": null,
+   "n_exec": 192,
+   "n_consistent": 98,
+   "n_inconsistent": 94,
+   "consistency_rate": 51.0,
+   "mean_delta": -0.004265505578237419,
+   "median_delta": -0.002870965153878524,
+   "n_positive": 76,
+   "n_negative": 116,
+   "tasks": [
+    102,
+    103,
+    105,
+    108
+   ]
+  },
+  "32": {
+   "edit_op": "transform: NH2 → N(CH3)2",
+   "direction": null,
+   "n_exec": 18,
+   "n_consistent": 18,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -12.53348720214665,
+   "median_delta": -22.779999999999987,
+   "n_positive": 8,
+   "n_negative": 10,
+   "tasks": [
+    102,
+    103,
+    105
+   ]
+  },
+  "66": {
+   "edit_op": "+Br@ortho",
+   "direction": null,
+   "n_exec": 4,
+   "n_consistent": 4,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.7625000000000006,
+   "median_delta": 0.7625000000000006,
+   "n_positive": 4,
+   "n_negative": 0,
+   "tasks": [
+    102
+   ]
+  },
+  "R104": {
+   "edit_op": "transform: C(=O) → CH2",
+   "direction": null,
+   "n_exec": 78,
+   "n_consistent": 14,
+   "n_inconsistent": 64,
+   "consistency_rate": 17.9,
+   "mean_delta": -0.03776603792282466,
+   "median_delta": -0.018546664088501474,
+   "n_positive": 14,
+   "n_negative": 64,
+   "tasks": [
+    102,
+    103
+   ]
+  },
+  "R26": {
+   "edit_op": "transform: OH → OCH3",
+   "direction": null,
+   "n_exec": 4,
+   "n_consistent": 3,
+   "n_inconsistent": 1,
+   "consistency_rate": 75.0,
+   "mean_delta": 2.18927,
+   "median_delta": 3.0,
+   "n_positive": 3,
+   "n_negative": 1,
+   "tasks": [
+    102,
+    107
+   ]
+  },
+  "R35": {
+   "edit_op": "transform: CH2OH → CH2F",
+   "direction": null,
+   "n_exec": 31,
+   "n_consistent": 4,
+   "n_inconsistent": 27,
+   "consistency_rate": 12.9,
+   "mean_delta": 153.57404036668993,
+   "median_delta": 68.83,
+   "n_positive": 20,
+   "n_negative": 11,
+   "tasks": [
+    102,
+    103,
+    105
+   ]
+  },
+  "R48": {
+   "edit_op": "transform: CH2OH → CHO",
+   "direction": null,
+   "n_exec": 1,
+   "n_consistent": 1,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 3.518280000000004,
+   "median_delta": 3.518280000000004,
+   "n_positive": 1,
+   "n_negative": 0,
+   "tasks": [
+    102
+   ]
+  },
+  "R54": {
+   "edit_op": "transform: OH → OCH3",
+   "direction": null,
+   "n_exec": 4,
+   "n_consistent": 3,
+   "n_inconsistent": 1,
+   "consistency_rate": 75.0,
+   "mean_delta": -0.017923727804525946,
+   "median_delta": 0.057075029593965265,
+   "n_positive": 3,
+   "n_negative": 1,
+   "tasks": [
+    102,
+    103
+   ]
+  },
+  "R4": {
+   "edit_op": "replace: pyridine → benzene",
+   "direction": null,
+   "n_exec": 125,
+   "n_consistent": 116,
+   "n_inconsistent": 9,
+   "consistency_rate": 92.8,
+   "mean_delta": 4.093683999999999,
+   "median_delta": 2.0,
+   "n_positive": 116,
+   "n_negative": 9,
+   "tasks": [
+    102,
+    106,
+    107,
+    108
+   ]
+  },
+  "35": {
+   "edit_op": "transform: COOCH3 → CONH2",
+   "direction": null,
+   "n_exec": 56,
+   "n_consistent": 46,
+   "n_inconsistent": 8,
+   "consistency_rate": 82.1,
+   "mean_delta": 11.718444503083898,
+   "median_delta": 0.10408654090697533,
+   "n_positive": 46,
+   "n_negative": 8,
+   "tasks": [
+    103,
+    106,
+    107,
+    108
+   ]
+  },
+  "R27": {
+   "edit_op": "+F@para",
+   "direction": null,
+   "n_exec": 279,
+   "n_consistent": 59,
+   "n_inconsistent": 220,
+   "consistency_rate": 21.1,
+   "mean_delta": -0.05417825024913005,
+   "median_delta": -0.019725718805329473,
+   "n_positive": 59,
+   "n_negative": 220,
+   "tasks": [
+    103
+   ]
+  },
+  "R42": {
+   "edit_op": "+CH3@para",
+   "direction": null,
+   "n_exec": 270,
+   "n_consistent": 34,
+   "n_inconsistent": 175,
+   "consistency_rate": 12.6,
+   "mean_delta": 0.052795843993176494,
+   "median_delta": -0.011680522526613557,
+   "n_positive": 37,
+   "n_negative": 177,
+   "tasks": [
+    103,
+    107
+   ]
+  },
+  "R78": {
+   "edit_op": "replace: benzene → pyridine",
+   "direction": null,
+   "n_exec": 330,
+   "n_consistent": 65,
+   "n_inconsistent": 265,
+   "consistency_rate": 19.7,
+   "mean_delta": -0.0668524509744224,
+   "median_delta": -0.03171591922288319,
+   "n_positive": 65,
+   "n_negative": 265,
+   "tasks": [
+    103
+   ]
+  },
+  "R83": {
+   "edit_op": "+OH@para",
+   "direction": null,
+   "n_exec": 201,
+   "n_consistent": 39,
+   "n_inconsistent": 160,
+   "consistency_rate": 19.4,
+   "mean_delta": 0.01739902064879078,
+   "median_delta": -0.1059387873224622,
+   "n_positive": 39,
+   "n_negative": 160,
+   "tasks": [
+    103,
+    107
+   ]
+  },
+  "49": {
+   "edit_op": "replace: thiophene → thiazole",
+   "direction": null,
+   "n_exec": 235,
+   "n_consistent": 127,
+   "n_inconsistent": 108,
+   "consistency_rate": 54.0,
+   "mean_delta": -0.07356453194789717,
+   "median_delta": -0.017205208541155148,
+   "n_positive": 72,
+   "n_negative": 163,
+   "tasks": [
+    103,
+    104,
+    105,
+    108
+   ]
+  },
+  "48": {
+   "edit_op": "replace: furan → oxazole",
+   "direction": null,
+   "n_exec": 74,
+   "n_consistent": 48,
+   "n_inconsistent": 26,
+   "consistency_rate": 64.9,
+   "mean_delta": 0.8909813996016667,
+   "median_delta": 0.037280470289948076,
+   "n_positive": 48,
+   "n_negative": 26,
+   "tasks": [
+    103,
+    107,
+    108
+   ]
+  },
+  "R23": {
+   "edit_op": "replace: furan → tetrahydrofuran",
+   "direction": null,
+   "n_exec": 36,
+   "n_consistent": 11,
+   "n_inconsistent": 25,
+   "consistency_rate": 30.6,
+   "mean_delta": -0.018498782935927553,
+   "median_delta": -0.05950946267949342,
+   "n_positive": 11,
+   "n_negative": 25,
+   "tasks": [
+    103
+   ]
+  },
+  "R36": {
+   "edit_op": "replace: furan → tetrahydrofuran",
+   "direction": null,
+   "n_exec": 54,
+   "n_consistent": 25,
+   "n_inconsistent": 29,
+   "consistency_rate": 46.3,
+   "mean_delta": 23.95742577712133,
+   "median_delta": 0.03557787407135793,
+   "n_positive": 28,
+   "n_negative": 26,
+   "tasks": [
+    103,
+    105,
+    108
+   ]
+  },
+  "R103": {
+   "edit_op": "replace: furan → oxazole",
+   "direction": null,
+   "n_exec": 44,
+   "n_consistent": 15,
+   "n_inconsistent": 29,
+   "consistency_rate": 34.1,
+   "mean_delta": -0.053296113905837134,
+   "median_delta": -0.05670318408578334,
+   "n_positive": 15,
+   "n_negative": 29,
+   "tasks": [
+    103
+   ]
+  },
+  "R52": {
+   "edit_op": "replace: thiophene → thiazole",
+   "direction": null,
+   "n_exec": 179,
+   "n_consistent": 35,
+   "n_inconsistent": 144,
+   "consistency_rate": 19.6,
+   "mean_delta": -0.1384253686498929,
+   "median_delta": -0.11966042367933472,
+   "n_positive": 35,
+   "n_negative": 144,
+   "tasks": [
+    103,
+    108
+   ]
+  },
+  "R238": {
+   "edit_op": "+F@ortho",
+   "direction": null,
+   "n_exec": 59,
+   "n_consistent": 3,
+   "n_inconsistent": 56,
+   "consistency_rate": 5.1,
+   "mean_delta": -0.04162267896311407,
+   "median_delta": -0.03338134891447708,
+   "n_positive": 3,
+   "n_negative": 56,
+   "tasks": [
+    103
+   ]
+  },
+  "87": {
+   "edit_op": "+OMe@para",
+   "direction": null,
+   "n_exec": 18,
+   "n_consistent": 14,
+   "n_inconsistent": 4,
+   "consistency_rate": 77.8,
+   "mean_delta": -4.182918428068628,
+   "median_delta": 2.0,
+   "n_positive": 10,
+   "n_negative": 8,
+   "tasks": [
+    103,
+    105,
+    108
+   ]
+  },
+  "R161": {
+   "edit_op": "replace: cyclopentane → pyrrolidine",
+   "direction": null,
+   "n_exec": 7,
+   "n_consistent": 0,
+   "n_inconsistent": 7,
+   "consistency_rate": 0.0,
+   "mean_delta": -0.11412395594060645,
+   "median_delta": -0.13483932185389313,
+   "n_positive": 0,
+   "n_negative": 7,
+   "tasks": [
+    103
+   ]
+  },
+  "10": {
+   "edit_op": "replace: thiophene → pyridine",
+   "direction": null,
+   "n_exec": 254,
+   "n_consistent": 246,
+   "n_inconsistent": 8,
+   "consistency_rate": 96.9,
+   "mean_delta": -1.8926607038612488,
+   "median_delta": 1.0,
+   "n_positive": 194,
+   "n_negative": 60,
+   "tasks": [
+    103,
+    105,
+    108
+   ]
+  },
+  "R6": {
+   "edit_op": "transform: NO2 → NH2",
+   "direction": null,
+   "n_exec": 56,
+   "n_consistent": 56,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.26697972125151137,
+   "median_delta": 0.15959575214223765,
+   "n_positive": 56,
+   "n_negative": 0,
+   "tasks": [
+    103,
+    107,
+    108
+   ]
+  },
+  "R39": {
+   "edit_op": "transform: NO2 → NH2",
+   "direction": null,
+   "n_exec": 57,
+   "n_consistent": 57,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.29519618986098956,
+   "median_delta": 0.15959575214223765,
+   "n_positive": 57,
+   "n_negative": 0,
+   "tasks": [
+    103,
+    108
+   ]
+  },
+  "R53": {
+   "edit_op": "transform: NO2 → NH2",
+   "direction": null,
+   "n_exec": 29,
+   "n_consistent": 29,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.25156433740973067,
+   "median_delta": 0.1641095543517488,
+   "n_positive": 29,
+   "n_negative": 0,
+   "tasks": [
+    103,
+    108
+   ]
+  },
+  "R41": {
+   "edit_op": "transform: COOH → CONH2",
+   "direction": null,
+   "n_exec": 21,
+   "n_consistent": 3,
+   "n_inconsistent": 18,
+   "consistency_rate": 14.3,
+   "mean_delta": -0.6160755206167715,
+   "median_delta": -0.7180822896052902,
+   "n_positive": 3,
+   "n_negative": 18,
+   "tasks": [
+    103
+   ]
+  },
+  "91": {
+   "edit_op": "+*C1CCN(C)CC1@meta",
+   "direction": null,
+   "n_exec": 12,
+   "n_consistent": 4,
+   "n_inconsistent": 8,
+   "consistency_rate": 33.3,
+   "mean_delta": 0.19707828385035278,
+   "median_delta": -0.1834116867811587,
+   "n_positive": 4,
+   "n_negative": 8,
+   "tasks": [
+    103,
+    108
+   ]
+  },
+  "R9": {
+   "edit_op": "transform: COOH → CH2OH",
+   "direction": null,
+   "n_exec": 279,
+   "n_consistent": 164,
+   "n_inconsistent": 115,
+   "consistency_rate": 58.8,
+   "mean_delta": 0.7683795957246313,
+   "median_delta": 1.0,
+   "n_positive": 164,
+   "n_negative": 115,
+   "tasks": [
+    103,
+    107,
+    108
+   ]
+  },
+  "R18": {
+   "edit_op": "transform: NH2 → NHCH3",
+   "direction": null,
+   "n_exec": 140,
+   "n_consistent": 0,
+   "n_inconsistent": 140,
+   "consistency_rate": 0.0,
+   "mean_delta": 33.494856201334066,
+   "median_delta": -0.5719165877082427,
+   "n_positive": 16,
+   "n_negative": 124,
+   "tasks": [
+    103,
+    105
+   ]
+  },
+  "R38": {
+   "edit_op": "transform: COOH → C#N",
+   "direction": null,
+   "n_exec": 176,
+   "n_consistent": 63,
+   "n_inconsistent": 111,
+   "consistency_rate": 35.8,
+   "mean_delta": -0.21324418168496173,
+   "median_delta": -0.45290622622997856,
+   "n_positive": 61,
+   "n_negative": 113,
+   "tasks": [
+    103,
+    105,
+    108
+   ]
+  },
+  "R69": {
+   "edit_op": "transform: OH → H",
+   "direction": null,
+   "n_exec": 150,
+   "n_consistent": 6,
+   "n_inconsistent": 144,
+   "consistency_rate": 4.0,
+   "mean_delta": -0.44168364296078577,
+   "median_delta": -0.5295711070024259,
+   "n_positive": 6,
+   "n_negative": 144,
+   "tasks": [
+    103,
+    108
+   ]
+  },
+  "R47": {
+   "edit_op": "replace: succinimide → pyrrolidine",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 0,
+   "n_inconsistent": 2,
+   "consistency_rate": 0.0,
+   "mean_delta": -0.5496498871752962,
+   "median_delta": -0.5496498871752962,
+   "n_positive": 0,
+   "n_negative": 2,
+   "tasks": [
+    103
+   ]
+  },
+  "R7": {
+   "edit_op": "replace: isoxazole → furan",
+   "direction": null,
+   "n_exec": 25,
+   "n_consistent": 8,
+   "n_inconsistent": 13,
+   "consistency_rate": 32.0,
+   "mean_delta": 0.26800820432388534,
+   "median_delta": -0.0021167298614594987,
+   "n_positive": 8,
+   "n_negative": 13,
+   "tasks": [
+    103,
+    107,
+    108
+   ]
+  },
+  "18": {
+   "edit_op": "transform: OH → H",
+   "direction": null,
+   "n_exec": 221,
+   "n_consistent": 209,
+   "n_inconsistent": 12,
+   "consistency_rate": 94.6,
+   "mean_delta": 34.516986062408186,
+   "median_delta": 43.08999999999999,
+   "n_positive": 203,
+   "n_negative": 18,
+   "tasks": [
+    103,
+    104,
+    105,
+    106,
+    108
+   ]
+  },
+  "134": {
+   "edit_op": "chain_length: (target=sidechain) -1C",
+   "direction": null,
+   "n_exec": 248,
+   "n_consistent": 176,
+   "n_inconsistent": 72,
+   "consistency_rate": 71.0,
+   "mean_delta": 0.014369741039305028,
+   "median_delta": 0.012845164982485113,
+   "n_positive": 176,
+   "n_negative": 72,
+   "tasks": [
+    103
+   ]
+  },
+  "R65": {
+   "edit_op": "transform: OCH3 → CH3",
+   "direction": null,
+   "n_exec": 138,
+   "n_consistent": 99,
+   "n_inconsistent": 39,
+   "consistency_rate": 71.7,
+   "mean_delta": 0.13273443760664738,
+   "median_delta": 0.025206663206439384,
+   "n_positive": 101,
+   "n_negative": 37,
+   "tasks": [
+    103,
+    105,
+    108
+   ]
+  },
+  "129": {
+   "edit_op": "transform: OCH3 → CH3",
+   "direction": null,
+   "n_exec": 18,
+   "n_consistent": 14,
+   "n_inconsistent": 4,
+   "consistency_rate": 77.8,
+   "mean_delta": 0.03788782199488548,
+   "median_delta": 0.02242546982843796,
+   "n_positive": 14,
+   "n_negative": 4,
+   "tasks": [
+    103
+   ]
+  },
+  "R58": {
+   "edit_op": "replace: morpholine → piperidine",
+   "direction": null,
+   "n_exec": 14,
+   "n_consistent": 10,
+   "n_inconsistent": 4,
+   "consistency_rate": 71.4,
+   "mean_delta": -0.7032180768710392,
+   "median_delta": 0.02183172228451158,
+   "n_positive": 9,
+   "n_negative": 5,
+   "tasks": [
+    103,
+    105
+   ]
+  },
+  "R63": {
+   "edit_op": "replace: piperidine → morpholine",
+   "direction": null,
+   "n_exec": 51,
+   "n_consistent": 9,
+   "n_inconsistent": 42,
+   "consistency_rate": 17.6,
+   "mean_delta": -0.05945722231533219,
+   "median_delta": -0.04237977722613728,
+   "n_positive": 9,
+   "n_negative": 42,
+   "tasks": [
+    103
+   ]
+  },
+  "113": {
+   "edit_op": "+NH2@para",
+   "direction": null,
+   "n_exec": 8,
+   "n_consistent": 0,
+   "n_inconsistent": 8,
+   "consistency_rate": 0.0,
+   "mean_delta": -0.13185140687039754,
+   "median_delta": -0.13185140687039754,
+   "n_positive": 0,
+   "n_negative": 8,
+   "tasks": [
+    103
+   ]
+  },
+  "R127": {
+   "edit_op": "replace: piperazine → morpholine",
+   "direction": null,
+   "n_exec": 55,
+   "n_consistent": 3,
+   "n_inconsistent": 52,
+   "consistency_rate": 5.5,
+   "mean_delta": -0.11061393520324386,
+   "median_delta": -0.1054599504353767,
+   "n_positive": 3,
+   "n_negative": 52,
+   "tasks": [
+    103
+   ]
+  },
+  "41": {
+   "edit_op": "+OH@para",
+   "direction": null,
+   "n_exec": 122,
+   "n_consistent": 48,
+   "n_inconsistent": 64,
+   "consistency_rate": 39.3,
+   "mean_delta": 0.3268933851855021,
+   "median_delta": -0.02065913687345311,
+   "n_positive": 48,
+   "n_negative": 64,
+   "tasks": [
+    103,
+    108
+   ]
+  },
+  "R93": {
+   "edit_op": "transform: CHO → CH2OH",
+   "direction": null,
+   "n_exec": 18,
+   "n_consistent": 18,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.8446174337330974,
+   "median_delta": 0.057075029593965265,
+   "n_positive": 18,
+   "n_negative": 0,
+   "tasks": [
+    103,
+    107,
+    108
+   ]
+  },
+  "R169": {
+   "edit_op": "transform: CHO → CH2OH",
+   "direction": null,
+   "n_exec": 8,
+   "n_consistent": 8,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.003986089801732096,
+   "median_delta": 0.003986089801732096,
+   "n_positive": 8,
+   "n_negative": 0,
+   "tasks": [
+    103
+   ]
+  },
+  "R67": {
+   "edit_op": "transform: COOCH3 → CONH2",
+   "direction": null,
+   "n_exec": 17,
+   "n_consistent": 9,
+   "n_inconsistent": 8,
+   "consistency_rate": 52.9,
+   "mean_delta": 0.013996172256142985,
+   "median_delta": 0.029701448438536393,
+   "n_positive": 9,
+   "n_negative": 8,
+   "tasks": [
+    103
+   ]
+  },
+  "R56": {
+   "edit_op": "replace: cyclohexane → tetrahydropyran",
+   "direction": null,
+   "n_exec": 11,
+   "n_consistent": 0,
+   "n_inconsistent": 11,
+   "consistency_rate": 0.0,
+   "mean_delta": -0.015155557477446357,
+   "median_delta": -0.022478387751915352,
+   "n_positive": 0,
+   "n_negative": 11,
+   "tasks": [
+    103
+   ]
+  },
+  "R105": {
+   "edit_op": "replace: pyrrole → pyridine",
+   "direction": null,
+   "n_exec": 82,
+   "n_consistent": 71,
+   "n_inconsistent": 11,
+   "consistency_rate": 86.6,
+   "mean_delta": 2.6442838957054575,
+   "median_delta": 3.0,
+   "n_positive": 71,
+   "n_negative": 11,
+   "tasks": [
+    103,
+    107
+   ]
+  },
+  "R140": {
+   "edit_op": "replace: pyrrole → pyrrolidine",
+   "direction": null,
+   "n_exec": 11,
+   "n_consistent": 11,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.13661516693417097,
+   "median_delta": 0.09865971193731704,
+   "n_positive": 11,
+   "n_negative": 0,
+   "tasks": [
+    103
+   ]
+  },
+  "R51": {
+   "edit_op": "transform: COOCH3 → OCH3",
+   "direction": null,
+   "n_exec": 8,
+   "n_consistent": 5,
+   "n_inconsistent": 3,
+   "consistency_rate": 62.5,
+   "mean_delta": -0.04530661051875906,
+   "median_delta": 0.05593032065940018,
+   "n_positive": 5,
+   "n_negative": 3,
+   "tasks": [
+    103
+   ]
+  },
+  "R66": {
+   "edit_op": "transform: NHNH2 → NH2",
+   "direction": null,
+   "n_exec": 251,
+   "n_consistent": 152,
+   "n_inconsistent": 71,
+   "consistency_rate": 60.6,
+   "mean_delta": 0.6003673759656203,
+   "median_delta": -2.749999999999993,
+   "n_positive": 80,
+   "n_negative": 143,
+   "tasks": [
+    103,
+    105,
+    107,
+    108
+   ]
+  },
+  "R5": {
+   "edit_op": "replace: pyridazine → pyridine",
+   "direction": null,
+   "n_exec": 133,
+   "n_consistent": 101,
+   "n_inconsistent": 26,
+   "consistency_rate": 75.9,
+   "mean_delta": -1.958398501880463,
+   "median_delta": 2.0,
+   "n_positive": 101,
+   "n_negative": 26,
+   "tasks": [
+    103,
+    106,
+    107
+   ]
+  },
+  "65": {
+   "edit_op": "replace: azepane → piperidine",
+   "direction": null,
+   "n_exec": 22,
+   "n_consistent": 22,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 1.2783023577544732,
+   "median_delta": 2.0,
+   "n_positive": 22,
+   "n_negative": 0,
+   "tasks": [
+    103,
+    107,
+    108
+   ]
+  },
+  "R24": {
+   "edit_op": "transform: CHO → CH2OH",
+   "direction": null,
+   "n_exec": 17,
+   "n_consistent": 17,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.6402330182331836,
+   "median_delta": 0.11087977554918005,
+   "n_positive": 17,
+   "n_negative": 0,
+   "tasks": [
+    103,
+    108
+   ]
+  },
+  "R108": {
+   "edit_op": "transform: NHNH2 → NHCOCH3",
+   "direction": null,
+   "n_exec": 3,
+   "n_consistent": 0,
+   "n_inconsistent": 3,
+   "consistency_rate": 0.0,
+   "mean_delta": -0.1652786802257646,
+   "median_delta": -0.18602416646330355,
+   "n_positive": 0,
+   "n_negative": 3,
+   "tasks": [
+    103
+   ]
+  },
+  "R185": {
+   "edit_op": "transform: NHNH2 → NH2",
+   "direction": null,
+   "n_exec": 3,
+   "n_consistent": 3,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.01558789716828346,
+   "median_delta": 0.01558789716828346,
+   "n_positive": 3,
+   "n_negative": 0,
+   "tasks": [
+    103
+   ]
+  },
+  "105": {
+   "edit_op": "+CC(C)C@para",
+   "direction": null,
+   "n_exec": 51,
+   "n_consistent": 51,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.11212310091908238,
+   "median_delta": -0.11079876594491744,
+   "n_positive": 0,
+   "n_negative": 51,
+   "tasks": [
+    104
+   ]
+  },
+  "114": {
+   "edit_op": "+CCC@para",
+   "direction": null,
+   "n_exec": 46,
+   "n_consistent": 46,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.09563656344362774,
+   "median_delta": -0.08407757935671167,
+   "n_positive": 0,
+   "n_negative": 46,
+   "tasks": [
+    104
+   ]
+  },
+  "71": {
+   "edit_op": "+CCCCCCCC@para",
+   "direction": null,
+   "n_exec": 32,
+   "n_consistent": 32,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.39642013529340253,
+   "median_delta": -0.42020397670642173,
+   "n_positive": 0,
+   "n_negative": 32,
+   "tasks": [
+    104
+   ]
+  },
+  "75": {
+   "edit_op": "ring_fusion: benzene",
+   "direction": null,
+   "n_exec": 53,
+   "n_consistent": 47,
+   "n_inconsistent": 6,
+   "consistency_rate": 88.7,
+   "mean_delta": -0.12442326732671798,
+   "median_delta": -0.16269943653845476,
+   "n_positive": 6,
+   "n_negative": 47,
+   "tasks": [
+    104
+   ]
+  },
+  "62": {
+   "edit_op": "transform: CH2OH → CH2Br",
+   "direction": null,
+   "n_exec": 26,
+   "n_consistent": 14,
+   "n_inconsistent": 12,
+   "consistency_rate": 53.8,
+   "mean_delta": 0.15313501237207916,
+   "median_delta": 0.09310447544934797,
+   "n_positive": 16,
+   "n_negative": 10,
+   "tasks": [
+    104,
+    107
+   ]
+  },
+  "81": {
+   "edit_op": "transform: CH2OH → CH2Br",
+   "direction": null,
+   "n_exec": 22,
+   "n_consistent": 10,
+   "n_inconsistent": 12,
+   "consistency_rate": 45.5,
+   "mean_delta": -0.0008404399239064623,
+   "median_delta": 0.0639552894386704,
+   "n_positive": 12,
+   "n_negative": 10,
+   "tasks": [
+    104
+   ]
+  },
+  "50": {
+   "edit_op": "transform: CH3 → CCl3",
+   "direction": null,
+   "n_exec": 361,
+   "n_consistent": 191,
+   "n_inconsistent": 0,
+   "consistency_rate": 52.9,
+   "mean_delta": 0.4465912021576777,
+   "median_delta": 0.0,
+   "n_positive": 166,
+   "n_negative": 25,
+   "tasks": [
+    104,
+    108
+   ]
+  },
+  "95": {
+   "edit_op": "+*n1cnc2c(N)ncnc21@meta",
+   "direction": null,
+   "n_exec": 4,
+   "n_consistent": 4,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.4580364905328833,
+   "median_delta": -0.4580364905328833,
+   "n_positive": 0,
+   "n_negative": 4,
+   "tasks": [
+    104
+   ]
+  },
+  "103": {
+   "edit_op": "+*CCCCN@meta",
+   "direction": null,
+   "n_exec": 4,
+   "n_consistent": 4,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.2775622395675358,
+   "median_delta": -0.2775622395675358,
+   "n_positive": 0,
+   "n_negative": 4,
+   "tasks": [
+    104
+   ]
+  },
+  "110": {
+   "edit_op": "+*CCCC(=O)O@meta",
+   "direction": null,
+   "n_exec": 4,
+   "n_consistent": 4,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.2896041144084923,
+   "median_delta": -0.2896041144084923,
+   "n_positive": 0,
+   "n_negative": 4,
+   "tasks": [
+    104
+   ]
+  },
+  "85": {
+   "edit_op": "+N=NC6H5@para",
+   "direction": null,
+   "n_exec": 6,
+   "n_consistent": 6,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.5613925274582744,
+   "median_delta": 1.0,
+   "n_positive": 4,
+   "n_negative": 2,
+   "tasks": [
+    104,
+    107
+   ]
+  },
+  "99": {
+   "edit_op": "+*n1cnc2c(N)ncnc21@para",
+   "direction": null,
+   "n_exec": 4,
+   "n_consistent": 4,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.3981385787357939,
+   "median_delta": -0.39813857873579395,
+   "n_positive": 0,
+   "n_negative": 4,
+   "tasks": [
+    104
+   ]
+  },
+  "R249": {
+   "edit_op": "+CC(C)C@para",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 2,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.06562156822516663,
+   "median_delta": -0.06562156822516663,
+   "n_positive": 0,
+   "n_negative": 2,
+   "tasks": [
+    104
+   ]
+  },
+  "R289": {
+   "edit_op": "+CCC@para",
+   "direction": null,
+   "n_exec": 4,
+   "n_consistent": 4,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.11789784718171495,
+   "median_delta": -0.08032080480624865,
+   "n_positive": 0,
+   "n_negative": 4,
+   "tasks": [
+    104
+   ]
+  },
+  "R167": {
+   "edit_op": "ring_fusion: benzene",
+   "direction": null,
+   "n_exec": 9,
+   "n_consistent": 9,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.18649040302405248,
+   "median_delta": -0.1411948539211303,
+   "n_positive": 0,
+   "n_negative": 9,
+   "tasks": [
+    104
+   ]
+  },
+  "R133": {
+   "edit_op": "+N=O@meta",
+   "direction": null,
+   "n_exec": 6,
+   "n_consistent": 6,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.15752525433824774,
+   "median_delta": -0.15464593963276924,
+   "n_positive": 0,
+   "n_negative": 6,
+   "tasks": [
+    104
+   ]
+  },
+  "R175": {
+   "edit_op": "+N=O@ortho",
+   "direction": null,
+   "n_exec": 6,
+   "n_consistent": 6,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.15752525433824774,
+   "median_delta": -0.15464593963276924,
+   "n_positive": 0,
+   "n_negative": 6,
+   "tasks": [
+    104
+   ]
+  },
+  "68": {
+   "edit_op": "+CH2Br@meta",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 2,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.16656154105888898,
+   "median_delta": -0.16656154105888898,
+   "n_positive": 0,
+   "n_negative": 2,
+   "tasks": [
+    104
+   ]
+  },
+  "R73": {
+   "edit_op": "transform: OH → OOH",
+   "direction": null,
+   "n_exec": 10,
+   "n_consistent": 10,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -12.662690913835883,
+   "median_delta": -13.326312552765094,
+   "n_positive": 2,
+   "n_negative": 8,
+   "tasks": [
+    104,
+    105,
+    107
+   ]
+  },
+  "R138": {
+   "edit_op": "transform: CH2CH3 → CH=CH2",
+   "direction": null,
+   "n_exec": 15,
+   "n_consistent": 1,
+   "n_inconsistent": 14,
+   "consistency_rate": 6.7,
+   "mean_delta": 0.11963731419985756,
+   "median_delta": 0.12763028348037087,
+   "n_positive": 14,
+   "n_negative": 1,
+   "tasks": [
+    104
+   ]
+  },
+  "R164": {
+   "edit_op": "transform: OH → OS(=O)(=O)CH3",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 2,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.0644037893665586,
+   "median_delta": -0.0644037893665586,
+   "n_positive": 0,
+   "n_negative": 2,
+   "tasks": [
+    104
+   ]
+  },
+  "R193": {
+   "edit_op": "transform: CH2CH3 → CH=CH2",
+   "direction": null,
+   "n_exec": 15,
+   "n_consistent": 2,
+   "n_inconsistent": 13,
+   "consistency_rate": 13.3,
+   "mean_delta": 0.08632769687075072,
+   "median_delta": 0.12763028348037087,
+   "n_positive": 13,
+   "n_negative": 2,
+   "tasks": [
+    104
+   ]
+  },
+  "R116": {
+   "edit_op": "transform: CH3 → CCl3",
+   "direction": null,
+   "n_exec": 7,
+   "n_consistent": 1,
+   "n_inconsistent": 6,
+   "consistency_rate": 14.3,
+   "mean_delta": -7.270627118467337,
+   "median_delta": 0.24593502845477389,
+   "n_positive": 6,
+   "n_negative": 1,
+   "tasks": [
+    104,
+    105
+   ]
+  },
+  "R124": {
+   "edit_op": "transform: CH3 → CCl3",
+   "direction": null,
+   "n_exec": 16,
+   "n_consistent": 2,
+   "n_inconsistent": 14,
+   "consistency_rate": 12.5,
+   "mean_delta": 1.355234474060317,
+   "median_delta": 0.6879675142273847,
+   "n_positive": 14,
+   "n_negative": 2,
+   "tasks": [
+    104,
+    105
+   ]
+  },
+  "89": {
+   "edit_op": "transform: NH2 → N=C=S",
+   "direction": null,
+   "n_exec": 10,
+   "n_consistent": 10,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 0.7638274421641101,
+   "median_delta": 1.0,
+   "n_positive": 8,
+   "n_negative": 2,
+   "tasks": [
+    104,
+    107
+   ]
+  },
+  "R75": {
+   "edit_op": "transform: CN → C(=NH)NH2",
+   "direction": null,
+   "n_exec": 3,
+   "n_consistent": 3,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.3544668710975229,
+   "median_delta": -0.3568278732798682,
+   "n_positive": 0,
+   "n_negative": 3,
+   "tasks": [
+    104
+   ]
+  },
+  "R46": {
+   "edit_op": "transform: C≡N → C(=NH)NH2",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 2,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.28881975611548444,
+   "median_delta": -0.28881975611548444,
+   "n_positive": 0,
+   "n_negative": 2,
+   "tasks": [
+    104
+   ]
+  },
+  "R61": {
+   "edit_op": "transform: COCH3 → COCH2Br",
+   "direction": null,
+   "n_exec": 8,
+   "n_consistent": 3,
+   "n_inconsistent": 5,
+   "consistency_rate": 37.5,
+   "mean_delta": 35.137446889564416,
+   "median_delta": 34.483893596322,
+   "n_positive": 5,
+   "n_negative": 3,
+   "tasks": [
+    104,
+    105
+   ]
+  },
+  "R62": {
+   "edit_op": "transform: NHCH3 → N(CH3)N=O",
+   "direction": null,
+   "n_exec": 6,
+   "n_consistent": 6,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.3174341235126283,
+   "median_delta": -0.3253486999521893,
+   "n_positive": 0,
+   "n_negative": 6,
+   "tasks": [
+    104
+   ]
+  },
+  "R87": {
+   "edit_op": "transform: COCH3 → C(=O)CH2Br",
+   "direction": null,
+   "n_exec": 16,
+   "n_consistent": 8,
+   "n_inconsistent": 8,
+   "consistency_rate": 50.0,
+   "mean_delta": 1.720170936986236,
+   "median_delta": -0.011609639371078562,
+   "n_positive": 8,
+   "n_negative": 8,
+   "tasks": [
+    104,
+    105
+   ]
+  },
+  "R16": {
+   "edit_op": "replace: piperidine → aziridine",
+   "direction": null,
+   "n_exec": 1,
+   "n_consistent": 1,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.17641756563307354,
+   "median_delta": -0.17641756563307354,
+   "n_positive": 0,
+   "n_negative": 1,
+   "tasks": [
+    104
+   ]
+  },
+  "R31": {
+   "edit_op": "ring_fusion: cyclohexane",
+   "direction": null,
+   "n_exec": 1,
+   "n_consistent": 1,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -0.13720338546465227,
+   "median_delta": -0.13720338546465227,
+   "n_positive": 0,
+   "n_negative": 1,
+   "tasks": [
+    104
+   ]
+  },
+  "R34": {
+   "edit_op": "replace: cyclohexane → cyclohexadecane",
+   "direction": null,
+   "n_exec": 6,
+   "n_consistent": 6,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -21.731316033019727,
+   "median_delta": -25.910000000000004,
+   "n_positive": 0,
+   "n_negative": 6,
+   "tasks": [
+    104,
+    105
+   ]
+  },
+  "34": {
+   "edit_op": "transform: NHCH3 → N(CH3)2",
+   "direction": null,
+   "n_exec": 387,
+   "n_consistent": 314,
+   "n_inconsistent": 38,
+   "consistency_rate": 81.1,
+   "mean_delta": -13.18968992248062,
+   "median_delta": -8.790000000000006,
+   "n_positive": 46,
+   "n_negative": 312,
+   "tasks": [
+    105,
+    106
+   ]
+  },
+  "51": {
+   "edit_op": "replace: hydantoin → pyrrolidin-2-one",
+   "direction": null,
+   "n_exec": 4,
+   "n_consistent": 4,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -24.705,
+   "median_delta": -24.705,
+   "n_positive": 0,
+   "n_negative": 4,
+   "tasks": [
+    105
+   ]
+  },
+  "55": {
+   "edit_op": "transform: OCH3 → CH3",
+   "direction": null,
+   "n_exec": 76,
+   "n_consistent": 76,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -9.44657894736842,
+   "median_delta": -9.229999999999997,
+   "n_positive": 2,
+   "n_negative": 74,
+   "tasks": [
+    105,
+    107
+   ]
+  },
+  "43": {
+   "edit_op": "transform: C#N → CH3",
+   "direction": null,
+   "n_exec": 42,
+   "n_consistent": 42,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -17.887619047619047,
+   "median_delta": -23.789999999999992,
+   "n_positive": 10,
+   "n_negative": 32,
+   "tasks": [
+    105,
+    107
+   ]
+  },
+  "44": {
+   "edit_op": "transform: N(CH3)2 → CH(CH3)2",
+   "direction": null,
+   "n_exec": 8,
+   "n_consistent": 8,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -3.2400000000000055,
+   "median_delta": -3.2400000000000055,
+   "n_positive": 0,
+   "n_negative": 8,
+   "tasks": [
+    105
+   ]
+  },
+  "53": {
+   "edit_op": "transform: NO2 → F",
+   "direction": null,
+   "n_exec": 28,
+   "n_consistent": 28,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -16.202857142857145,
+   "median_delta": 4.0,
+   "n_positive": 16,
+   "n_negative": 12,
+   "tasks": [
+    105,
+    107
+   ]
+  },
+  "15": {
+   "edit_op": "transform: NO2 → NH2",
+   "direction": null,
+   "n_exec": 12,
+   "n_consistent": 12,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -9.54166666666667,
+   "median_delta": -17.120000000000005,
+   "n_positive": 4,
+   "n_negative": 8,
+   "tasks": [
+    105,
+    106,
+    107
+   ]
+  },
+  "R89": {
+   "edit_op": "transform: N(CH3)2 → CH(CH3)2",
+   "direction": null,
+   "n_exec": 126,
+   "n_consistent": 77,
+   "n_inconsistent": 17,
+   "consistency_rate": 61.1,
+   "mean_delta": -4.270238095238096,
+   "median_delta": -3.240000000000002,
+   "n_positive": 17,
+   "n_negative": 77,
+   "tasks": [
+    105
+   ]
+  },
+  "R126": {
+   "edit_op": "transform: NHNH2 → NHCH3",
+   "direction": null,
+   "n_exec": 51,
+   "n_consistent": 4,
+   "n_inconsistent": 43,
+   "consistency_rate": 7.8,
+   "mean_delta": 7.305686274509803,
+   "median_delta": 8.789999999999992,
+   "n_positive": 44,
+   "n_negative": 4,
+   "tasks": [
+    105
+   ]
+  },
+  "R74": {
+   "edit_op": "transform: C#N → CHO",
+   "direction": null,
+   "n_exec": 13,
+   "n_consistent": 0,
+   "n_inconsistent": 13,
+   "consistency_rate": 0.0,
+   "mean_delta": 82.39923076923075,
+   "median_delta": 83.06999999999998,
+   "n_positive": 13,
+   "n_negative": 0,
+   "tasks": [
+    105
+   ]
+  },
+  "R88": {
+   "edit_op": "transform: C#N → CH3",
+   "direction": null,
+   "n_exec": 12,
+   "n_consistent": 12,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -24.632499999999997,
+   "median_delta": -24.674999999999997,
+   "n_positive": 0,
+   "n_negative": 12,
+   "tasks": [
+    105
+   ]
+  },
+  "R57": {
+   "edit_op": "transform: NHNH2 → NH2",
+   "direction": null,
+   "n_exec": 17,
+   "n_consistent": 1,
+   "n_inconsistent": 10,
+   "consistency_rate": 5.9,
+   "mean_delta": 6.158235294117647,
+   "median_delta": 8.79,
+   "n_positive": 11,
+   "n_negative": 1,
+   "tasks": [
+    105
+   ]
+  },
+  "R20": {
+   "edit_op": "transform: CH2OH → CH3",
+   "direction": null,
+   "n_exec": 27,
+   "n_consistent": 7,
+   "n_inconsistent": 20,
+   "consistency_rate": 25.9,
+   "mean_delta": 99.89666666666665,
+   "median_delta": 70.24999999999997,
+   "n_positive": 20,
+   "n_negative": 7,
+   "tasks": [
+    105
+   ]
+  },
+  "R32": {
+   "edit_op": "replace: pyrimidine → pyridine",
+   "direction": null,
+   "n_exec": 24,
+   "n_consistent": 0,
+   "n_inconsistent": 24,
+   "consistency_rate": 0.0,
+   "mean_delta": 263.14416666666665,
+   "median_delta": 325.48999999999995,
+   "n_positive": 24,
+   "n_negative": 0,
+   "tasks": [
+    105
+   ]
+  },
+  "38": {
+   "edit_op": "transform: CH(OH)CH3 → C(=O)CH3",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 2,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -3.1599999999999966,
+   "median_delta": -3.1599999999999966,
+   "n_positive": 0,
+   "n_negative": 2,
+   "tasks": [
+    105
+   ]
+  },
+  "R118": {
+   "edit_op": "transform: OCH3 → CH3",
+   "direction": null,
+   "n_exec": 43,
+   "n_consistent": 39,
+   "n_inconsistent": 4,
+   "consistency_rate": 90.7,
+   "mean_delta": -12.67860465116279,
+   "median_delta": -18.01999999999999,
+   "n_positive": 4,
+   "n_negative": 39,
+   "tasks": [
+    105
+   ]
+  },
+  "28": {
+   "edit_op": "replace: 1,3-dioxolane → tetrahydrofuran",
+   "direction": null,
+   "n_exec": 54,
+   "n_consistent": 38,
+   "n_inconsistent": 0,
+   "consistency_rate": 70.4,
+   "mean_delta": 0.7703703703703703,
+   "median_delta": 1.0,
+   "n_positive": 36,
+   "n_negative": 2,
+   "tasks": [
+    105,
+    106,
+    108
+   ]
+  },
+  "19": {
+   "edit_op": "transform: NHCOCH3 → N(CH3)2",
+   "direction": null,
+   "n_exec": 26,
+   "n_consistent": 26,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 20.64461538461539,
+   "median_delta": 29.1,
+   "n_positive": 22,
+   "n_negative": 4,
+   "tasks": [
+    105,
+    106
+   ]
+  },
+  "79": {
+   "edit_op": "transform: CH2OCH2CH3 → CH2CH2CH2CH3",
+   "direction": null,
+   "n_exec": 8,
+   "n_consistent": 6,
+   "n_inconsistent": 0,
+   "consistency_rate": 75.0,
+   "mean_delta": -4.364999999999998,
+   "median_delta": -4.614999999999998,
+   "n_positive": 2,
+   "n_negative": 4,
+   "tasks": [
+    105,
+    108
+   ]
+  },
+  "84": {
+   "edit_op": "replace: pyridazine → pyridine",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 2,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -1.769999999999996,
+   "median_delta": -1.769999999999996,
+   "n_positive": 0,
+   "n_negative": 2,
+   "tasks": [
+    105
+   ]
+  },
+  "R28": {
+   "edit_op": "replace: pyridazine → pyridine",
+   "direction": null,
+   "n_exec": 11,
+   "n_consistent": 10,
+   "n_inconsistent": 1,
+   "consistency_rate": 90.9,
+   "mean_delta": 0.6509090909090919,
+   "median_delta": 1.0,
+   "n_positive": 8,
+   "n_negative": 3,
+   "tasks": [
+    105,
+    107
+   ]
+  },
+  "R109": {
+   "edit_op": "replace: hydantoin → pyrrolidin-2-one",
+   "direction": null,
+   "n_exec": 1,
+   "n_consistent": 1,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -29.540000000000006,
+   "median_delta": -29.540000000000006,
+   "n_positive": 0,
+   "n_negative": 1,
+   "tasks": [
+    105
+   ]
+  },
+  "R30": {
+   "edit_op": "replace: morpholine → tetrahydropyran",
+   "direction": null,
+   "n_exec": 1,
+   "n_consistent": 1,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": -12.469999999999999,
+   "median_delta": -12.469999999999999,
+   "n_positive": 0,
+   "n_negative": 1,
+   "tasks": [
+    105
+   ]
+  },
+  "69": {
+   "edit_op": "replace: cyclopentane → tetrahydrofuran",
+   "direction": null,
+   "n_exec": 6,
+   "n_consistent": 6,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 9.230000000000002,
+   "median_delta": 9.230000000000004,
+   "n_positive": 6,
+   "n_negative": 0,
+   "tasks": [
+    106
+   ]
+  },
+  "R148": {
+   "edit_op": "+CN@para",
+   "direction": null,
+   "n_exec": 12,
+   "n_consistent": 0,
+   "n_inconsistent": 12,
+   "consistency_rate": 0.0,
+   "mean_delta": -14.29416666666667,
+   "median_delta": -19.020000000000003,
+   "n_positive": 0,
+   "n_negative": 12,
+   "tasks": [
+    106
+   ]
+  },
+  "R25": {
+   "edit_op": "replace: thiophene → thiazole",
+   "direction": null,
+   "n_exec": 125,
+   "n_consistent": 125,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 1.62504,
+   "median_delta": 2.0,
+   "n_positive": 125,
+   "n_negative": 0,
+   "tasks": [
+    106,
+    107,
+    108
+   ]
+  },
+  "R82": {
+   "edit_op": "transform: CH3 → CH2OH",
+   "direction": null,
+   "n_exec": 6,
+   "n_consistent": 6,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 5.078333333333333,
+   "median_delta": 1.5,
+   "n_positive": 6,
+   "n_negative": 0,
+   "tasks": [
+    106,
+    108
+   ]
+  },
+  "39": {
+   "edit_op": "replace: thiophene → thiazole",
+   "direction": null,
+   "n_exec": 42,
+   "n_consistent": 32,
+   "n_inconsistent": 0,
+   "consistency_rate": 76.2,
+   "mean_delta": 0.7619047619047619,
+   "median_delta": 1.0,
+   "n_positive": 32,
+   "n_negative": 0,
+   "tasks": [
+    107
+   ]
+  },
+  "94": {
+   "edit_op": "+*CCC(=O)O@meta",
+   "direction": null,
+   "n_exec": 12,
+   "n_consistent": 12,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 1.0,
+   "median_delta": 1.0,
+   "n_positive": 12,
+   "n_negative": 0,
+   "tasks": [
+    107,
+    108
+   ]
+  },
+  "R10": {
+   "edit_op": "transform: COCH3 → COOCH3",
+   "direction": null,
+   "n_exec": 54,
+   "n_consistent": 53,
+   "n_inconsistent": 0,
+   "consistency_rate": 98.1,
+   "mean_delta": 2.2777777777777777,
+   "median_delta": 2.0,
+   "n_positive": 53,
+   "n_negative": 0,
+   "tasks": [
+    107,
+    108
+   ]
+  },
+  "R119": {
+   "edit_op": "transform: CH3 → CHO",
+   "direction": null,
+   "n_exec": 65,
+   "n_consistent": 65,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 4.938461538461539,
+   "median_delta": 5.0,
+   "n_positive": 65,
+   "n_negative": 0,
+   "tasks": [
+    107
+   ]
+  },
+  "R120": {
+   "edit_op": "transform: CH2CH2 → CH(OH)CH(OH)",
+   "direction": null,
+   "n_exec": 37,
+   "n_consistent": 37,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 3.0,
+   "median_delta": 3.0,
+   "n_positive": 37,
+   "n_negative": 0,
+   "tasks": [
+    107
+   ]
+  },
+  "R236": {
+   "edit_op": "+CN@ortho",
+   "direction": null,
+   "n_exec": 12,
+   "n_consistent": 12,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 2.0,
+   "median_delta": 2.0,
+   "n_positive": 12,
+   "n_negative": 0,
+   "tasks": [
+    107
+   ]
+  },
+  "R94": {
+   "edit_op": "transform: CH2CH3 → CH2OCH3",
+   "direction": null,
+   "n_exec": 22,
+   "n_consistent": 22,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 1.8636363636363635,
+   "median_delta": 2.0,
+   "n_positive": 22,
+   "n_negative": 0,
+   "tasks": [
+    107
+   ]
+  },
+  "R121": {
+   "edit_op": "transform: SCH3 → S(=O)(=O)CH3",
+   "direction": null,
+   "n_exec": 6,
+   "n_consistent": 6,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 1.8333333333333333,
+   "median_delta": 2.0,
+   "n_positive": 6,
+   "n_negative": 0,
+   "tasks": [
+    107
+   ]
+  },
+  "R95": {
+   "edit_op": "ring_fusion: oxazole",
+   "direction": null,
+   "n_exec": 7,
+   "n_consistent": 7,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 2.5714285714285716,
+   "median_delta": 3.0,
+   "n_positive": 7,
+   "n_negative": 0,
+   "tasks": [
+    107
+   ]
+  },
+  "R153": {
+   "edit_op": "ring_fusion: imidazole",
+   "direction": null,
+   "n_exec": 7,
+   "n_consistent": 7,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 2.0,
+   "median_delta": 2.0,
+   "n_positive": 7,
+   "n_negative": 0,
+   "tasks": [
+    107
+   ]
+  },
+  "R84": {
+   "edit_op": "replace: furan → 1,3,4-oxadiazole",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 2,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 3.0,
+   "median_delta": 3.0,
+   "n_positive": 2,
+   "n_negative": 0,
+   "tasks": [
+    107
+   ]
+  },
+  "R141": {
+   "edit_op": "replace: pyridine → 1,3,5-triazine",
+   "direction": null,
+   "n_exec": 3,
+   "n_consistent": 3,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 2.0,
+   "median_delta": 2.0,
+   "n_positive": 3,
+   "n_negative": 0,
+   "tasks": [
+    107
+   ]
+  },
+  "R85": {
+   "edit_op": "ring_fusion: 1,2,5-oxadiazole",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 2,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 2.5,
+   "median_delta": 2.5,
+   "n_positive": 2,
+   "n_negative": 0,
+   "tasks": [
+    107
+   ]
+  },
+  "93": {
+   "edit_op": "transform: OCH3 → OH",
+   "direction": null,
+   "n_exec": 10,
+   "n_consistent": 10,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 1.4,
+   "median_delta": 1.0,
+   "n_positive": 10,
+   "n_negative": 0,
+   "tasks": [
+    108
+   ]
+  },
+  "R55": {
+   "edit_op": "replace: pyridine → 1,4-dihydropyridine",
+   "direction": null,
+   "n_exec": 20,
+   "n_consistent": 19,
+   "n_inconsistent": 0,
+   "consistency_rate": 95.0,
+   "mean_delta": 1.55,
+   "median_delta": 2.0,
+   "n_positive": 19,
+   "n_negative": 0,
+   "tasks": [
+    108
+   ]
+  },
+  "R176": {
+   "edit_op": "transform: OCH3 → OH",
+   "direction": null,
+   "n_exec": 12,
+   "n_consistent": 12,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 1.3333333333333333,
+   "median_delta": 1.0,
+   "n_positive": 12,
+   "n_negative": 0,
+   "tasks": [
+    108
+   ]
+  },
+  "92": {
+   "edit_op": "transform: C#N → CH2NH2",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 2,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 1.0,
+   "median_delta": 1.0,
+   "n_positive": 2,
+   "n_negative": 0,
+   "tasks": [
+    108
+   ]
+  },
+  "R106": {
+   "edit_op": "transform: C#N → C(=NH)NH2",
+   "direction": null,
+   "n_exec": 8,
+   "n_consistent": 8,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 2.25,
+   "median_delta": 2.0,
+   "n_positive": 8,
+   "n_negative": 0,
+   "tasks": [
+    108
+   ]
+  },
+  "R115": {
+   "edit_op": "transform: C#N → C(=NH)NH2",
+   "direction": null,
+   "n_exec": 7,
+   "n_consistent": 7,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 2.142857142857143,
+   "median_delta": 2.0,
+   "n_positive": 7,
+   "n_negative": 0,
+   "tasks": [
+    108
+   ]
+  },
+  "123": {
+   "edit_op": "transform: OCH3 → OH",
+   "direction": null,
+   "n_exec": 8,
+   "n_consistent": 8,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 1.0,
+   "median_delta": 1.0,
+   "n_positive": 8,
+   "n_negative": 0,
+   "tasks": [
+    108
+   ]
+  },
+  "96": {
+   "edit_op": "replace: pyrimidine → 1H-pyrazole",
+   "direction": null,
+   "n_exec": 4,
+   "n_consistent": 4,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 1.0,
+   "median_delta": 1.0,
+   "n_positive": 4,
+   "n_negative": 0,
+   "tasks": [
+    108
+   ]
+  },
+  "R22": {
+   "edit_op": "+SO2NH2@para",
+   "direction": null,
+   "n_exec": 12,
+   "n_consistent": 12,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 1.3333333333333333,
+   "median_delta": 1.0,
+   "n_positive": 12,
+   "n_negative": 0,
+   "tasks": [
+    108
+   ]
+  },
+  "R146": {
+   "edit_op": "replace: pyrimidine → 2-aminopyrimidine",
+   "direction": null,
+   "n_exec": 7,
+   "n_consistent": 7,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 1.5714285714285714,
+   "median_delta": 2.0,
+   "n_positive": 7,
+   "n_negative": 0,
+   "tasks": [
+    108
+   ]
+  },
+  "R37": {
+   "edit_op": "transform: CO2CH3 → COOH",
+   "direction": null,
+   "n_exec": 1,
+   "n_consistent": 1,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 2.0,
+   "median_delta": 2.0,
+   "n_positive": 1,
+   "n_negative": 0,
+   "tasks": [
+    108
+   ]
+  },
+  "R180": {
+   "edit_op": "ring_fusion: pyrrolidine",
+   "direction": null,
+   "n_exec": 1,
+   "n_consistent": 1,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 2.0,
+   "median_delta": 2.0,
+   "n_positive": 1,
+   "n_negative": 0,
+   "tasks": [
+    108
+   ]
+  },
+  "R179": {
+   "edit_op": "replace: pyrimidine → 1H-pyrazole",
+   "direction": null,
+   "n_exec": 4,
+   "n_consistent": 3,
+   "n_inconsistent": 0,
+   "consistency_rate": 75.0,
+   "mean_delta": 1.0,
+   "median_delta": 1.0,
+   "n_positive": 3,
+   "n_negative": 0,
+   "tasks": [
+    108
+   ]
+  },
+  "R168": {
+   "edit_op": "replace: pyridazine → 1H-1,2,4-triazole",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 2,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 2.0,
+   "median_delta": 2.0,
+   "n_positive": 2,
+   "n_negative": 0,
+   "tasks": [
+    108
+   ]
+  },
+  "R159": {
+   "edit_op": "replace: cyclohexane → piperazine",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 2,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 3.0,
+   "median_delta": 3.0,
+   "n_positive": 2,
+   "n_negative": 0,
+   "tasks": [
+    108
+   ]
+  },
+  "R40": {
+   "edit_op": "transform: N=O → NHOH",
+   "direction": null,
+   "n_exec": 2,
+   "n_consistent": 2,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 3.0,
+   "median_delta": 3.0,
+   "n_positive": 2,
+   "n_negative": 0,
+   "tasks": [
+    108
+   ]
+  },
+  "R158": {
+   "edit_op": "replace: cyclobutane → azetidin-2-one",
+   "direction": null,
+   "n_exec": 1,
+   "n_consistent": 1,
+   "n_inconsistent": 0,
+   "consistency_rate": 100.0,
+   "mean_delta": 2.0,
+   "median_delta": 2.0,
+   "n_positive": 1,
+   "n_negative": 0,
+   "tasks": [
+    108
+   ]
+  },
+  "1": {
+   "edit_op": "transform: CH2CH3 → CH2OH",
+   "direction": null,
+   "n_exec": 7414,
+   "n_consistent": 4818,
+   "n_inconsistent": 2589,
+   "consistency_rate": 65.0,
+   "mean_delta": 0.5093812355004046,
+   "median_delta": 0.1255999999999995,
+   "n_positive": 7566,
+   "n_negative": 4863,
+   "tasks": [
+    201,
+    202,
+    203,
+    204,
+    205,
+    206
+   ]
+  }
+ }
+}

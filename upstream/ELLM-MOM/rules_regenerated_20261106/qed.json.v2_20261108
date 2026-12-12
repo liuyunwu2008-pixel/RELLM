@@ -1,0 +1,1852 @@
+{
+  "rules": [
+    {
+      "id": "R11",
+      "edit_op": "+NO2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding NO2 at para introduces a strongly electron-withdrawing nitro group, raising molecular weight and TPSA and adding a nitro structural alert. This context-dependent combination decreases QED when the alert penalty and increased polarity outweigh any benefit from a lower AlogP.",
+      "confidence": 4
+    },
+    {
+      "id": "R12",
+      "edit_op": "+SO3H@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding SO3H at meta introduces a strongly acidic sulfonic acid group that is predominantly ionized near physiological pH and markedly increases TPSA. This context-dependent increase in polarity decreases QED when it pushes the molecule outside the preferred polarity and lipophilicity ranges.",
+      "confidence": 2
+    },
+    {
+      "id": "R13",
+      "edit_op": "+phenyl@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding phenyl at para increases aromatic-ring count, molecular weight, and hydrophobic surface area, and introduces an inter-ring rotatable bond. This context-dependent increase in AlogP and aromatic bulk decreases QED when the original scaffold already has sufficient size and lipophilicity.",
+      "confidence": 5
+    },
+    {
+      "id": "R14",
+      "edit_op": "+n-octyl@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding n-octyl at para introduces an eight-carbon nonpolar chain that substantially increases AlogP, molecular weight, and rotatable-bond count. This context-dependent increase in hydrophobic bulk and flexibility decreases QED when it exceeds the preferred lipophilicity and flexibility ranges.",
+      "confidence": 2
+    },
+    {
+      "id": "R15",
+      "edit_op": "replace: phenyl → naphthalene",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing phenyl with naphthalene adds a fused aromatic ring, increasing molecular weight, aromatic-ring count, and hydrophobic surface area without adding H-bonding capacity. This context-dependent increase in AlogP and planar aromatic bulk decreases QED when the starting scaffold is already sufficiently lipophilic.",
+      "confidence": 4
+    },
+    {
+      "id": "R16",
+      "edit_op": "replace: piperidine → aziridine",
+      "smarts_trigger": [
+        "N1CCCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing piperidine with aziridine produces a highly strained three-membered nitrogen ring and introduces an aziridine structural alert. The resulting QED alert penalty decreases QED despite the reduction in molecular weight and hydrophobic bulk.",
+      "confidence": 1
+    },
+    {
+      "id": "R17",
+      "edit_op": "transform: CONH2 → COCl",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming CONH2 into COCl removes amide H-bond donation and nitrogen-to-carbonyl resonance stabilization, producing a more electrophilic acyl chloride. Introducing the reactive COCl structural alert decreases QED.",
+      "confidence": 2
+    },
+    {
+      "id": "R18",
+      "edit_op": "transform: CH2OH → CHO",
+      "smarts_trigger": [
+        "[CX4H2][OX2H1]",
+        "[CH2]O"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming CH2OH into CHO removes an H-bond donor and creates an electrophilic aldehyde carbonyl. Introduction of the CHO structural alert decreases QED when its penalty outweighs any favorable change in the remaining physicochemical descriptors.",
+      "confidence": 5
+    },
+    {
+      "id": "R19",
+      "edit_op": "ring_fusion: benzene",
+      "smarts_trigger": [
+        "c1ccc2ccccc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "The ring_fusion: benzene edit adds a fused benzene ring, increasing rigidity, aromatic-ring count, molecular weight, and nonpolar surface area. This context-dependent increase in AlogP and aromatic bulk decreases QED when the scaffold already approaches the preferred upper ranges for size and lipophilicity.",
+      "confidence": 3
+    },
+    {
+      "id": "R20",
+      "edit_op": "chain_length: (target=sidechain) +6C",
+      "smarts_trigger": [],
+      "direction": "decrease",
+      "rationale": "The sidechain +6C edit produces a carbon sidechain extended by six carbons, increasing molecular weight, hydrophobic surface area, and usually rotatable-bond count. This context-dependent increase in AlogP and conformational flexibility decreases QED when it pushes the molecule beyond the preferred property ranges.",
+      "confidence": 3
+    },
+    {
+      "id": "R28",
+      "edit_op": "+SO3H@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding para SO3H introduces a strongly acidic group that is predominantly anionic at physiological pH and substantially increases TPSA and molecular weight. The context-dependent QED decrease follows when this added polarity pushes the molecule beyond the preferred physicochemical range.",
+      "confidence": 3
+    },
+    {
+      "id": "R29",
+      "edit_op": "+CF2CF2CF2CF3@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding para CF2CF2CF2CF3 introduces a bulky perfluorobutyl substituent with substantial molecular weight and hydrophobic surface but no conventional hydrogen-bond donors or acceptors. The increased size and lipophilic burden support a context-dependent decrease in QED.",
+      "confidence": 1
+    },
+    {
+      "id": "R30",
+      "edit_op": "transform: COOH → C(=O)OCH2CH2Cl",
+      "smarts_trigger": [
+        "[#6]-[CX3](=[OX1])-[OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting COOH to C(=O)OCH2CH2Cl masks the ionizable acid as a neutral 2-chloroethyl ester, removes a hydrogen-bond donor, and adds molecular weight, lipophilic bulk, and rotatable bonds. The context-dependent QED decrease occurs when these size, lipophilicity, and flexibility penalties outweigh the reduction in donor count.",
+      "confidence": 2
+    },
+    {
+      "id": "R31",
+      "edit_op": "ring_fusion: cyclohexane",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Fusion of an additional cyclohexane ring increases rigidity but also adds nonpolar carbon atoms, molecular weight, and hydrophobic surface without adding hydrogen-bonding functionality. The QED decrease is context-dependent and reflects the added size and lipophilicity outweighing the conformational restriction.",
+      "confidence": 3
+    },
+    {
+      "id": "R32",
+      "edit_op": "ring_expansion",
+      "smarts_trigger": [
+        "C1CCCCCCCCCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "The ring_expansion of the cyclododecane trigger produces a larger carbocyclic macrocycle, adding nonpolar carbon atoms and increasing molecular weight and accessible conformations. These changes decrease QED when the starting scaffold is already large and lipophilic; the effect is context-dependent.",
+      "confidence": 2
+    },
+    {
+      "id": "R33",
+      "edit_op": "chain_length: (target=backbone) +6C",
+      "smarts_trigger": [],
+      "direction": "decrease",
+      "rationale": "The backbone +6C extension adds six carbons, increasing molecular weight and hydrophobic surface and, for an acyclic saturated extension, the number of rotatable bonds. These changes support a context-dependent decrease in QED by pushing size, lipophilicity, and flexibility beyond preferred ranges.",
+      "confidence": 2
+    },
+    {
+      "id": "R34",
+      "edit_op": "replace: cyclohexane → cyclohexadecane",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing cyclohexane with cyclohexadecane adds ten methylene groups, substantially increasing molecular weight, hydrophobic surface, and macrocyclic conformational freedom without adding polarity. These changes support a context-dependent decrease in QED through excessive size and lipophilicity.",
+      "confidence": 1
+    },
+    {
+      "id": "R43",
+      "edit_op": "+I@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding I at the ortho position substantially increases molecular weight, lipophilicity, polarizability, and local steric bulk without adding conventional H-bond donors or acceptors. The QED decrease is context-dependent, occurring when the added I shifts molecular weight and AlogP beyond their preferred ranges.",
+      "confidence": 3
+    },
+    {
+      "id": "R44",
+      "edit_op": "+n-C8H17@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding n-C8H17 at the para position introduces a large hydrophobic chain, substantially increasing AlogP, molecular weight, and rotatable-bond count without adding polar functionality. These changes drive QED downward by shifting lipophilicity and flexibility away from preferred ranges.",
+      "confidence": 2
+    },
+    {
+      "id": "R45",
+      "edit_op": "transform: CONH2 → CSNH2",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming CONH2 into CSNH2 replaces carbonyl oxygen with larger, more polarizable sulfur, increasing molecular weight and altering H-bond acceptance and lipophilicity. The resulting CSNH2 thioamide also introduces a structural alert that supports decreased QED.",
+      "confidence": 3
+    },
+    {
+      "id": "R46",
+      "edit_op": "transform: C≡N → C(=NH)NH2",
+      "smarts_trigger": [
+        "[CX2]#[NX1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming C≡N into C(=NH)NH2 replaces a compact nitrile acceptor with an amidine that has higher basicity, greater polar surface area, and additional H-bond donation. The QED decrease is context-dependent, arising when these changes push polarity and H-bonding descriptors beyond their preferred ranges.",
+      "confidence": 4
+    },
+    {
+      "id": "R47",
+      "edit_op": "transform: COCH3 → COCH2Br",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming COCH3 into COCH2Br adds a heavy, polarizable bromine and creates an electrophilic alpha-bromoketone with a leaving group adjacent to the electron-withdrawing carbonyl. Increased molecular weight and the resulting reactive structural alert support decreased QED.",
+      "confidence": 3
+    },
+    {
+      "id": "R48",
+      "edit_op": "transform: NH2 → N=C=O",
+      "smarts_trigger": [
+        "[#6][NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming NH2 into N=C=O removes amine H-bond donation and basicity while introducing a strongly electrophilic isocyanate carbon. The N=C=O structural alert penalizes QED because of its propensity to react with biological nucleophiles.",
+      "confidence": 2
+    },
+    {
+      "id": "R49",
+      "edit_op": "transform: COOH → C(=O)OOH",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming COOH into C(=O)OOH adds an oxygen, increasing molecular weight and polar surface area while introducing a reactive peroxide bond. The C(=O)OOH peroxyacid structural alert supports decreased QED.",
+      "confidence": 1
+    },
+    {
+      "id": "R50",
+      "edit_op": "ring_expansion",
+      "smarts_trigger": [
+        "C1CCCCCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "A ring_expansion of the triggered cyclooctane to a larger carbocycle adds hydrophobic carbon and increases molecular weight and conformational freedom without adding H-bonding functionality. The QED decrease is context-dependent, resulting when increased AlogP and molecular weight move the compound away from preferred ranges.",
+      "confidence": 2
+    },
+    {
+      "id": "R57",
+      "edit_op": "+N=[N+]=[N-]@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding N=[N+]=[N-] at the meta position introduces an azide group, increasing molecular weight and polar surface area. The azide also introduces a QED structural alert, supporting decreased QED.",
+      "confidence": 2
+    },
+    {
+      "id": "R58",
+      "edit_op": "+SH@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding SH at the ortho position introduces a weakly acidic, polarizable thiol and increases molecular weight and local steric bulk. The free SH group introduces a thiol structural alert in QED, supporting a decrease in the score.",
+      "confidence": 3
+    },
+    {
+      "id": "R59",
+      "edit_op": "replace: tetrahydrofuran → oxirane",
+      "smarts_trigger": [
+        "C1CCOC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing tetrahydrofuran with oxirane retains an ether H-bond acceptor but sharply increases ring strain and restricts conformation. The oxirane epoxide introduces a reactive three-membered heterocycle structural alert, supporting decreased QED despite the lower molecular weight.",
+      "confidence": 2
+    },
+    {
+      "id": "R60",
+      "edit_op": "transform: CH3 → CCl3",
+      "smarts_trigger": [
+        "[#6][CH3]",
+        "[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CH3 with CCl3 substantially increases molecular weight, steric bulk, and polarizability without adding conventional H-bonding capacity, and generally increases lipophilicity. These changes decrease QED when they push molecular weight and AlogP beyond preferred ranges; the effect is context-dependent.",
+      "confidence": 2
+    },
+    {
+      "id": "R61",
+      "edit_op": "transform: COCH3 → COCH2Br",
+      "smarts_trigger": [
+        "[#6][CX3](=[OX1])[CH3]",
+        "*C(=O)C"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting COCH3 to COCH2Br increases molecular weight and polarizability while retaining the carbonyl H-bond acceptor. The COCH2Br alpha-bromoketone introduces an electrophilic alkyl-halide structural alert, supporting decreased QED.",
+      "confidence": 3
+    },
+    {
+      "id": "R62",
+      "edit_op": "transform: NHCH3 → N(CH3)N=O",
+      "smarts_trigger": [
+        "[#6][NX3H1][CH3]",
+        "[*]NC"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting NHCH3 to N(CH3)N=O forms an N-nitrosamine, removes an H-bond donor, and suppresses amine basicity through delocalization into the nitroso group. The N(CH3)N=O nitrosamine introduces a QED structural alert, supporting decreased QED.",
+      "confidence": 1
+    },
+    {
+      "id": "R68",
+      "edit_op": "+NO2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding NO2 at meta introduces a strongly electron-withdrawing group, raises TPSA and molecular weight, and adds a nitro structural alert. The increased alert burden favors decreased QED.",
+      "confidence": 3
+    },
+    {
+      "id": "R69",
+      "edit_op": "+I@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding I at para substantially increases molecular weight, steric bulk, polarizability, and usually AlogP without adding conventional H-bonding capacity. The QED decrease is context-dependent, reflecting movement beyond favorable molecular-weight or lipophilicity ranges.",
+      "confidence": 3
+    },
+    {
+      "id": "R70",
+      "edit_op": "+N=[N+]=[N-]@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding N=[N+]=[N-] at para introduces a strongly dipolar azide group and increases molecular weight and nitrogen-derived polarity. Its azide structural alert increases the alert burden and favors decreased QED.",
+      "confidence": 2
+    },
+    {
+      "id": "R71",
+      "edit_op": "+[N+](CH3)3@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding [N+](CH3)3 at para introduces a permanent positive charge and three bulky methyl groups without adding a nitrogen H-bond acceptor. The quaternary-ammonium structural alert and increased molecular weight favor decreased QED.",
+      "confidence": 3
+    },
+    {
+      "id": "R72",
+      "edit_op": "+P(=O)(OH)2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding P(=O)(OH)2 at meta introduces an acidic phosphonic acid group, substantially increasing TPSA and H-bonding capacity while lowering AlogP. The QED decrease is context-dependent, reflecting excessive polarity and departure from favorable lipophilicity ranges.",
+      "confidence": 3
+    },
+    {
+      "id": "R73",
+      "edit_op": "transform: OH → OOH",
+      "smarts_trigger": [
+        "[CX4]-[OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing OH with OOH introduces an additional oxygen, increasing molecular weight and polar surface area while creating a reactive peroxide bond. The peroxide structural alert increases the alert burden and favors decreased QED.",
+      "confidence": 1
+    },
+    {
+      "id": "R74",
+      "edit_op": "transform: CONH2 → CONHOH",
+      "smarts_trigger": [
+        "[CX3](=O)[NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CONH2 with CONHOH creates a hydroxamic acid, adding oxygen-derived polarity and increasing acidity through stabilization of its conjugate base. The hydroxamic-acid structural alert favors decreased QED.",
+      "confidence": 4
+    },
+    {
+      "id": "R75",
+      "edit_op": "transform: CN → C(=NH)NH2",
+      "smarts_trigger": [
+        "[CX2]#[NX1]",
+        "CN"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing nitrile CN with C(=NH)NH2 introduces a strongly basic amidine, increases TPSA, and adds H-bond donors. The QED decrease is context-dependent, reflecting increased donor count and excessive polarity when these properties exceed favorable ranges.",
+      "confidence": 4
+    },
+    {
+      "id": "R76",
+      "edit_op": "replace: tetrahydrofuran → oxirane",
+      "smarts_trigger": [
+        "O1CCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing tetrahydrofuran with oxirane retains an ether H-bond acceptor but contracts the ring to a highly strained three-membered electrophilic epoxide. The added epoxide structural alert favors decreased QED despite the reduction in molecular weight.",
+      "confidence": 2
+    },
+    {
+      "id": "R77",
+      "edit_op": "transform: COOH → COOOH",
+      "smarts_trigger": [
+        "[CX3](=O)[OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing COOH with COOOH creates a peroxycarboxylic acid, adding an oxygen that increases molecular weight and polar surface area while introducing a reactive peroxide bond. The peroxide structural alert favors decreased QED.",
+      "confidence": 1
+    },
+    {
+      "id": "R84",
+      "edit_op": "+C(=O)Cl@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding C(=O)Cl at para introduces an acyl chloride structural alert, with strong induction from chlorine making the carbonyl electrophilic and susceptible to nucleophilic attack. The alert penalty and added molecular weight decrease QED.",
+      "confidence": 2
+    },
+    {
+      "id": "R85",
+      "edit_op": "+OOH@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding OOH at alpha introduces a hydroperoxide structural alert together with additional H-bonding capacity and TPSA. The peroxide alert penalizes QED despite the increase in polarity.",
+      "confidence": 1
+    },
+    {
+      "id": "R86",
+      "edit_op": "transform: CONH2 → C(=S)NH2",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[NH2;X3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CONH2 to C(=S)NH2 replaces oxygen with larger, more polarizable sulfur, increasing molecular weight and typically AlogP while changing H-bond acceptance. These shifts decrease QED when they move the parent away from favorable descriptor ranges; the effect is context-dependent.",
+      "confidence": 3
+    },
+    {
+      "id": "R87",
+      "edit_op": "transform: COCH3 → C(=O)CH2Br",
+      "smarts_trigger": [
+        "[#6][CX3](=[OX1])[CH3]",
+        "*C(=O)C"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting COCH3 to C(=O)CH2Br introduces an alpha-bromoketone structural alert, with carbonyl induction activating the brominated carbon toward nucleophilic substitution. Bromine also increases molecular weight and polarizability, reinforcing the QED decrease from the alert penalty.",
+      "confidence": 3
+    },
+    {
+      "id": "R88",
+      "edit_op": "transform: NHCOCH3 → N(NO)COCH3",
+      "smarts_trigger": [
+        "[#6][NH1;X3][CX3](=[OX1])[CH3]",
+        "[*]NC(=O)C"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting NHCOCH3 to N(NO)COCH3 introduces an N-nitroso structural alert, removes the amide HBD, and adds polar nitroso functionality and molecular weight. The nitroso alert penalty drives a decrease in QED.",
+      "confidence": 1
+    },
+    {
+      "id": "R89",
+      "edit_op": "replace: morpholine → 1,4-dithiane",
+      "smarts_trigger": [
+        "O1CC[NH]CC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing morpholine with 1,4-dithiane removes a basic nitrogen and its HBD while introducing two larger, more polarizable sulfur atoms, increasing molecular weight and typically AlogP. These changes decrease QED when loss of the polar, ionizable morpholine motif worsens descriptor balance; the effect is context-dependent.",
+      "confidence": 2
+    },
+    {
+      "id": "R90",
+      "edit_op": "+OP(=O)(OH)2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding OP(=O)(OH)2 at para introduces an acidic phosphate group with multiple oxygen atoms, sharply increasing TPSA, H-bonding capacity, and ionization at physiological pH. This decreases QED when the added polarity and molecular weight move descriptors beyond favorable ranges; the effect is context-dependent.",
+      "confidence": 4
+    },
+    {
+      "id": "R91",
+      "edit_op": "+C(=O)C(=O)CH3@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding C(=O)C(=O)CH3 at meta introduces an adjacent-dicarbonyl structural alert, two carbonyl HBAs, and additional molecular weight and TPSA. The alert penalty supports decreased QED despite the added polarity.",
+      "confidence": 2
+    },
+    {
+      "id": "R98",
+      "edit_op": "+C(F)(F)C(F)(F)F@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding C(F)(F)C(F)(F)F at meta introduces a bulky, strongly inductively electron-withdrawing pentafluoroethyl group that increases molecular weight and generally raises AlogP without adding conventional H-bond donors or acceptors. These changes decrease QED when they move molecular weight and lipophilicity beyond their preferred ranges; the net effect is context-dependent.",
+      "confidence": 2
+    },
+    {
+      "id": "R99",
+      "edit_op": "+[N+](C)(C)C@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding [N+](C)(C)C at para introduces a permanently charged trimethylammonium group, increasing molecular weight and ionic hydration without adding a conventional H-bond acceptor. The quaternary-ammonium structural alert supports decreased QED, alongside the context-dependent shift in lipophilicity.",
+      "confidence": 3
+    },
+    {
+      "id": "R100",
+      "edit_op": "transform: CH2NH2 → CH2N=O",
+      "smarts_trigger": [
+        "[CH2][NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2NH2 to CH2N=O replaces a basic primary amine with a nitroso group, removing an H-bond donor and strongly reducing nitrogen basicity. Introducing the reactive nitroso structural alert supports decreased QED.",
+      "confidence": 1
+    },
+    {
+      "id": "R101",
+      "edit_op": "ring_fusion: oxirane",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Fusing an oxirane onto the cyclohexane framework adds a polar oxygen acceptor, increases conformational rigidity, and introduces a highly strained three-membered ether. The electrophilic oxirane structural alert supports decreased QED despite the added polarity.",
+      "confidence": 3
+    },
+    {
+      "id": "R102",
+      "edit_op": "+C(=O)OCc1ccccc1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding C(=O)OCc1ccccc1 at para introduces a benzyl ester with two oxygen acceptors, an additional phenyl ring, and several rotatable bonds, increasing molecular weight, aromatic-ring count, and generally AlogP. These increases decrease QED when they move those descriptors beyond their preferred ranges; the net effect is context-dependent.",
+      "confidence": 4
+    },
+    {
+      "id": "R110",
+      "edit_op": "+CHO@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding CHO at the para position introduces an electron-withdrawing aldehyde carbonyl, increasing H-bond acceptor count and polar surface area. The aldehyde structural alert supports a decrease in QED despite the added polarity.",
+      "confidence": 3
+    },
+    {
+      "id": "R111",
+      "edit_op": "+SH@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding SH at the para position introduces a polarizable, weakly acidic thiol and increases molecular weight. The thiol structural alert supports a decrease in QED despite its limited contribution to polarity.",
+      "confidence": 3
+    },
+    {
+      "id": "R112",
+      "edit_op": "+N=Nc1ccccc1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding N=Nc1ccccc1 at the para position introduces an azo-linked phenyl ring, increasing molecular weight, aromatic ring count, and hydrophobic surface. The azo structural alert and added aromatic burden support decreased QED.",
+      "confidence": 2
+    },
+    {
+      "id": "R113",
+      "edit_op": "+P(=O)(OH)2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding P(=O)(OH)2 at the para position introduces an acidic phosphonic acid group with two donor OH groups and substantially increased polar surface area. This can decrease QED by pushing polarity and donor count beyond preferred ranges; the effect is context-dependent.",
+      "confidence": 4
+    },
+    {
+      "id": "R114",
+      "edit_op": "replace: oxazole → 1,2,4,5-tetrazine",
+      "smarts_trigger": [
+        "o1cncc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing oxazole with 1,2,4,5-tetrazine introduces a larger, strongly electron-deficient ring with more nitrogen H-bond acceptors and greater polar surface area. The increased polarity and acceptor burden can decrease QED in an already polar scaffold; the effect is context-dependent.",
+      "confidence": 2
+    },
+    {
+      "id": "R115",
+      "edit_op": "transform: CH2OH → CH2Br",
+      "smarts_trigger": [
+        "[#6]-[CX4H2]-[OX2H1]",
+        "[CH2]O"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CH2OH with CH2Br removes an alcohol H-bond donor and acceptor while increasing molecular weight, polarizability, and lipophilicity. The resulting alkyl bromide structural alert supports decreased QED.",
+      "confidence": 3
+    },
+    {
+      "id": "R116",
+      "edit_op": "transform: CH3 → CCl3",
+      "smarts_trigger": [
+        "[#6]-[CX4H3]",
+        "[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CH3 with CCl3 introduces a much bulkier, strongly inductively electron-withdrawing group and substantially increases molecular weight and lipophilicity without adding H-bonding capacity. These changes can decrease QED by exceeding preferred size and lipophilicity ranges; the effect is context-dependent.",
+      "confidence": 2
+    },
+    {
+      "id": "R117",
+      "edit_op": "ring_fusion: benzene",
+      "smarts_trigger": [
+        "c1ccc2[nH]ccc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "Fusion of an additional benzene ring increases rigidity, molecular weight, aromatic ring count, and hydrophobic surface without adding H-bond donors or acceptors. The added benzene can decrease QED by pushing aromaticity and lipophilicity beyond preferred ranges; the effect is context-dependent.",
+      "confidence": 4
+    },
+    {
+      "id": "R122",
+      "edit_op": "replace: indole → carbazole",
+      "smarts_trigger": [
+        "c1ccc2[nH]ccc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing indole with carbazole adds a fused benzene ring, increasing molecular weight, lipophilic aromatic surface, and aromatic ring count without adding H-bond acceptors. These changes decrease QED when they push size, AlogP, or aromatic ring count beyond favorable ranges; the effect is context-dependent.",
+      "confidence": 3
+    },
+    {
+      "id": "R123",
+      "edit_op": "replace: tetrahydrofuran → 1,4,7,10-tetraoxacyclododecane",
+      "smarts_trigger": [
+        "C1CCOC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing tetrahydrofuran with 1,4,7,10-tetraoxacyclododecane enlarges the ring from five to twelve atoms and increases ether H-bond acceptors from one to four, raising molecular weight and polar surface area. The larger, more conformationally flexible crown ether decreases QED when these properties exceed favorable ranges; the effect is context-dependent.",
+      "confidence": 2
+    },
+    {
+      "id": "R124",
+      "edit_op": "transform: CH3 → CCl3",
+      "smarts_trigger": [
+        "[CX4][CH3]",
+        "[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH3 to CCl3 introduces three bulky, polarizable chlorine atoms, sharply increasing molecular weight and generally increasing AlogP without adding conventional H-bonding capacity. This shift decreases QED when the added mass and lipophilicity move the molecule beyond favorable ranges; the effect is context-dependent.",
+      "confidence": 2
+    },
+    {
+      "id": "R125",
+      "edit_op": "transform: CH2NH2 → CH2N=C=O",
+      "smarts_trigger": [
+        "[CH2][NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2NH2 to CH2N=C=O replaces a basic, H-bond-donating primary amine with a nonbasic, electrophilic isocyanate and removes its H-bond donor capacity. The CH2N=C=O isocyanate introduces a reactive structural alert, favoring decreased QED.",
+      "confidence": 1
+    },
+    {
+      "id": "R126",
+      "edit_op": "ring_fusion: benzene",
+      "smarts_trigger": [
+        "c1ccc2c(c1)[nH]c1ccccc12"
+      ],
+      "direction": "decrease",
+      "rationale": "Fusion of an additional benzene ring expands the rigid aromatic surface, increasing molecular weight, aromatic ring count, and generally AlogP without adding polar functionality. These changes decrease QED when they compound an already high aromatic burden; the effect is context-dependent.",
+      "confidence": 3
+    },
+    {
+      "id": "R131",
+      "edit_op": "transform: CONH2 → CSNH2",
+      "smarts_trigger": [
+        "[CX3](=O)[NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CONH2 to CSNH2 replaces the amide oxygen with larger, more polarizable sulfur, increasing molecular weight and generally increasing lipophilicity. The CSNH2 thioamide also introduces a structural-alert liability, supporting decreased QED.",
+      "confidence": 3
+    },
+    {
+      "id": "R132",
+      "edit_op": "transform: COOCH3 → CONHNH2",
+      "smarts_trigger": [
+        "[CX3](=O)[OX2][CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing COOCH3 with CONHNH2 introduces a hydrazide with additional H-bond donation and greater polar surface area relative to the methyl ester. The hydrazide structural-alert liability and increased polarity support decreased QED.",
+      "confidence": 4
+    },
+    {
+      "id": "R133",
+      "edit_op": "+N=O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding N=O at meta introduces an electron-withdrawing nitroso group with additional polar surface area and a reactive structural-alert liability. The nitroso alert and increased molecular weight support decreased QED.",
+      "confidence": 1
+    },
+    {
+      "id": "R134",
+      "edit_op": "+OOH@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding OOH at para introduces a hydroperoxide with an H-bond donor and additional polar surface area. Its peroxide structural alert, together with the increased polarity and molecular weight, supports decreased QED.",
+      "confidence": 1
+    },
+    {
+      "id": "R135",
+      "edit_op": "+OS(=O)(=O)CH3@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding OS(=O)(=O)CH3 at para introduces an aryl methanesulfonate with several oxygen acceptors, increasing polar surface area and molecular weight. These shifts lower QED when they move the parent beyond favorable size and polarity ranges; the effect is context-dependent.",
+      "confidence": 3
+    },
+    {
+      "id": "R136",
+      "edit_op": "+S(=O)(=O)Cl@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding S(=O)(=O)Cl at meta introduces a strongly electron-withdrawing sulfonyl chloride with two oxygen acceptors and substantially greater molecular weight. Its electrophilic sulfonyl chloride structural alert supports decreased QED.",
+      "confidence": 3
+    },
+    {
+      "id": "R137",
+      "edit_op": "replace: benzene → pyrene",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing benzene with pyrene expands one aromatic ring into four fused aromatic rings, increasing molecular weight, rigid planar surface area, and AlogP without adding H-bonding functionality. The increased aromatic-ring count and hydrophobic burden support decreased QED.",
+      "confidence": 1
+    },
+    {
+      "id": "R138",
+      "edit_op": "transform: CH2CH3 → CH=CH2",
+      "smarts_trigger": [
+        "[c][CH2][CH3]",
+        "*CC"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2CH3 to CH=CH2 introduces a rigid, unsaturated vinyl group and removes rotation about the side-chain carbon–carbon bond, changing conformational freedom and lipophilicity without adding H-bonding functionality. A decrease in QED is context-dependent and reflects these descriptor shifts moving the particular parent away from its favorable balance.",
+      "confidence": 4
+    },
+    {
+      "id": "R144",
+      "edit_op": "+OOH@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding OOH at meta introduces a hydroperoxide with an O–O bond, additional polar surface area, and hydrogen-bonding capacity. The peroxide structural alert lowers QED, with increased polarity adding a further penalty when the parent is already sufficiently polar.",
+      "confidence": 1
+    },
+    {
+      "id": "R145",
+      "edit_op": "+S(=O)(=O)F@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding S(=O)(=O)F at para introduces an electron-withdrawing sulfonyl fluoride, increasing molecular weight and TPSA through its two sulfonyl oxygens. The QED decrease is context-dependent and occurs when these additions push size or polarity beyond favorable ranges.",
+      "confidence": 3
+    },
+    {
+      "id": "R146",
+      "edit_op": "transform: CH2OH → CH2Br",
+      "smarts_trigger": [
+        "[CH2][OH1]"
+      ],
+      "direction": "decrease",
+      "rationale": "The CH2OH → CH2Br transformation removes an alcohol hydrogen-bond donor and acceptor while adding a heavier, more polarizable bromine and increasing lipophilicity. Loss of polar balance and introduction of an alkyl-bromide structural alert decrease QED.",
+      "confidence": 4
+    },
+    {
+      "id": "R147",
+      "edit_op": "transform: CONH2 → C(=S)NH2",
+      "smarts_trigger": [
+        "[CX3](=O)[NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CONH2 into C(=S)NH2 replaces carbonyl oxygen with larger, more polarizable sulfur, increasing molecular weight and lipophilicity and altering hydrogen-bond acceptance. The QED decrease is context-dependent and follows when these shifts move the compound away from favorable physicochemical ranges.",
+      "confidence": 3
+    },
+    {
+      "id": "R148",
+      "edit_op": "transform: COCH3 → COCH2Cl",
+      "smarts_trigger": [
+        "[CX3](=O)[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting COCH3 into COCH2Cl adds an inductively withdrawing chlorine, increasing molecular weight and creating an electrophilic alpha-chloroketone. The alpha-haloketone structural alert decreases QED, with the added halogen also changing lipophilicity and polarizability.",
+      "confidence": 3
+    },
+    {
+      "id": "R149",
+      "edit_op": "replace: imidazole → carbazole",
+      "smarts_trigger": [
+        "c1ncc[nH]1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing imidazole with carbazole introduces a larger, rigid tricyclic aromatic system, increases molecular weight and lipophilic surface, and removes the imidazole hydrogen-bond acceptor. These changes decrease QED when increased aromaticity and AlogP outweigh the remaining carbazole NH donor.",
+      "confidence": 2
+    },
+    {
+      "id": "R150",
+      "edit_op": "replace: benzimidazole → acridine",
+      "smarts_trigger": [
+        "c1ccc2[nH]cnc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing benzimidazole with acridine expands the fused aromatic system and removes the NH hydrogen-bond donor while retaining a ring-nitrogen acceptor. Increased molecular weight, aromatic surface, and lipophilicity decrease QED when they move the compound beyond favorable property ranges.",
+      "confidence": 2
+    },
+    {
+      "id": "R151",
+      "edit_op": "+OC(=O)C(=O)OH@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding OC(=O)C(=O)OH at para introduces an oxalate monoester bearing a carboxylic acid, increasing molecular weight, TPSA, and hydrogen-bonding capacity while adding an acidic ionization site. The QED decrease is context-dependent and results when the added size and polarity exceed favorable ranges.",
+      "confidence": 1
+    },
+    {
+      "id": "R155",
+      "edit_op": "+S(=O)(=O)OH@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding S(=O)(=O)OH at para introduces a strongly acidic sulfonic acid with high TPSA and predominantly anionic character at physiological pH. The added molecular weight and excessive polarity decrease QED, with the magnitude context-dependent on the parent structure.",
+      "confidence": 2
+    },
+    {
+      "id": "R156",
+      "edit_op": "+CH2Br@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding CH2Br at meta increases molecular weight, steric bulk, and lipophilicity through the brominated carbon substituent. The resulting electrophilic benzyl bromide also introduces an alkyl-halide structural alert, decreasing QED.",
+      "confidence": 2
+    },
+    {
+      "id": "R157",
+      "edit_op": "+NHC(=S)NH2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding NHC(=S)NH2 at para introduces a thiourea with two H-bond donor sites, a thiocarbonyl acceptor, and increased TPSA and molecular weight. These additions and the thiourea structural alert decrease QED.",
+      "confidence": 3
+    },
+    {
+      "id": "R158",
+      "edit_op": "transform: OCH3 → OCH2CH2OCH2CH2OH",
+      "smarts_trigger": [
+        "[#6]-[O;X2]-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing OCH3 with OCH2CH2OCH2CH2OH adds an ether oxygen, a terminal OH donor/acceptor, and several rotatable bonds, increasing TPSA, molecular weight, and conformational flexibility. These changes decrease QED through increased flexibility and polar burden, with the net effect context-dependent on the starting lipophilicity.",
+      "confidence": 4
+    },
+    {
+      "id": "R163",
+      "edit_op": "+CCCCCCCC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding CCCCCCCC, an n-octyl group, at the para position substantially increases AlogP, molecular weight, and the number of rotatable bonds without adding H-bonding functionality. These changes decrease QED by increasing hydrophobic burden and conformational flexibility.",
+      "confidence": 2
+    },
+    {
+      "id": "R164",
+      "edit_op": "transform: OH → OS(=O)(=O)CH3",
+      "smarts_trigger": [
+        "[CX4][OX2H]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting OH to OS(=O)(=O)CH3 produces a methanesulfonate ester, removing an H-bond donor while increasing molecular weight and acceptor-rich polar surface. The alkyl methanesulfonate also introduces an electrophilic structural alert, supporting decreased QED.",
+      "confidence": 4
+    },
+    {
+      "id": "R165",
+      "edit_op": "transform: CONH2 → C(=S)NH2",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CONH2 with C(=S)NH2 introduces a thioamide with larger, more polarizable sulfur, increasing molecular weight and generally increasing lipophilicity relative to the oxygen amide. The thioamide structural-alert contribution further supports decreased QED.",
+      "confidence": 3
+    },
+    {
+      "id": "R166",
+      "edit_op": "replace: pyrrole → 1H-tetrazole",
+      "smarts_trigger": [
+        "c1cc[nH]c1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing pyrrole with 1H-tetrazole introduces three additional ring nitrogens, increasing TPSA and H-bond acceptor count while creating an acidic group with a typical pKa near 4–5. The QED decrease is context-dependent and reflects excessive polarity and reduced lipophilicity when the starting scaffold is already sufficiently polar.",
+      "confidence": 2
+    },
+    {
+      "id": "R167",
+      "edit_op": "ring_fusion: benzene",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Fusion of an additional benzene ring increases aromatic ring count, molecular weight, and lipophilic surface while rigidifying the scaffold. The QED decrease is context-dependent and follows when this added aromatic burden pushes size and AlogP beyond favorable ranges.",
+      "confidence": 4
+    },
+    {
+      "id": "R168",
+      "edit_op": "ring_expansion",
+      "smarts_trigger": [
+        "C1CCCCCCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Ring_expansion of the nine-membered carbocycle produces a larger carbocyclic ring, increasing molecular weight and hydrophobic surface without adding H-bond donors or acceptors. The QED decrease is context-dependent and reflects the added size and AlogP burden.",
+      "confidence": 3
+    },
+    {
+      "id": "R173",
+      "edit_op": "+OCCCCCCCC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding OCCCCCCCC at para introduces an octyloxy group with eight aliphatic carbons and numerous rotatable bonds but only one additional H-bond acceptor. The resulting increases in molecular weight, AlogP, and flexibility drive QED downward when they exceed its preferred descriptor ranges; the effect is context-dependent.",
+      "confidence": 2
+    },
+    {
+      "id": "R174",
+      "edit_op": "+C(=O)Cl@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding C(=O)Cl at meta introduces an electron-withdrawing acyl chloride whose polarized carbonyl is strongly electrophilic. The acyl-halide structural alert penalizes QED, supporting a decrease.",
+      "confidence": 2
+    },
+    {
+      "id": "R175",
+      "edit_op": "+N=O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding N=O at ortho introduces a nitroso group with a polarized N–O bond and an additional polar acceptor site. The nitroso structural alert penalizes QED, supporting a decrease despite the added polarity.",
+      "confidence": 1
+    },
+    {
+      "id": "R176",
+      "edit_op": "+C(=O)C(=O)CH3@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding C(=O)C(=O)CH3 at para introduces an adjacent diketone motif with two carbonyl acceptors, increasing TPSA and molecular weight. The adjacent-dicarbonyl structural alert supports decreased QED in addition to these descriptor changes.",
+      "confidence": 2
+    },
+    {
+      "id": "R177",
+      "edit_op": "replace: imidazole → tetrazole",
+      "smarts_trigger": [
+        "c1ncc[nH]1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing imidazole → tetrazole increases ring nitrogen content and TPSA while replacing a basic heterocycle with an acidic tetrazole, typically with pKa around 4–5. The QED decrease is context-dependent and follows when the added polarity moves TPSA beyond its preferred range.",
+      "confidence": 3
+    },
+    {
+      "id": "R178",
+      "edit_op": "transform: COOH → COBr",
+      "smarts_trigger": [
+        "C(=O)[OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting COOH → COBr produces an acyl bromide, removes the acidic H-bond donor, and increases molecular weight through bromine incorporation. The resulting reactive acyl-halide structural alert supports decreased QED.",
+      "confidence": 1
+    },
+    {
+      "id": "R179",
+      "edit_op": "transform: CH2OH → CH2Br",
+      "smarts_trigger": [
+        "[CH2][OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2OH → CH2Br removes an alcohol H-bond donor and acceptor while increasing molecular weight, polarizability, and lipophilicity. The alkyl-bromide structural alert further supports decreased QED.",
+      "confidence": 4
+    },
+    {
+      "id": "R180",
+      "edit_op": "+OCH2CH2OCH2CH2OCH3@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding OCH2CH2OCH2CH2OCH3 at para introduces three ether acceptors and a flexible chain, increasing TPSA, molecular weight, and rotatable-bond count. The QED decrease is context-dependent and follows when these added polarity and flexibility contributions exceed its preferred descriptor ranges.",
+      "confidence": 4
+    },
+    {
+      "id": "R181",
+      "edit_op": "+Br@alpha",
+      "smarts_trigger": [
+        "O=C1CCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding Br at alpha to the cyclopentanone carbonyl increases molecular weight and polarizability and creates an electrophilic alpha-bromoketone. The alpha-haloketone structural alert penalizes QED, supporting a decrease.",
+      "confidence": 3
+    },
+    {
+      "id": "R186",
+      "edit_op": "+N3@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding para N3 introduces an azide structural alert and increases molecular weight and nitrogen-derived polarity without adding an H-bond donor. The azide alert directly penalizes QED, supporting the decrease.",
+      "confidence": 3
+    },
+    {
+      "id": "R187",
+      "edit_op": "+N=NC6H5@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding para N=NC6H5 introduces an azo structural alert and an additional phenyl ring, increasing molecular weight, aromatic ring count, and lipophilicity. These changes support decreased QED through the alert penalty and increased aromatic burden.",
+      "confidence": 2
+    },
+    {
+      "id": "R188",
+      "edit_op": "+OC6H5@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding para OC6H5 introduces a phenoxy group, increasing molecular weight, aromatic ring count, and lipophilicity while adding only one oxygen H-bond acceptor. This decreases QED when the added aromatic bulk pushes these properties beyond favorable ranges; the effect is context-dependent.",
+      "confidence": 4
+    },
+    {
+      "id": "R189",
+      "edit_op": "+C(=O)CH=CH2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding para C(=O)CH=CH2 introduces an alpha,beta-unsaturated ketone whose carbonyl withdraws electron density and makes the terminal alkene a Michael acceptor. This electrophilic structural alert penalizes QED despite the added carbonyl H-bond acceptor.",
+      "confidence": 3
+    },
+    {
+      "id": "R190",
+      "edit_op": "+B(OH)2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding meta B(OH)2 introduces a boronic acid with two OH donor sites, increasing polarity and molecular weight and introducing pH-dependent boronate formation. Boron-containing structural-alert penalties in standard QED calculations support decreased QED despite the added polarity.",
+      "confidence": 4
+    },
+    {
+      "id": "R191",
+      "edit_op": "transform: NH2 → N=C=S",
+      "smarts_trigger": [
+        "[#6][NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting NH2 to N=C=S introduces an electrophilic isothiocyanate structural alert, removes the amine H-bond donor, and suppresses amine-like basicity. The alert penalty and increased molecular weight support decreased QED.",
+      "confidence": 3
+    },
+    {
+      "id": "R192",
+      "edit_op": "transform: COOH → C(=O)N3",
+      "smarts_trigger": [
+        "[#6][CX3](=O)[OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting COOH to C(=O)N3 produces an acyl azide, removing the acidic OH donor and carboxylate ionization while introducing an azide structural alert. The alert penalty supports decreased QED independently of the accompanying change in polarity.",
+      "confidence": 2
+    },
+    {
+      "id": "R193",
+      "edit_op": "transform: CH2CH3 → CH=CH2",
+      "smarts_trigger": [
+        "[#6][CH2][CH3]",
+        "*CC"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2CH3 to CH=CH2 introduces a terminal alkene, increasing local rigidity and creating a terminal-alkene structural alert in standard QED calculations. That alert supports decreased QED despite the small reduction in molecular weight and conformational flexibility.",
+      "confidence": 4
+    },
+    {
+      "id": "R205",
+      "edit_op": "+*[C@H](O)CO@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the para vicinal-diol group *[C@H](O)CO introduces two OH H-bond donors and acceptors, raising TPSA and molecular weight while adding a rotatable bond. The QED decrease is context-dependent, arising when these additions push polarity and H-bond donor count beyond the preferred range.",
+      "confidence": 3
+    },
+    {
+      "id": "R208",
+      "edit_op": "+*C(=O)C1=C(O)CCCC1=O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the para acylated hydroxycyclohexenone group *C(=O)C1=C(O)CCCC1=O introduces two carbonyls and an enolic OH, increasing molecular weight, TPSA, and H-bonding capacity. The QED decrease is context-dependent, reflecting excessive size and polarity from this bulky nonaromatic ring substituent despite its partial conformational rigidity.",
+      "confidence": 1
+    },
+    {
+      "id": "R209",
+      "edit_op": "+*C1C[C@@H](O)C(=C)[C@H](O)C1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the para methylenecyclohexanediol group *C1C[C@@H](O)C(=C)[C@H](O)C1 adds a bulky saturated ring and two OH H-bond donors and acceptors, increasing molecular weight and TPSA. The QED decrease is context-dependent, occurring when the added size and donor burden outweigh the benefit of ring-imposed conformational restriction.",
+      "confidence": 1
+    },
+    {
+      "id": "R210",
+      "edit_op": "+*C(=O)CCCCC@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the meta hexanoyl group *C(=O)CCCCC introduces a ketone H-bond acceptor but also a five-carbon hydrophobic chain, increasing AlogP, molecular weight, and rotatable-bond count. These changes decrease QED when the added lipophilicity and flexibility exceed the preferred range, a context-dependent effect.",
+      "confidence": 2
+    },
+    {
+      "id": "R218",
+      "edit_op": "+*CP(=O)(O)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the *CP(=O)(O)O phosphonomethyl group at meta introduces an acidic phosphonic acid with multiple oxygen-based H-bonding sites. Increased TPSA, molecular weight, and H-bond-donor count support decreased QED, especially for an already polar parent.",
+      "confidence": 3
+    },
+    {
+      "id": "R219",
+      "edit_op": "+*C1C[C@@H](O)C(=C)[C@H](O)C1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the *C1C[C@@H](O)C(=C)[C@H](O)C1 methylenecyclohexane diol at meta introduces a bulky carbocycle and two alcohol H-bond donors and acceptors. The increased molecular weight, TPSA, and H-bonding burden support a context-dependent decrease in QED despite the conformational constraint of the ring.",
+      "confidence": 1
+    },
+    {
+      "id": "R222",
+      "edit_op": "+*n1cnc2c(N)ncnc21@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the *n1cnc2c(N)ncnc21 adenine ring at meta introduces a fused aromatic heterocycle with several nitrogen H-bond acceptors and an exocyclic amino H-bond donor. Increased TPSA, molecular weight, and aromatic-ring count support a context-dependent decrease in QED.",
+      "confidence": 2
+    },
+    {
+      "id": "R223",
+      "edit_op": "+*C(=O)C=C@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the *C(=O)C=C vinyl ketone at para introduces a conjugated, electron-withdrawing carbonyl and an electrophilic Michael acceptor. The resulting reactive structural alert, together with added molecular weight, supports decreased QED.",
+      "confidence": 3
+    },
+    {
+      "id": "R228",
+      "edit_op": "+*C(=O)CCCCCCCCCCC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the *C(=O)CCCCCCCCCCC long-chain acyl group at para introduces a carbonyl H-bond acceptor but also a large hydrophobic alkyl chain. The substantial increases in AlogP, molecular weight, and rotatable-bond count support decreased QED.",
+      "confidence": 2
+    },
+    {
+      "id": "R229",
+      "edit_op": "+*O[P@@](=O)(O)O[P@](=O)(O)OP(=O)(O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the *O[P@@](=O)(O)O[P@](=O)(O)OP(=O)(O)O triphosphate group at para introduces multiple acidic phosphate groups and numerous oxygen-based H-bonding sites. The large increases in TPSA, H-bond-donor count, molecular weight, and flexibility support decreased QED.",
+      "confidence": 2
+    },
+    {
+      "id": "R230",
+      "edit_op": "+*n1cnc2c(N)ncnc21@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the *n1cnc2c(N)ncnc21 adenine ring at para introduces a rigid fused aromatic heterocycle with multiple nitrogen H-bond acceptors and an amino H-bond donor. Increased TPSA, aromatic-ring count, and molecular weight support a context-dependent decrease in QED.",
+      "confidence": 2
+    },
+    {
+      "id": "R233",
+      "edit_op": "+*OP(=O)(O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the *OP(=O)(O)O phosphate monoester at para introduces two acidic P–OH groups and several oxygen-based H-bonding sites. Increased TPSA, H-bond-donor count, and molecular weight support a context-dependent decrease in QED despite the potential solubility benefit of phosphate ionization.",
+      "confidence": 4
+    },
+    {
+      "id": "R236",
+      "edit_op": "+*CP(=O)(O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the phosphonomethyl group *CP(=O)(O)O at para introduces an acidic phosphonic acid with multiple polar oxygens, increasing TPSA and H-bonding capacity. The QED decrease is context-dependent, occurring when the increased polarity and molecular weight move the parent beyond favorable descriptor ranges.",
+      "confidence": 3
+    },
+    {
+      "id": "R240",
+      "edit_op": "+*[C@H](CCC(=O)O)C(=O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the dicarboxylic-acid side chain *[C@H](CCC(=O)O)C(=O)O at para introduces two acidic carboxyl groups, substantially increasing TPSA and hydrogen bonding while adding rotatable bonds. The QED decrease is context-dependent, occurring when this added polarity, molecular weight, and flexibility exceed favorable descriptor ranges.",
+      "confidence": 2
+    },
+    {
+      "id": "R244",
+      "edit_op": "+*CCCCN@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the 4-aminobutyl group *CCCCN at meta introduces a basic primary amine with HBD/HBA capacity and a flexible four-carbon linker that adds hydrophobic surface and rotatable bonds. The QED decrease is context-dependent, occurring when the increased flexibility, molecular weight, and HBD count outweigh any improvement in polarity.",
+      "confidence": 3
+    },
+    {
+      "id": "R248",
+      "edit_op": "+*[C@H](O)[C@H](O)CO@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the trihydroxypropyl group *[C@H](O)[C@H](O)CO at para introduces three alcohol HBDs/HBAs, substantially increasing TPSA and lowering AlogP while adding flexible bonds. The QED decrease is context-dependent, occurring when the added HBD count, polarity, and flexibility push the parent beyond favorable descriptor ranges.",
+      "confidence": 2
+    },
+    {
+      "id": "R249",
+      "edit_op": "+CC(C)C@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the isobutyl group CC(C)C at para increases hydrophobic surface, AlogP, molecular weight, and side-chain flexibility without adding any HBD or HBA. The QED decrease is context-dependent, occurring when this nonpolar bulk worsens an already high lipophilicity or flexibility burden.",
+      "confidence": 4
+    },
+    {
+      "id": "R263",
+      "edit_op": "+*C(=O)CCl@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the alpha-chloroketone group *C(=O)CCl at ortho introduces an electrophilic structural alert, a carbonyl H-bond acceptor, and additional local steric bulk. The alert burden and increased molecular weight support decreased QED; the net effect is context-dependent.",
+      "confidence": 2
+    },
+    {
+      "id": "R266",
+      "edit_op": "+*CC(=O)[O-]@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the carboxylate side chain *CC(=O)[O-] at para introduces a formal negative charge and a strongly hydrated, high-polarity group while increasing molecular weight. The QED decrease is context-dependent and reflects the added polar surface and a less favorable lipophilicity balance when the parent already has sufficient polarity.",
+      "confidence": 4
+    },
+    {
+      "id": "R267",
+      "edit_op": "+*NC(N)=[NH2+]@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the guanidinium group *NC(N)=[NH2+] at meta introduces a resonance-stabilized positive charge, multiple H-bond donors, and substantial polar surface. This increased TPSA and donor burden supports decreased QED when the parent already has adequate polarity; the effect is context-dependent.",
+      "confidence": 4
+    },
+    {
+      "id": "R270",
+      "edit_op": "+*C(=O)CCCCCCCCCCCCCCC@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding the long-chain acyl group *C(=O)CCCCCCCCCCCCCCC at meta introduces one carbonyl H-bond acceptor but a much larger hydrophobic alkyl segment, substantially increasing AlogP, molecular weight, and rotatable-bond count. The resulting lipophilicity and flexibility burden supports decreased QED.",
+      "confidence": 2
+    },
+    {
+      "id": "R279",
+      "edit_op": "+*CCCC(=O)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding meta *CCCC(=O)O introduces a carboxylic acid on a three-methylene linker, increasing TPSA, H-bond donation, molecular weight, and rotatable-bond count. The QED decrease is context-dependent and reflects the combined polarity and flexibility burden of this extended acidic substituent.",
+      "confidence": 3
+    },
+    {
+      "id": "R284",
+      "edit_op": "+*C1C[C@@H](O)C[C@H](O)C1=C@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding meta *C1C[C@@H](O)C[C@H](O)C1=C introduces a bulky methylenecyclohexane diol ring with two alcohol H-bond donors and acceptors, increasing TPSA and molecular weight. The QED decrease is context-dependent and reflects the substantial size and polarity burden despite the conformational restriction supplied by the ring.",
+      "confidence": 1
+    },
+    {
+      "id": "R285",
+      "edit_op": "+*O[P@](=O)(O)OP(=O)(O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding para diphosphate (*O[P@](=O)(O)OP(=O)(O)O) introduces several polar oxygens and acidic OH groups, greatly increasing TPSA, H-bonding capacity, and molecular weight. This large polar substituent supports decreased QED by pushing polarity and donor/acceptor counts beyond typical drug-like balance.",
+      "confidence": 2
+    },
+    {
+      "id": "R286",
+      "edit_op": "+*[N+](C)(C)C@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding meta trimethylammonium (*[N+](C)(C)C) installs a permanent positive charge and three methyl groups, increasing molecular weight and steric bulk without adding an H-bond acceptor. The QED decrease is context-dependent and reflects an unfavorable shift in size and lipophilicity descriptors rather than a direct QED penalty for charge.",
+      "confidence": 3
+    },
+    {
+      "id": "R288",
+      "edit_op": "+*CCC(=O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding para *CCC(=O)O introduces a carboxylic acid through a two-methylene linker, increasing TPSA, H-bond donation, molecular weight, and flexibility. The QED decrease is context-dependent and reflects excessive polarity and added rotatable bonds in an already adequately polar parent.",
+      "confidence": 4
+    },
+    {
+      "id": "R289",
+      "edit_op": "+CCC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding para propyl (CCC) increases nonpolar surface, AlogP, molecular weight, and rotatable-bond count without adding H-bonding functionality. The QED decrease is context-dependent and occurs when this alkylation pushes an already lipophilic scaffold beyond favorable lipophilicity and flexibility ranges.",
+      "confidence": 4
+    },
+    {
+      "id": "R290",
+      "edit_op": "+*[C@@H](CC(=O)O)C(=O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding para *[C@@H](CC(=O)O)C(=O)O introduces a substituted succinic-acid fragment with two carboxylic acids, substantially increasing TPSA and H-bond donor and acceptor counts. The increased molecular weight and concentrated acidic functionality support decreased QED when they create excessive polarity.",
+      "confidence": 2
+    },
+    {
+      "id": "R1",
+      "edit_op": "replace: morpholine → piperidine",
+      "smarts_trigger": [
+        "O1CCNCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing morpholine with piperidine removes an ether HBA, lowers TPSA, and increases lipophilicity and amine basicity. The QED increase is context-dependent, favoring compounds whose initial polarity is excessive and whose resulting lipophilicity remains balanced.",
+      "confidence": 5,
+      "_verify": "pass(2/3 up)"
+    },
+    {
+      "id": "R5",
+      "edit_op": "replace: pyridazine → pyridine",
+      "smarts_trigger": [
+        "n1ncccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing pyridazine with pyridine removes one ring-nitrogen HBA and lowers TPSA while increasing lipophilicity and generally increasing basicity. The QED increase is context-dependent and favors molecules whose initial polarity or HBA count is excessive.",
+      "confidence": 4,
+      "_verify": "pass(2/3 up)"
+    },
+    {
+      "id": "R7",
+      "edit_op": "replace: isoxazole → furan",
+      "smarts_trigger": [
+        "o1nccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing isoxazole with furan removes a ring-nitrogen HBA, reducing TPSA and molecular weight while retaining aromatic rigidity. The QED increase is context-dependent and favors structures with excessive polarity or HBA count.",
+      "confidence": 3,
+      "_verify": "pass(2/3 up)"
+    },
+    {
+      "id": "R11",
+      "edit_op": "transform: CONHCH3 → CON(CH3)2",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[NX3H1][CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting CONHCH3 to CON(CH3)2 removes the amide HBD, lowers TPSA, and adds methyl bulk and lipophilicity while retaining the carbonyl HBA. The QED increase is context-dependent and favors compounds with excessive HBD count or polarity before methylation.",
+      "confidence": 5,
+      "_verify": "pass(2/3 up)"
+    },
+    {
+      "id": "R13",
+      "edit_op": "transform: NO2 → NH2",
+      "smarts_trigger": [
+        "[#6][N+](=[OX1])[O-]",
+        "[N+](=O)[O-]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting NO2 to NH2 removes two oxygens and replaces a strongly electron-withdrawing group with an HBD and, on an aryl system, a resonance-donating amino group. Lower molecular weight and TPSA, together with removal of a common nitro structural alert, support increased QED, although the net effect is context-dependent.",
+      "confidence": 5,
+      "_verify": "pass(3/3 up)"
+    },
+    {
+      "id": "R14",
+      "edit_op": "transform: COOCH3 → CH2OCH3",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[OX2][CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting COOCH3 to CH2OCH3 removes the ester carbonyl oxygen, reducing HBA count, TPSA, and molecular weight while retaining an ether HBA. The QED increase is context-dependent and favors compounds whose original ester contributes excessive polarity.",
+      "confidence": 3,
+      "_verify": "pass(3/3 up)"
+    },
+    {
+      "id": "R17",
+      "edit_op": "transform: CH2OH → CH3",
+      "smarts_trigger": [
+        "[CH2][OX2H1]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing CH2OH with CH3 removes an alcohol HBD/HBA, lowers TPSA and molecular weight, and increases lipophilicity. The QED increase is context-dependent and favors initially overpolar compounds whose resulting AlogP remains within a favorable range.",
+      "confidence": 4,
+      "_verify": "pass(2/3 up)"
+    },
+    {
+      "id": "R23",
+      "edit_op": "transform: NO2 → NH2",
+      "smarts_trigger": [
+        "[#6]-[N+](=O)[O-]",
+        "[N+](=O)[O-]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing NO2 with NH2 lowers molecular weight and TPSA, adds an HBD, and removes the nitro structural alert used in QED scoring. These changes favor increased QED, although the net effect is context-dependent because the basicity of NH2 depends on its attachment environment.",
+      "confidence": 5,
+      "_verify": "pass(3/3 up)"
+    },
+    {
+      "id": "R28",
+      "edit_op": "replace: naphthalene → benzene",
+      "smarts_trigger": [
+        "c1ccc2ccccc2c1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing naphthalene with benzene removes a fused aromatic ring, lowering molecular weight, aromatic surface, and AlogP without changing HBD or HBA counts. The QED increase is context-dependent, arising when these reductions correct excessive size and lipophilicity.",
+      "confidence": 5,
+      "_verify": "pass(2/3 up)"
+    },
+    {
+      "id": "R35",
+      "edit_op": "transform: NO2 → NH2",
+      "smarts_trigger": [
+        "[#6][N+](=[O])[O-]",
+        "[N+](=O)[O-]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing NO2 with NH2 reduces molecular weight and TPSA, introduces an H-bond donor, and replaces strong electron withdrawal with a nitrogen lone pair capable of resonance donation when attached to an aromatic ring. The increase in QED is context-dependent and reflects a more favorable polarity balance together with removal of a nitro structural alert.",
+      "confidence": 5,
+      "_verify": "pass(3/3 up)"
+    },
+    {
+      "id": "R42",
+      "edit_op": "replace: benzoxazole → benzofuran",
+      "smarts_trigger": [
+        "c1ccc2ocnc2c1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing benzoxazole with benzofuran exchanges the ring nitrogen for CH, removing one H-bond acceptor and lowering TPSA while increasing lipophilicity. This increases QED when it corrects excessive polarity without pushing AlogP above the favorable range; the effect is context-dependent.",
+      "confidence": 4,
+      "_verify": "pass(1/1 up)"
+    },
+    {
+      "id": "R44",
+      "edit_op": "transform: NO2 → NH2",
+      "smarts_trigger": [
+        "[N+](=[OX1])[O-]"
+      ],
+      "direction": "increase",
+      "rationale": "Transforming NO2 into NH2 lowers molecular weight and TPSA, replaces a strongly electron-withdrawing group with an electron-donating amino group, and adds H-bond donor capacity. Removing the nitro structural alert supports increased QED, although the net effect is context-dependent because NH2 can also introduce an alert depending on its attachment.",
+      "confidence": 5,
+      "_verify": "pass(3/3 up)"
+    },
+    {
+      "id": "R47",
+      "edit_op": "replace: succinimide → pyrrolidine",
+      "smarts_trigger": [
+        "O=C1CCC(=O)N1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing succinimide with pyrrolidine removes two carbonyl acceptors, lowers molecular weight and TPSA, and converts an imide nitrogen into a more basic amine. The QED increase is context-dependent, occurring when pyrrolidine brings polarity and molecular weight into a more favorable range.",
+      "confidence": 3,
+      "_verify": "pass(1/1 up)"
+    },
+    {
+      "id": "R51",
+      "edit_op": "transform: COOCH3 → OCH3",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[OX2][CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing COOCH3 with OCH3 removes the ester carbonyl, lowering molecular weight, TPSA, and the H-bond acceptor count while retaining a methoxy oxygen acceptor. The QED increase is context-dependent, reflecting reduced size and excess polarity.",
+      "confidence": 3,
+      "_verify": "pass(2/3 up)"
+    },
+    {
+      "id": "R58",
+      "edit_op": "replace: morpholine → piperidine",
+      "smarts_trigger": [
+        "[OX2]1[CH2][CH2][NX3][CH2][CH2]1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing morpholine with piperidine exchanges the ring oxygen for CH2, removing an H-bond acceptor, lowering TPSA, and increasing neutral-form lipophilicity and nitrogen basicity through loss of oxygen's inductive withdrawal. The QED increase is context-dependent and follows when these shifts better balance the scaffold's polarity and lipophilicity.",
+      "confidence": 5,
+      "_verify": "pass(2/3 up)"
+    },
+    {
+      "id": "R64",
+      "edit_op": "transform: OH → H",
+      "smarts_trigger": [
+        "[CX4][OX2H1]"
+      ],
+      "direction": "increase",
+      "rationale": "The OH → H transformation produces a C–H bond in place of the alcohol, removing an H-bond donor and acceptor, lowering TPSA and molecular weight, and increasing AlogP. The QED increase is context-dependent and reflects a better property balance when the starting molecule has excessive polarity or H-bonding capacity.",
+      "confidence": 4,
+      "_verify": "pass(3/3 up)"
+    },
+    {
+      "id": "R65",
+      "edit_op": "transform: OCH3 → CH3",
+      "smarts_trigger": [
+        "[#6][OX2][CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing OCH3 with CH3 removes an ether oxygen H-bond acceptor, lowering TPSA and molecular weight while generally increasing AlogP. The QED increase is context-dependent and results when the CH3 product has a more favorable polarity–lipophilicity balance than the OCH3 precursor.",
+      "confidence": 4,
+      "_verify": "pass(3/3 up)"
+    },
+    {
+      "id": "R68",
+      "edit_op": "transform: NO2 → NH2",
+      "smarts_trigger": [
+        "[#6]-[N+](=[O])-[O-]",
+        "[N+](=O)[O-]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting NO2 to NH2 lowers molecular weight and TPSA, introduces an H-bond donor, and replaces a strongly electron-withdrawing group with an amine whose basicity depends on its attachment. Removing the NO2 structural alert contributes to increased QED, with the overall increase context-dependent on the resulting NH2 group's polarity and ionization.",
+      "confidence": 5,
+      "_verify": "pass(3/3 up)"
+    },
+    {
+      "id": "R69",
+      "edit_op": "transform: OH → H",
+      "smarts_trigger": [
+        "[C;X4]-[O;H1]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing OH with H produces a C–H bond, removes one H-bond donor and one acceptor, lowers TPSA, and raises AlogP. The QED increase is context-dependent, arising when removal of OH corrects excessive polarity without making the product excessively lipophilic.",
+      "confidence": 4,
+      "_verify": "pass(3/3 up)"
+    },
+    {
+      "id": "R9",
+      "edit_op": "transform: COOH → CH2OH",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[OX2H1]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting COOH to CH2OH removes the acidic carboxyl group and one oxygen, lowering TPSA while retaining an alcohol HBD/HBA. The QED increase is context-dependent and reflects a more favorable polarity and lipophilicity balance after replacing COOH with neutral CH2OH.",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R18",
+      "edit_op": "transform: NH2 → NHCH3",
+      "smarts_trigger": [
+        "[CX4][NX3H2]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting NH2 to NHCH3 adds methyl steric bulk and lipophilicity, lowers amine TPSA, and generally increases electron donation to nitrogen while retaining one HBD site. The QED increase is context-dependent and favors compounds whose initial polarity or low AlogP is unfavorable.",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R19",
+      "edit_op": "chain_length: (target=sidechain) -1C",
+      "smarts_trigger": [],
+      "direction": "increase",
+      "rationale": "Shortening the sidechain by -1C reduces molecular weight and hydrophobic surface and generally removes a rotatable bond when an acyclic methylene is deleted. The QED increase is context-dependent and favors sidechains whose length creates excessive lipophilicity, size, or flexibility.",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R20",
+      "edit_op": "chain_length: (target=backbone) -2C",
+      "smarts_trigger": [],
+      "direction": "increase",
+      "rationale": "Shortening the backbone by -2C reduces molecular weight and hydrophobic surface and generally decreases conformational flexibility when two acyclic methylenes are deleted. The QED increase is context-dependent and favors backbones whose original length produces excessive AlogP or rotatable-bond count.",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R21",
+      "edit_op": "replace: 1,4-dioxane → tetrahydropyran",
+      "smarts_trigger": [
+        "O1CCOCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing 1,4-dioxane with tetrahydropyran removes one ether HBA and lowers TPSA while retaining a saturated six-membered ring. The QED increase is context-dependent: the less polar tetrahydropyran raises AlogP toward the preferred range in an initially overpolar molecule.",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R27",
+      "edit_op": "ring_contraction",
+      "smarts_trigger": [
+        "C1CCCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "The ring_contraction of cycloheptane to a smaller saturated carbocycle, such as cyclohexane, reduces molecular weight and hydrophobic surface while restricting accessible ring conformations. The QED increase is context-dependent, reflecting a more favorable size and AlogP balance in an initially bulky, lipophilic molecule.",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R29",
+      "edit_op": "transform: N+(CH3)2O- → N(CH3)2",
+      "smarts_trigger": [
+        "[CX4]-[N+]([CH3])([CH3])-[O-]",
+        "*[N+](C)(C)[O-]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting N+(CH3)2O- to N(CH3)2 removes the charge-separated N-oxide oxygen, lowers TPSA and molecular weight, and restores a basic tertiary amine. The QED increase is context-dependent, reflecting a more favorable polarity and AlogP balance when the N-oxide is excessively polar.",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R38",
+      "edit_op": "transform: COOH → C#N",
+      "smarts_trigger": [
+        "[#6][C](=[O])[OH1]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing COOH with C#N removes an acidic H-bond donor and the carboxylate ionization site while lowering molecular weight and TPSA and retaining a compact H-bond acceptor. The increase in QED is context-dependent, favoring compounds whose carboxylic acid contributes excessive polarity.",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R41",
+      "edit_op": "replace: pyridine N-oxide → pyridine",
+      "smarts_trigger": [
+        "[O-][n+]1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing pyridine N-oxide with pyridine removes the charge-separated N–O group, lowering molecular weight and TPSA while retaining a ring-nitrogen H-bond acceptor. This increases QED when the starting compound has excessive polarity; the net effect is context-dependent.",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R43",
+      "edit_op": "replace: indazole → indole",
+      "smarts_trigger": [
+        "c1ccc2[nH]ncc2c1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing indazole with indole removes the pyridine-like ring nitrogen, decreasing H-bond acceptor count and TPSA while retaining the NH donor and fused-ring rigidity. This increases QED when the reduction in polarity and rise in lipophilicity produce a more balanced descriptor profile; the effect is context-dependent.",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R45",
+      "edit_op": "transform: COOH → CN",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[OX2H1]"
+      ],
+      "direction": "increase",
+      "rationale": "Transforming COOH into CN replaces an acidic, readily ionized carboxyl group with a compact, neutral nitrile H-bond acceptor, lowering molecular weight, TPSA, and H-bond donor count. This increases QED when the starting compound is overly polar or donor-rich; the effect is context-dependent.",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R48",
+      "edit_op": "ring_contraction",
+      "smarts_trigger": [
+        "C1CCCCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "The ring_contraction of cyclooctane produces a smaller carbocyclic ring with lower molecular weight, less hydrophobic surface, and fewer accessible ring conformations. The QED increase is context-dependent, reflecting reduced size and AlogP when the starting scaffold is excessively large or lipophilic.",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R52",
+      "edit_op": "transform: COOH → CH3",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[OX2H1]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing COOH with CH3 eliminates an acidic, often ionized group and its oxygen atoms, lowering TPSA and molecular weight while increasing hydrophobic character. The QED increase is context-dependent, occurring when the methyl product has a more favorable polarity and AlogP balance.",
+      "confidence": 2,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R54",
+      "edit_op": "transform: NHCOOCH3 → NH2",
+      "smarts_trigger": [
+        "[NX3H1][CX3](=[OX1])[OX2][CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting NHCOOCH3 to NH2 removes the methyl carbamate carbonyl and alkoxy oxygen, lowering molecular weight and TPSA while releasing the nitrogen from carbamate resonance and increasing its basicity. The QED increase is context-dependent, arising when the smaller amine achieves a better size and polarity balance.",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R55",
+      "edit_op": "transform: NHCONH2 → NH2",
+      "smarts_trigger": [
+        "[NX3H1][CX3](=[OX1])[NX3H2]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing NHCONH2 with NH2 removes the urea carbonyl and terminal nitrogen, reducing molecular weight, TPSA, and the number of H-bond donor sites while increasing the retained nitrogen's basicity. The QED increase is context-dependent, reflecting relief of excessive polarity and hydrogen-bonding capacity.",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R60",
+      "edit_op": "replace: oxetane → cyclobutane",
+      "smarts_trigger": [
+        "[OX2]1[CH2][CH2][CH2]1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing oxetane with cyclobutane exchanges the ring oxygen for CH2, removing an H-bond acceptor and lowering TPSA while increasing lipophilicity within a retained four-membered ring framework. The QED increase is context-dependent and follows when the less polar cyclobutane corrects excessive scaffold polarity without excessive hydrophobicity.",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R61",
+      "edit_op": "replace: 1,3-dioxolane → tetrahydrofuran",
+      "smarts_trigger": [
+        "[OX2]1[CH2][OX2][CH2][CH2]1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing 1,3-dioxolane with tetrahydrofuran exchanges one ring oxygen for CH2, removing one H-bond acceptor and lowering TPSA while increasing lipophilicity and retaining a five-membered saturated ring. The QED increase is context-dependent and follows when the tetrahydrofuran product brings an overly polar scaffold closer to a balanced physicochemical profile.",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R62",
+      "edit_op": "replace: thiomorpholine 1,1-dioxide → thiomorpholine",
+      "smarts_trigger": [
+        "O=S1(=O)CCNCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing thiomorpholine 1,1-dioxide with thiomorpholine removes two sulfonyl oxygen H-bond acceptors, lowering TPSA and molecular weight while increasing lipophilicity. The QED increase is context-dependent and reflects correction of excessive polarity in the starting molecule.",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R63",
+      "edit_op": "replace: oxetane → cyclobutane",
+      "smarts_trigger": [
+        "O1CCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing oxetane with cyclobutane removes a ring oxygen H-bond acceptor, reducing TPSA and increasing AlogP while retaining a compact four-membered ring. The QED increase is context-dependent and occurs when these changes bring an overly polar molecule closer to a balanced drug-like property profile.",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R67",
+      "edit_op": "replace: biphenyl → benzene",
+      "smarts_trigger": [
+        "c1ccccc1-c2ccccc2"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing biphenyl with benzene removes one aromatic ring, lowering molecular weight, hydrophobic surface area, and AlogP while eliminating the inter-ring rotatable bond. This increases QED when the starting structure has excessive size or lipophilicity.",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R70",
+      "edit_op": "transform: OOH → OH",
+      "smarts_trigger": [
+        "[#6]-[O;X2]-[O;H1]",
+        "CCCCC(=O)C1=C(O)C2=C(O)C=C(O)C(O)=C2C(O)=C1O"
+      ],
+      "direction": "increase",
+      "rationale": "Converting OOH to OH removes one oxygen, lowering molecular weight and TPSA while retaining an H-bond donor. Eliminating the reactive peroxide structural alert favors increased QED, although the net descriptor effect is context-dependent.",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    }
+  ],
+  "provenance": {
+    "kind": "regenerated_not_author_original",
+    "merged_utc": "2026-11-08T00:28:36.840874+00:00",
+    "decrease_rules_kept_from_original": 138,
+    "increase_rules_replaced": "119 -> 40 (v2 verified)",
+    "verification": {
+      "kind": "regenerated_not_author_original",
+      "model": "gpt-6.1-sol",
+      "verified_utc": "2026-11-08T00:28:36.840874+00:00",
+      "total_verified": 51,
+      "passed": 19,
+      "failed_rejected": 32,
+      "unverified_kept": 21,
+      "direction_effects_experimentally_validated": true,
+      "verification_molecules": "task103 input set, up to 3 matches per rule"
+    },
+    "backup": "/home/lyw/ellm_mom_20261106/upstream/ELLM-MOM/rules_regenerated_20261106/qed.json.bak_20261108"
+  }
+}

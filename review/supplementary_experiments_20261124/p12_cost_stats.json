@@ -1,0 +1,46 @@
+{
+ "calls": {
+  "total_calls": 157713,
+  "total_input_tokens": 2083834692,
+  "total_output_tokens": 96081543,
+  "total_tokens": 2179916235,
+  "models": [
+   "None",
+   "gpt-6.1-sol"
+  ],
+  "by_group": {
+   "calls_arm": {
+    "calls": 34021,
+    "input_tokens": 83634023,
+    "output_tokens": 11991738
+   },
+   "calls_repair": {
+    "calls": 987,
+    "input_tokens": 12604868,
+    "output_tokens": 576163
+   },
+   "other": {
+    "calls": 81514,
+    "input_tokens": 1543516230,
+    "output_tokens": 44987641
+   },
+   "calls_task": {
+    "calls": 36761,
+    "input_tokens": 377724810,
+    "output_tokens": 34917901
+   },
+   "calls_v2_task": {
+    "calls": 4430,
+    "input_tokens": 66354761,
+    "output_tokens": 3608100
+   }
+  }
+ },
+ "wallclock_per_molecule": {
+  "n_run_logs": 206,
+  "total_wallclock_hours": 459.1,
+  "median_log_hours": 0.76,
+  "note": "sum of per-shard run-log wall-clock spans (parallel shards overlap, so the total overstates serial time)"
+ },
+ "note": "API cost: multiply tokens by provider unit price; pricing not recorded in logs (polarhub relay)."
+}

@@ -1,0 +1,6369 @@
+{
+ "settings": {
+  "101_loose": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 188,
+    "excluded_multiple_attempts": 8,
+    "excluded_missing_log": 4,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 185,
+      "rate": 98.4
+     },
+     "B": {
+      "hits": 187,
+      "rate": 99.5
+     },
+     "C": {
+      "hits": 186,
+      "rate": 98.9
+     },
+     "D": {
+      "hits": 188,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 3,
+    "real_D": {
+     "hits": 187,
+     "rate": 99.5,
+     "n": 188
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 188,
+    "excluded_multiple_attempts": 8,
+    "excluded_missing_log": 4,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 188,
+      "rate": 100.0
+     },
+     "B": {
+      "hits": 188,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 188,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 188,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 3,
+    "real_D": {
+     "hits": 187,
+     "rate": 99.5,
+     "n": 188
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 188,
+    "excluded_multiple_attempts": 8,
+    "excluded_missing_log": 4,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 188,
+      "rate": 100.0
+     },
+     "B": {
+      "hits": 188,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 188,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 188,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 3,
+    "real_D": {
+     "hits": 187,
+     "rate": 99.5,
+     "n": 188
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 188,
+    "excluded_multiple_attempts": 8,
+    "excluded_missing_log": 4,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 185,
+      "rate": 98.4
+     },
+     "B": {
+      "hits": 187,
+      "rate": 99.5
+     },
+     "C": {
+      "hits": 186,
+      "rate": 98.9
+     },
+     "D": {
+      "hits": 188,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 3,
+    "real_D": {
+     "hits": 187,
+     "rate": 99.5,
+     "n": 188
+    }
+   }
+  },
+  "101_strict": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 188,
+    "excluded_multiple_attempts": 8,
+    "excluded_missing_log": 4,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 178,
+      "rate": 94.7
+     },
+     "B": {
+      "hits": 187,
+      "rate": 99.5
+     },
+     "C": {
+      "hits": 179,
+      "rate": 95.2
+     },
+     "D": {
+      "hits": 188,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 3,
+    "real_D": {
+     "hits": 187,
+     "rate": 99.5,
+     "n": 188
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 188,
+    "excluded_multiple_attempts": 8,
+    "excluded_missing_log": 4,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 181,
+      "rate": 96.3
+     },
+     "B": {
+      "hits": 188,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 181,
+      "rate": 96.3
+     },
+     "D": {
+      "hits": 188,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 1,
+    "real_D": {
+     "hits": 187,
+     "rate": 99.5,
+     "n": 188
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 188,
+    "excluded_multiple_attempts": 8,
+    "excluded_missing_log": 4,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 183,
+      "rate": 97.3
+     },
+     "B": {
+      "hits": 188,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 183,
+      "rate": 97.3
+     },
+     "D": {
+      "hits": 188,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 1,
+    "real_D": {
+     "hits": 187,
+     "rate": 99.5,
+     "n": 188
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 188,
+    "excluded_multiple_attempts": 8,
+    "excluded_missing_log": 4,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 177,
+      "rate": 94.1
+     },
+     "B": {
+      "hits": 186,
+      "rate": 98.9
+     },
+     "C": {
+      "hits": 178,
+      "rate": 94.7
+     },
+     "D": {
+      "hits": 188,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 3,
+    "real_D": {
+     "hits": 187,
+     "rate": 99.5,
+     "n": 188
+    }
+   }
+  },
+  "102_loose": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 109,
+    "excluded_multiple_attempts": 91,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 109,
+      "rate": 100.0
+     },
+     "B": {
+      "hits": 109,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 109,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 109,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 2,
+    "real_D": {
+     "hits": 109,
+     "rate": 100.0,
+     "n": 109
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 109,
+    "excluded_multiple_attempts": 91,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 108,
+      "rate": 99.1
+     },
+     "B": {
+      "hits": 108,
+      "rate": 99.1
+     },
+     "C": {
+      "hits": 108,
+      "rate": 99.1
+     },
+     "D": {
+      "hits": 108,
+      "rate": 99.1
+     }
+    },
+    "empty_rounds": 2,
+    "chatmol_reinserted": 2,
+    "real_D": {
+     "hits": 109,
+     "rate": 100.0,
+     "n": 109
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 109,
+    "excluded_multiple_attempts": 91,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 106,
+      "rate": 97.2
+     },
+     "B": {
+      "hits": 109,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 106,
+      "rate": 97.2
+     },
+     "D": {
+      "hits": 109,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 2,
+    "real_D": {
+     "hits": 109,
+     "rate": 100.0,
+     "n": 109
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 109,
+    "excluded_multiple_attempts": 91,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 109,
+      "rate": 100.0
+     },
+     "B": {
+      "hits": 109,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 109,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 109,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 2,
+    "real_D": {
+     "hits": 109,
+     "rate": 100.0,
+     "n": 109
+    }
+   }
+  },
+  "102_strict": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 109,
+    "excluded_multiple_attempts": 91,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 107,
+      "rate": 98.2
+     },
+     "B": {
+      "hits": 109,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 107,
+      "rate": 98.2
+     },
+     "D": {
+      "hits": 109,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 2,
+    "real_D": {
+     "hits": 109,
+     "rate": 100.0,
+     "n": 109
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 109,
+    "excluded_multiple_attempts": 91,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 102,
+      "rate": 93.6
+     },
+     "B": {
+      "hits": 106,
+      "rate": 97.2
+     },
+     "C": {
+      "hits": 102,
+      "rate": 93.6
+     },
+     "D": {
+      "hits": 106,
+      "rate": 97.2
+     }
+    },
+    "empty_rounds": 6,
+    "chatmol_reinserted": 2,
+    "real_D": {
+     "hits": 109,
+     "rate": 100.0,
+     "n": 109
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 109,
+    "excluded_multiple_attempts": 91,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 92,
+      "rate": 84.4
+     },
+     "B": {
+      "hits": 103,
+      "rate": 94.5
+     },
+     "C": {
+      "hits": 92,
+      "rate": 84.4
+     },
+     "D": {
+      "hits": 103,
+      "rate": 94.5
+     }
+    },
+    "empty_rounds": 12,
+    "chatmol_reinserted": 2,
+    "real_D": {
+     "hits": 109,
+     "rate": 100.0,
+     "n": 109
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 109,
+    "excluded_multiple_attempts": 91,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 107,
+      "rate": 98.2
+     },
+     "B": {
+      "hits": 109,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 107,
+      "rate": 98.2
+     },
+     "D": {
+      "hits": 109,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 2,
+    "real_D": {
+     "hits": 109,
+     "rate": 100.0,
+     "n": 109
+    }
+   }
+  },
+  "103_loose": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 4,
+    "excluded_multiple_attempts": 196,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 1,
+      "rate": 25.0
+     },
+     "B": {
+      "hits": 2,
+      "rate": 50.0
+     },
+     "C": {
+      "hits": 3,
+      "rate": 75.0
+     },
+     "D": {
+      "hits": 4,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 3,
+     "rate": 75.0,
+     "n": 4
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 4,
+    "excluded_multiple_attempts": 196,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 1,
+      "rate": 25.0
+     },
+     "B": {
+      "hits": 2,
+      "rate": 50.0
+     },
+     "C": {
+      "hits": 3,
+      "rate": 75.0
+     },
+     "D": {
+      "hits": 4,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 3,
+     "rate": 75.0,
+     "n": 4
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 4,
+    "excluded_multiple_attempts": 196,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 1,
+      "rate": 25.0
+     },
+     "B": {
+      "hits": 2,
+      "rate": 50.0
+     },
+     "C": {
+      "hits": 3,
+      "rate": 75.0
+     },
+     "D": {
+      "hits": 4,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 3,
+     "rate": 75.0,
+     "n": 4
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 4,
+    "excluded_multiple_attempts": 196,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 1,
+      "rate": 25.0
+     },
+     "B": {
+      "hits": 2,
+      "rate": 50.0
+     },
+     "C": {
+      "hits": 2,
+      "rate": 50.0
+     },
+     "D": {
+      "hits": 4,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 3,
+     "rate": 75.0,
+     "n": 4
+    }
+   }
+  },
+  "103_strict": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 4,
+    "excluded_multiple_attempts": 196,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 0,
+      "rate": 0.0
+     },
+     "B": {
+      "hits": 0,
+      "rate": 0.0
+     },
+     "C": {
+      "hits": 3,
+      "rate": 75.0
+     },
+     "D": {
+      "hits": 3,
+      "rate": 75.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 3,
+     "rate": 75.0,
+     "n": 4
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 4,
+    "excluded_multiple_attempts": 196,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 0,
+      "rate": 0.0
+     },
+     "B": {
+      "hits": 0,
+      "rate": 0.0
+     },
+     "C": {
+      "hits": 3,
+      "rate": 75.0
+     },
+     "D": {
+      "hits": 3,
+      "rate": 75.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 3,
+     "rate": 75.0,
+     "n": 4
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 4,
+    "excluded_multiple_attempts": 196,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 0,
+      "rate": 0.0
+     },
+     "B": {
+      "hits": 0,
+      "rate": 0.0
+     },
+     "C": {
+      "hits": 3,
+      "rate": 75.0
+     },
+     "D": {
+      "hits": 3,
+      "rate": 75.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 3,
+     "rate": 75.0,
+     "n": 4
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 4,
+    "excluded_multiple_attempts": 196,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 0,
+      "rate": 0.0
+     },
+     "B": {
+      "hits": 0,
+      "rate": 0.0
+     },
+     "C": {
+      "hits": 2,
+      "rate": 50.0
+     },
+     "D": {
+      "hits": 4,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 3,
+     "rate": 75.0,
+     "n": 4
+    }
+   }
+  },
+  "104_loose": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 164,
+    "excluded_multiple_attempts": 36,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 163,
+      "rate": 99.4
+     },
+     "B": {
+      "hits": 164,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 163,
+      "rate": 99.4
+     },
+     "D": {
+      "hits": 164,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 35,
+    "real_D": {
+     "hits": 164,
+     "rate": 100.0,
+     "n": 164
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 164,
+    "excluded_multiple_attempts": 36,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 163,
+      "rate": 99.4
+     },
+     "B": {
+      "hits": 164,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 163,
+      "rate": 99.4
+     },
+     "D": {
+      "hits": 164,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 35,
+    "real_D": {
+     "hits": 164,
+     "rate": 100.0,
+     "n": 164
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 164,
+    "excluded_multiple_attempts": 36,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 163,
+      "rate": 99.4
+     },
+     "B": {
+      "hits": 164,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 163,
+      "rate": 99.4
+     },
+     "D": {
+      "hits": 164,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 35,
+    "real_D": {
+     "hits": 164,
+     "rate": 100.0,
+     "n": 164
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 164,
+    "excluded_multiple_attempts": 36,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 163,
+      "rate": 99.4
+     },
+     "B": {
+      "hits": 164,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 163,
+      "rate": 99.4
+     },
+     "D": {
+      "hits": 164,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 35,
+    "real_D": {
+     "hits": 164,
+     "rate": 100.0,
+     "n": 164
+    }
+   }
+  },
+  "104_strict": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 163,
+    "excluded_multiple_attempts": 37,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 157,
+      "rate": 96.3
+     },
+     "B": {
+      "hits": 163,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 157,
+      "rate": 96.3
+     },
+     "D": {
+      "hits": 163,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 35,
+    "real_D": {
+     "hits": 163,
+     "rate": 100.0,
+     "n": 163
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 163,
+    "excluded_multiple_attempts": 37,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 157,
+      "rate": 96.3
+     },
+     "B": {
+      "hits": 163,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 157,
+      "rate": 96.3
+     },
+     "D": {
+      "hits": 163,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 35,
+    "real_D": {
+     "hits": 163,
+     "rate": 100.0,
+     "n": 163
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 163,
+    "excluded_multiple_attempts": 37,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 157,
+      "rate": 96.3
+     },
+     "B": {
+      "hits": 163,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 157,
+      "rate": 96.3
+     },
+     "D": {
+      "hits": 163,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 35,
+    "real_D": {
+     "hits": 163,
+     "rate": 100.0,
+     "n": 163
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 163,
+    "excluded_multiple_attempts": 37,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 156,
+      "rate": 95.7
+     },
+     "B": {
+      "hits": 162,
+      "rate": 99.4
+     },
+     "C": {
+      "hits": 156,
+      "rate": 95.7
+     },
+     "D": {
+      "hits": 163,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 35,
+    "real_D": {
+     "hits": 163,
+     "rate": 100.0,
+     "n": 163
+    }
+   }
+  },
+  "105_loose": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 151,
+    "excluded_multiple_attempts": 43,
+    "excluded_missing_log": 6,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 146,
+      "rate": 96.7
+     },
+     "B": {
+      "hits": 151,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 146,
+      "rate": 96.7
+     },
+     "D": {
+      "hits": 151,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 3,
+    "real_D": {
+     "hits": 151,
+     "rate": 100.0,
+     "n": 151
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 151,
+    "excluded_multiple_attempts": 43,
+    "excluded_missing_log": 6,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 146,
+      "rate": 96.7
+     },
+     "B": {
+      "hits": 151,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 146,
+      "rate": 96.7
+     },
+     "D": {
+      "hits": 151,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 3,
+    "real_D": {
+     "hits": 151,
+     "rate": 100.0,
+     "n": 151
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 151,
+    "excluded_multiple_attempts": 43,
+    "excluded_missing_log": 6,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 146,
+      "rate": 96.7
+     },
+     "B": {
+      "hits": 151,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 146,
+      "rate": 96.7
+     },
+     "D": {
+      "hits": 151,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 3,
+    "real_D": {
+     "hits": 151,
+     "rate": 100.0,
+     "n": 151
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 151,
+    "excluded_multiple_attempts": 43,
+    "excluded_missing_log": 6,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 146,
+      "rate": 96.7
+     },
+     "B": {
+      "hits": 151,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 146,
+      "rate": 96.7
+     },
+     "D": {
+      "hits": 151,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 3,
+    "real_D": {
+     "hits": 151,
+     "rate": 100.0,
+     "n": 151
+    }
+   }
+  },
+  "105_strict": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 149,
+    "excluded_multiple_attempts": 45,
+    "excluded_missing_log": 6,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 117,
+      "rate": 78.5
+     },
+     "B": {
+      "hits": 145,
+      "rate": 97.3
+     },
+     "C": {
+      "hits": 119,
+      "rate": 79.9
+     },
+     "D": {
+      "hits": 147,
+      "rate": 98.7
+     }
+    },
+    "empty_rounds": 2,
+    "chatmol_reinserted": 3,
+    "real_D": {
+     "hits": 146,
+     "rate": 98.0,
+     "n": 149
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 149,
+    "excluded_multiple_attempts": 45,
+    "excluded_missing_log": 6,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 117,
+      "rate": 78.5
+     },
+     "B": {
+      "hits": 145,
+      "rate": 97.3
+     },
+     "C": {
+      "hits": 119,
+      "rate": 79.9
+     },
+     "D": {
+      "hits": 147,
+      "rate": 98.7
+     }
+    },
+    "empty_rounds": 2,
+    "chatmol_reinserted": 3,
+    "real_D": {
+     "hits": 146,
+     "rate": 98.0,
+     "n": 149
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 149,
+    "excluded_multiple_attempts": 45,
+    "excluded_missing_log": 6,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 117,
+      "rate": 78.5
+     },
+     "B": {
+      "hits": 145,
+      "rate": 97.3
+     },
+     "C": {
+      "hits": 119,
+      "rate": 79.9
+     },
+     "D": {
+      "hits": 147,
+      "rate": 98.7
+     }
+    },
+    "empty_rounds": 2,
+    "chatmol_reinserted": 3,
+    "real_D": {
+     "hits": 146,
+     "rate": 98.0,
+     "n": 149
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 149,
+    "excluded_multiple_attempts": 45,
+    "excluded_missing_log": 6,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 115,
+      "rate": 77.2
+     },
+     "B": {
+      "hits": 143,
+      "rate": 96.0
+     },
+     "C": {
+      "hits": 117,
+      "rate": 78.5
+     },
+     "D": {
+      "hits": 149,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 3,
+    "real_D": {
+     "hits": 146,
+     "rate": 98.0,
+     "n": 149
+    }
+   }
+  },
+  "106_loose": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 193,
+    "excluded_multiple_attempts": 7,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 193,
+      "rate": 100.0
+     },
+     "B": {
+      "hits": 193,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 193,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 193,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 9,
+    "real_D": {
+     "hits": 193,
+     "rate": 100.0,
+     "n": 193
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 193,
+    "excluded_multiple_attempts": 7,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 193,
+      "rate": 100.0
+     },
+     "B": {
+      "hits": 193,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 193,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 193,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 9,
+    "real_D": {
+     "hits": 193,
+     "rate": 100.0,
+     "n": 193
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 193,
+    "excluded_multiple_attempts": 7,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 193,
+      "rate": 100.0
+     },
+     "B": {
+      "hits": 193,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 193,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 193,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 9,
+    "real_D": {
+     "hits": 193,
+     "rate": 100.0,
+     "n": 193
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 193,
+    "excluded_multiple_attempts": 7,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 193,
+      "rate": 100.0
+     },
+     "B": {
+      "hits": 193,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 193,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 193,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 9,
+    "real_D": {
+     "hits": 193,
+     "rate": 100.0,
+     "n": 193
+    }
+   }
+  },
+  "106_strict": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 193,
+    "excluded_multiple_attempts": 7,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 192,
+      "rate": 99.5
+     },
+     "B": {
+      "hits": 193,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 192,
+      "rate": 99.5
+     },
+     "D": {
+      "hits": 193,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 9,
+    "real_D": {
+     "hits": 193,
+     "rate": 100.0,
+     "n": 193
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 193,
+    "excluded_multiple_attempts": 7,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 192,
+      "rate": 99.5
+     },
+     "B": {
+      "hits": 193,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 192,
+      "rate": 99.5
+     },
+     "D": {
+      "hits": 193,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 9,
+    "real_D": {
+     "hits": 193,
+     "rate": 100.0,
+     "n": 193
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 193,
+    "excluded_multiple_attempts": 7,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 192,
+      "rate": 99.5
+     },
+     "B": {
+      "hits": 193,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 192,
+      "rate": 99.5
+     },
+     "D": {
+      "hits": 193,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 9,
+    "real_D": {
+     "hits": 193,
+     "rate": 100.0,
+     "n": 193
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 193,
+    "excluded_multiple_attempts": 7,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 191,
+      "rate": 99.0
+     },
+     "B": {
+      "hits": 192,
+      "rate": 99.5
+     },
+     "C": {
+      "hits": 191,
+      "rate": 99.0
+     },
+     "D": {
+      "hits": 193,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 9,
+    "real_D": {
+     "hits": 193,
+     "rate": 100.0,
+     "n": 193
+    }
+   }
+  },
+  "107_loose": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 184,
+    "excluded_multiple_attempts": 15,
+    "excluded_missing_log": 1,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 183,
+      "rate": 99.5
+     },
+     "B": {
+      "hits": 184,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 183,
+      "rate": 99.5
+     },
+     "D": {
+      "hits": 184,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 2,
+    "real_D": {
+     "hits": 184,
+     "rate": 100.0,
+     "n": 184
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 184,
+    "excluded_multiple_attempts": 15,
+    "excluded_missing_log": 1,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 183,
+      "rate": 99.5
+     },
+     "B": {
+      "hits": 184,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 183,
+      "rate": 99.5
+     },
+     "D": {
+      "hits": 184,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 2,
+    "real_D": {
+     "hits": 184,
+     "rate": 100.0,
+     "n": 184
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 184,
+    "excluded_multiple_attempts": 15,
+    "excluded_missing_log": 1,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 183,
+      "rate": 99.5
+     },
+     "B": {
+      "hits": 184,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 183,
+      "rate": 99.5
+     },
+     "D": {
+      "hits": 184,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 2,
+    "real_D": {
+     "hits": 184,
+     "rate": 100.0,
+     "n": 184
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 184,
+    "excluded_multiple_attempts": 15,
+    "excluded_missing_log": 1,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 183,
+      "rate": 99.5
+     },
+     "B": {
+      "hits": 184,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 183,
+      "rate": 99.5
+     },
+     "D": {
+      "hits": 184,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 2,
+    "real_D": {
+     "hits": 184,
+     "rate": 100.0,
+     "n": 184
+    }
+   }
+  },
+  "107_strict": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 184,
+    "excluded_multiple_attempts": 15,
+    "excluded_missing_log": 1,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 88,
+      "rate": 47.8
+     },
+     "B": {
+      "hits": 184,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 88,
+      "rate": 47.8
+     },
+     "D": {
+      "hits": 184,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 1,
+    "real_D": {
+     "hits": 184,
+     "rate": 100.0,
+     "n": 184
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 184,
+    "excluded_multiple_attempts": 15,
+    "excluded_missing_log": 1,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 88,
+      "rate": 47.8
+     },
+     "B": {
+      "hits": 184,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 88,
+      "rate": 47.8
+     },
+     "D": {
+      "hits": 184,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 1,
+    "real_D": {
+     "hits": 184,
+     "rate": 100.0,
+     "n": 184
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 184,
+    "excluded_multiple_attempts": 15,
+    "excluded_missing_log": 1,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 88,
+      "rate": 47.8
+     },
+     "B": {
+      "hits": 184,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 88,
+      "rate": 47.8
+     },
+     "D": {
+      "hits": 184,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 1,
+    "real_D": {
+     "hits": 184,
+     "rate": 100.0,
+     "n": 184
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 184,
+    "excluded_multiple_attempts": 15,
+    "excluded_missing_log": 1,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 88,
+      "rate": 47.8
+     },
+     "B": {
+      "hits": 184,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 88,
+      "rate": 47.8
+     },
+     "D": {
+      "hits": 184,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 1,
+    "real_D": {
+     "hits": 184,
+     "rate": 100.0,
+     "n": 184
+    }
+   }
+  },
+  "108_loose": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 171,
+    "excluded_multiple_attempts": 25,
+    "excluded_missing_log": 4,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 131,
+      "rate": 76.6
+     },
+     "B": {
+      "hits": 171,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 131,
+      "rate": 76.6
+     },
+     "D": {
+      "hits": 171,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 1,
+    "real_D": {
+     "hits": 171,
+     "rate": 100.0,
+     "n": 171
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 171,
+    "excluded_multiple_attempts": 25,
+    "excluded_missing_log": 4,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 131,
+      "rate": 76.6
+     },
+     "B": {
+      "hits": 171,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 131,
+      "rate": 76.6
+     },
+     "D": {
+      "hits": 171,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 1,
+    "real_D": {
+     "hits": 171,
+     "rate": 100.0,
+     "n": 171
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 171,
+    "excluded_multiple_attempts": 25,
+    "excluded_missing_log": 4,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 131,
+      "rate": 76.6
+     },
+     "B": {
+      "hits": 171,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 131,
+      "rate": 76.6
+     },
+     "D": {
+      "hits": 171,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 1,
+    "real_D": {
+     "hits": 171,
+     "rate": 100.0,
+     "n": 171
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 171,
+    "excluded_multiple_attempts": 25,
+    "excluded_missing_log": 4,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 131,
+      "rate": 76.6
+     },
+     "B": {
+      "hits": 171,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 131,
+      "rate": 76.6
+     },
+     "D": {
+      "hits": 171,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 1,
+    "real_D": {
+     "hits": 171,
+     "rate": 100.0,
+     "n": 171
+    }
+   }
+  },
+  "108_strict": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 171,
+    "excluded_multiple_attempts": 25,
+    "excluded_missing_log": 4,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 152,
+      "rate": 88.9
+     },
+     "B": {
+      "hits": 169,
+      "rate": 98.8
+     },
+     "C": {
+      "hits": 154,
+      "rate": 90.1
+     },
+     "D": {
+      "hits": 171,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 8,
+    "real_D": {
+     "hits": 170,
+     "rate": 99.4,
+     "n": 171
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 171,
+    "excluded_multiple_attempts": 25,
+    "excluded_missing_log": 4,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 152,
+      "rate": 88.9
+     },
+     "B": {
+      "hits": 169,
+      "rate": 98.8
+     },
+     "C": {
+      "hits": 154,
+      "rate": 90.1
+     },
+     "D": {
+      "hits": 171,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 8,
+    "real_D": {
+     "hits": 170,
+     "rate": 99.4,
+     "n": 171
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 171,
+    "excluded_multiple_attempts": 25,
+    "excluded_missing_log": 4,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 152,
+      "rate": 88.9
+     },
+     "B": {
+      "hits": 169,
+      "rate": 98.8
+     },
+     "C": {
+      "hits": 154,
+      "rate": 90.1
+     },
+     "D": {
+      "hits": 171,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 8,
+    "real_D": {
+     "hits": 170,
+     "rate": 99.4,
+     "n": 171
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 171,
+    "excluded_multiple_attempts": 25,
+    "excluded_missing_log": 4,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 117,
+      "rate": 68.4
+     },
+     "B": {
+      "hits": 134,
+      "rate": 78.4
+     },
+     "C": {
+      "hits": 119,
+      "rate": 69.6
+     },
+     "D": {
+      "hits": 171,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 8,
+    "real_D": {
+     "hits": 170,
+     "rate": 99.4,
+     "n": 171
+    }
+   }
+  },
+  "201_loose": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 155,
+    "excluded_multiple_attempts": 45,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 148,
+      "rate": 95.5
+     },
+     "B": {
+      "hits": 155,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 148,
+      "rate": 95.5
+     },
+     "D": {
+      "hits": 155,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 9,
+    "real_D": {
+     "hits": 155,
+     "rate": 100.0,
+     "n": 155
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 155,
+    "excluded_multiple_attempts": 45,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 154,
+      "rate": 99.4
+     },
+     "B": {
+      "hits": 155,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 154,
+      "rate": 99.4
+     },
+     "D": {
+      "hits": 155,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 9,
+    "real_D": {
+     "hits": 155,
+     "rate": 100.0,
+     "n": 155
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 155,
+    "excluded_multiple_attempts": 45,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 154,
+      "rate": 99.4
+     },
+     "B": {
+      "hits": 155,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 154,
+      "rate": 99.4
+     },
+     "D": {
+      "hits": 155,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 9,
+    "real_D": {
+     "hits": 155,
+     "rate": 100.0,
+     "n": 155
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 155,
+    "excluded_multiple_attempts": 45,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 148,
+      "rate": 95.5
+     },
+     "B": {
+      "hits": 155,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 148,
+      "rate": 95.5
+     },
+     "D": {
+      "hits": 155,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 9,
+    "real_D": {
+     "hits": 155,
+     "rate": 100.0,
+     "n": 155
+    }
+   }
+  },
+  "201_strict": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 155,
+    "excluded_multiple_attempts": 45,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 117,
+      "rate": 75.5
+     },
+     "B": {
+      "hits": 155,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 117,
+      "rate": 75.5
+     },
+     "D": {
+      "hits": 155,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 10,
+    "real_D": {
+     "hits": 155,
+     "rate": 100.0,
+     "n": 155
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 155,
+    "excluded_multiple_attempts": 45,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 119,
+      "rate": 76.8
+     },
+     "B": {
+      "hits": 155,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 119,
+      "rate": 76.8
+     },
+     "D": {
+      "hits": 155,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 8,
+    "real_D": {
+     "hits": 155,
+     "rate": 100.0,
+     "n": 155
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 155,
+    "excluded_multiple_attempts": 45,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 119,
+      "rate": 76.8
+     },
+     "B": {
+      "hits": 155,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 119,
+      "rate": 76.8
+     },
+     "D": {
+      "hits": 155,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 8,
+    "real_D": {
+     "hits": 155,
+     "rate": 100.0,
+     "n": 155
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 155,
+    "excluded_multiple_attempts": 45,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 104,
+      "rate": 67.1
+     },
+     "B": {
+      "hits": 142,
+      "rate": 91.6
+     },
+     "C": {
+      "hits": 104,
+      "rate": 67.1
+     },
+     "D": {
+      "hits": 155,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 9,
+    "real_D": {
+     "hits": 155,
+     "rate": 100.0,
+     "n": 155
+    }
+   }
+  },
+  "202_loose": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 11,
+    "excluded_multiple_attempts": 189,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 8,
+      "rate": 72.7
+     },
+     "B": {
+      "hits": 11,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 8,
+      "rate": 72.7
+     },
+     "D": {
+      "hits": 11,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 11,
+     "rate": 100.0,
+     "n": 11
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 11,
+    "excluded_multiple_attempts": 189,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 9,
+      "rate": 81.8
+     },
+     "B": {
+      "hits": 11,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 9,
+      "rate": 81.8
+     },
+     "D": {
+      "hits": 11,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 11,
+     "rate": 100.0,
+     "n": 11
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 11,
+    "excluded_multiple_attempts": 189,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 9,
+      "rate": 81.8
+     },
+     "B": {
+      "hits": 11,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 9,
+      "rate": 81.8
+     },
+     "D": {
+      "hits": 11,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 11,
+     "rate": 100.0,
+     "n": 11
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 11,
+    "excluded_multiple_attempts": 189,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 8,
+      "rate": 72.7
+     },
+     "B": {
+      "hits": 11,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 8,
+      "rate": 72.7
+     },
+     "D": {
+      "hits": 11,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 11,
+     "rate": 100.0,
+     "n": 11
+    }
+   }
+  },
+  "202_strict": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 11,
+    "excluded_multiple_attempts": 189,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 9,
+      "rate": 81.8
+     },
+     "B": {
+      "hits": 11,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 9,
+      "rate": 81.8
+     },
+     "D": {
+      "hits": 11,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 1,
+    "real_D": {
+     "hits": 11,
+     "rate": 100.0,
+     "n": 11
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 11,
+    "excluded_multiple_attempts": 189,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 8,
+      "rate": 72.7
+     },
+     "B": {
+      "hits": 8,
+      "rate": 72.7
+     },
+     "C": {
+      "hits": 8,
+      "rate": 72.7
+     },
+     "D": {
+      "hits": 8,
+      "rate": 72.7
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 1,
+    "real_D": {
+     "hits": 11,
+     "rate": 100.0,
+     "n": 11
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 11,
+    "excluded_multiple_attempts": 189,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 7,
+      "rate": 63.6
+     },
+     "B": {
+      "hits": 9,
+      "rate": 81.8
+     },
+     "C": {
+      "hits": 7,
+      "rate": 63.6
+     },
+     "D": {
+      "hits": 9,
+      "rate": 81.8
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 1,
+    "real_D": {
+     "hits": 11,
+     "rate": 100.0,
+     "n": 11
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 11,
+    "excluded_multiple_attempts": 189,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 7,
+      "rate": 63.6
+     },
+     "B": {
+      "hits": 8,
+      "rate": 72.7
+     },
+     "C": {
+      "hits": 7,
+      "rate": 63.6
+     },
+     "D": {
+      "hits": 11,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 11,
+     "rate": 100.0,
+     "n": 11
+    }
+   }
+  },
+  "203_loose": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 73,
+    "excluded_multiple_attempts": 125,
+    "excluded_missing_log": 2,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 44,
+      "rate": 60.3
+     },
+     "B": {
+      "hits": 72,
+      "rate": 98.6
+     },
+     "C": {
+      "hits": 45,
+      "rate": 61.6
+     },
+     "D": {
+      "hits": 73,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 22,
+    "real_D": {
+     "hits": 73,
+     "rate": 100.0,
+     "n": 73
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 73,
+    "excluded_multiple_attempts": 125,
+    "excluded_missing_log": 2,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 41,
+      "rate": 56.2
+     },
+     "B": {
+      "hits": 72,
+      "rate": 98.6
+     },
+     "C": {
+      "hits": 42,
+      "rate": 57.5
+     },
+     "D": {
+      "hits": 73,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 22,
+    "real_D": {
+     "hits": 73,
+     "rate": 100.0,
+     "n": 73
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 73,
+    "excluded_multiple_attempts": 125,
+    "excluded_missing_log": 2,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 41,
+      "rate": 56.2
+     },
+     "B": {
+      "hits": 72,
+      "rate": 98.6
+     },
+     "C": {
+      "hits": 42,
+      "rate": 57.5
+     },
+     "D": {
+      "hits": 73,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 22,
+    "real_D": {
+     "hits": 73,
+     "rate": 100.0,
+     "n": 73
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 73,
+    "excluded_multiple_attempts": 125,
+    "excluded_missing_log": 2,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 44,
+      "rate": 60.3
+     },
+     "B": {
+      "hits": 72,
+      "rate": 98.6
+     },
+     "C": {
+      "hits": 44,
+      "rate": 60.3
+     },
+     "D": {
+      "hits": 73,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 22,
+    "real_D": {
+     "hits": 73,
+     "rate": 100.0,
+     "n": 73
+    }
+   }
+  },
+  "203_strict": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 73,
+    "excluded_multiple_attempts": 125,
+    "excluded_missing_log": 2,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 61,
+      "rate": 83.6
+     },
+     "B": {
+      "hits": 68,
+      "rate": 93.2
+     },
+     "C": {
+      "hits": 66,
+      "rate": 90.4
+     },
+     "D": {
+      "hits": 73,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 4,
+    "chatmol_reinserted": 20,
+    "real_D": {
+     "hits": 73,
+     "rate": 100.0,
+     "n": 73
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 73,
+    "excluded_multiple_attempts": 125,
+    "excluded_missing_log": 2,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 62,
+      "rate": 84.9
+     },
+     "B": {
+      "hits": 70,
+      "rate": 95.9
+     },
+     "C": {
+      "hits": 65,
+      "rate": 89.0
+     },
+     "D": {
+      "hits": 73,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 4,
+    "chatmol_reinserted": 20,
+    "real_D": {
+     "hits": 73,
+     "rate": 100.0,
+     "n": 73
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 73,
+    "excluded_multiple_attempts": 125,
+    "excluded_missing_log": 2,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 62,
+      "rate": 84.9
+     },
+     "B": {
+      "hits": 70,
+      "rate": 95.9
+     },
+     "C": {
+      "hits": 65,
+      "rate": 89.0
+     },
+     "D": {
+      "hits": 73,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 4,
+    "chatmol_reinserted": 20,
+    "real_D": {
+     "hits": 73,
+     "rate": 100.0,
+     "n": 73
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 73,
+    "excluded_multiple_attempts": 125,
+    "excluded_missing_log": 2,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 37,
+      "rate": 50.7
+     },
+     "B": {
+      "hits": 43,
+      "rate": 58.9
+     },
+     "C": {
+      "hits": 41,
+      "rate": 56.2
+     },
+     "D": {
+      "hits": 73,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 4,
+    "chatmol_reinserted": 19,
+    "real_D": {
+     "hits": 73,
+     "rate": 100.0,
+     "n": 73
+    }
+   }
+  },
+  "204_loose": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 15,
+    "excluded_multiple_attempts": 184,
+    "excluded_missing_log": 1,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 11,
+      "rate": 73.3
+     },
+     "B": {
+      "hits": 13,
+      "rate": 86.7
+     },
+     "C": {
+      "hits": 13,
+      "rate": 86.7
+     },
+     "D": {
+      "hits": 15,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 15,
+     "rate": 100.0,
+     "n": 15
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 15,
+    "excluded_multiple_attempts": 184,
+    "excluded_missing_log": 1,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 9,
+      "rate": 60.0
+     },
+     "B": {
+      "hits": 12,
+      "rate": 80.0
+     },
+     "C": {
+      "hits": 10,
+      "rate": 66.7
+     },
+     "D": {
+      "hits": 13,
+      "rate": 86.7
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 15,
+     "rate": 100.0,
+     "n": 15
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 15,
+    "excluded_multiple_attempts": 184,
+    "excluded_missing_log": 1,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 7,
+      "rate": 46.7
+     },
+     "B": {
+      "hits": 7,
+      "rate": 46.7
+     },
+     "C": {
+      "hits": 8,
+      "rate": 53.3
+     },
+     "D": {
+      "hits": 8,
+      "rate": 53.3
+     }
+    },
+    "empty_rounds": 11,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 15,
+     "rate": 100.0,
+     "n": 15
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 15,
+    "excluded_multiple_attempts": 184,
+    "excluded_missing_log": 1,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 11,
+      "rate": 73.3
+     },
+     "B": {
+      "hits": 13,
+      "rate": 86.7
+     },
+     "C": {
+      "hits": 12,
+      "rate": 80.0
+     },
+     "D": {
+      "hits": 15,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 15,
+     "rate": 100.0,
+     "n": 15
+    }
+   }
+  },
+  "204_strict": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 15,
+    "excluded_multiple_attempts": 184,
+    "excluded_missing_log": 1,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 8,
+      "rate": 53.3
+     },
+     "B": {
+      "hits": 9,
+      "rate": 60.0
+     },
+     "C": {
+      "hits": 14,
+      "rate": 93.3
+     },
+     "D": {
+      "hits": 15,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 15,
+     "rate": 100.0,
+     "n": 15
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 15,
+    "excluded_multiple_attempts": 184,
+    "excluded_missing_log": 1,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 4,
+      "rate": 26.7
+     },
+     "B": {
+      "hits": 4,
+      "rate": 26.7
+     },
+     "C": {
+      "hits": 5,
+      "rate": 33.3
+     },
+     "D": {
+      "hits": 5,
+      "rate": 33.3
+     }
+    },
+    "empty_rounds": 2,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 15,
+     "rate": 100.0,
+     "n": 15
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 15,
+    "excluded_multiple_attempts": 184,
+    "excluded_missing_log": 1,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 3,
+      "rate": 20.0
+     },
+     "B": {
+      "hits": 3,
+      "rate": 20.0
+     },
+     "C": {
+      "hits": 3,
+      "rate": 20.0
+     },
+     "D": {
+      "hits": 3,
+      "rate": 20.0
+     }
+    },
+    "empty_rounds": 3,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 15,
+     "rate": 100.0,
+     "n": 15
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 15,
+    "excluded_multiple_attempts": 184,
+    "excluded_missing_log": 1,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 4,
+      "rate": 26.7
+     },
+     "B": {
+      "hits": 5,
+      "rate": 33.3
+     },
+     "C": {
+      "hits": 5,
+      "rate": 33.3
+     },
+     "D": {
+      "hits": 15,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 15,
+     "rate": 100.0,
+     "n": 15
+    }
+   }
+  },
+  "205_loose": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 108,
+    "excluded_multiple_attempts": 92,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 27,
+      "rate": 25.0
+     },
+     "B": {
+      "hits": 71,
+      "rate": 65.7
+     },
+     "C": {
+      "hits": 27,
+      "rate": 25.0
+     },
+     "D": {
+      "hits": 71,
+      "rate": 65.7
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 37,
+     "rate": 34.3,
+     "n": 108
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 108,
+    "excluded_multiple_attempts": 92,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 30,
+      "rate": 27.8
+     },
+     "B": {
+      "hits": 86,
+      "rate": 79.6
+     },
+     "C": {
+      "hits": 30,
+      "rate": 27.8
+     },
+     "D": {
+      "hits": 86,
+      "rate": 79.6
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 37,
+     "rate": 34.3,
+     "n": 108
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 108,
+    "excluded_multiple_attempts": 92,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 34,
+      "rate": 31.5
+     },
+     "B": {
+      "hits": 89,
+      "rate": 82.4
+     },
+     "C": {
+      "hits": 34,
+      "rate": 31.5
+     },
+     "D": {
+      "hits": 89,
+      "rate": 82.4
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 37,
+     "rate": 34.3,
+     "n": 108
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 108,
+    "excluded_multiple_attempts": 92,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 23,
+      "rate": 21.3
+     },
+     "B": {
+      "hits": 62,
+      "rate": 57.4
+     },
+     "C": {
+      "hits": 23,
+      "rate": 21.3
+     },
+     "D": {
+      "hits": 108,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 37,
+     "rate": 34.3,
+     "n": 108
+    }
+   }
+  },
+  "205_strict": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 104,
+    "excluded_multiple_attempts": 96,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 19,
+      "rate": 18.3
+     },
+     "B": {
+      "hits": 52,
+      "rate": 50.0
+     },
+     "C": {
+      "hits": 20,
+      "rate": 19.2
+     },
+     "D": {
+      "hits": 53,
+      "rate": 51.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 22,
+     "rate": 21.2,
+     "n": 104
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 104,
+    "excluded_multiple_attempts": 96,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 19,
+      "rate": 18.3
+     },
+     "B": {
+      "hits": 54,
+      "rate": 51.9
+     },
+     "C": {
+      "hits": 20,
+      "rate": 19.2
+     },
+     "D": {
+      "hits": 55,
+      "rate": 52.9
+     }
+    },
+    "empty_rounds": 2,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 22,
+     "rate": 21.2,
+     "n": 104
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 104,
+    "excluded_multiple_attempts": 96,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 21,
+      "rate": 20.2
+     },
+     "B": {
+      "hits": 60,
+      "rate": 57.7
+     },
+     "C": {
+      "hits": 22,
+      "rate": 21.2
+     },
+     "D": {
+      "hits": 61,
+      "rate": 58.7
+     }
+    },
+    "empty_rounds": 2,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 22,
+     "rate": 21.2,
+     "n": 104
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 104,
+    "excluded_multiple_attempts": 96,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 12,
+      "rate": 11.5
+     },
+     "B": {
+      "hits": 37,
+      "rate": 35.6
+     },
+     "C": {
+      "hits": 12,
+      "rate": 11.5
+     },
+     "D": {
+      "hits": 104,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 0,
+    "chatmol_reinserted": 0,
+    "real_D": {
+     "hits": 22,
+     "rate": 21.2,
+     "n": 104
+    }
+   }
+  },
+  "206_loose": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 124,
+    "excluded_multiple_attempts": 76,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 82,
+      "rate": 66.1
+     },
+     "B": {
+      "hits": 107,
+      "rate": 86.3
+     },
+     "C": {
+      "hits": 84,
+      "rate": 67.7
+     },
+     "D": {
+      "hits": 109,
+      "rate": 87.9
+     }
+    },
+    "empty_rounds": 37,
+    "chatmol_reinserted": 44,
+    "real_D": {
+     "hits": 123,
+     "rate": 99.2,
+     "n": 124
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 124,
+    "excluded_multiple_attempts": 76,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 107,
+      "rate": 86.3
+     },
+     "B": {
+      "hits": 115,
+      "rate": 92.7
+     },
+     "C": {
+      "hits": 109,
+      "rate": 87.9
+     },
+     "D": {
+      "hits": 117,
+      "rate": 94.4
+     }
+    },
+    "empty_rounds": 29,
+    "chatmol_reinserted": 44,
+    "real_D": {
+     "hits": 123,
+     "rate": 99.2,
+     "n": 124
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 124,
+    "excluded_multiple_attempts": 76,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 107,
+      "rate": 86.3
+     },
+     "B": {
+      "hits": 115,
+      "rate": 92.7
+     },
+     "C": {
+      "hits": 109,
+      "rate": 87.9
+     },
+     "D": {
+      "hits": 117,
+      "rate": 94.4
+     }
+    },
+    "empty_rounds": 29,
+    "chatmol_reinserted": 44,
+    "real_D": {
+     "hits": 123,
+     "rate": 99.2,
+     "n": 124
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 124,
+    "excluded_multiple_attempts": 76,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 82,
+      "rate": 66.1
+     },
+     "B": {
+      "hits": 107,
+      "rate": 86.3
+     },
+     "C": {
+      "hits": 84,
+      "rate": 67.7
+     },
+     "D": {
+      "hits": 124,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 22,
+    "chatmol_reinserted": 44,
+    "real_D": {
+     "hits": 123,
+     "rate": 99.2,
+     "n": 124
+    }
+   }
+  },
+  "206_strict": {
+   "cond_A": {
+    "n_recorded": 200,
+    "n_evaluable": 124,
+    "excluded_multiple_attempts": 76,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 59,
+      "rate": 47.6
+     },
+     "B": {
+      "hits": 99,
+      "rate": 79.8
+     },
+     "C": {
+      "hits": 62,
+      "rate": 50.0
+     },
+     "D": {
+      "hits": 102,
+      "rate": 82.3
+     }
+    },
+    "empty_rounds": 45,
+    "chatmol_reinserted": 56,
+    "real_D": {
+     "hits": 123,
+     "rate": 99.2,
+     "n": 124
+    }
+   },
+   "cond_B": {
+    "n_recorded": 200,
+    "n_evaluable": 124,
+    "excluded_multiple_attempts": 76,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 98,
+      "rate": 79.0
+     },
+     "B": {
+      "hits": 112,
+      "rate": 90.3
+     },
+     "C": {
+      "hits": 101,
+      "rate": 81.5
+     },
+     "D": {
+      "hits": 115,
+      "rate": 92.7
+     }
+    },
+    "empty_rounds": 32,
+    "chatmol_reinserted": 56,
+    "real_D": {
+     "hits": 123,
+     "rate": 99.2,
+     "n": 124
+    }
+   },
+   "cond_C": {
+    "n_recorded": 200,
+    "n_evaluable": 124,
+    "excluded_multiple_attempts": 76,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 97,
+      "rate": 78.2
+     },
+     "B": {
+      "hits": 108,
+      "rate": 87.1
+     },
+     "C": {
+      "hits": 100,
+      "rate": 80.6
+     },
+     "D": {
+      "hits": 111,
+      "rate": 89.5
+     }
+    },
+    "empty_rounds": 36,
+    "chatmol_reinserted": 56,
+    "real_D": {
+     "hits": 123,
+     "rate": 99.2,
+     "n": 124
+    }
+   },
+   "full_A": {
+    "n_recorded": 200,
+    "n_evaluable": 124,
+    "excluded_multiple_attempts": 76,
+    "excluded_missing_log": 0,
+    "scope": "Conditional diagnostic on reconstructed, single-attempt pools; not online causal effects",
+    "replay": {
+     "A": {
+      "hits": 59,
+      "rate": 47.6
+     },
+     "B": {
+      "hits": 99,
+      "rate": 79.8
+     },
+     "C": {
+      "hits": 62,
+      "rate": 50.0
+     },
+     "D": {
+      "hits": 124,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 23,
+    "chatmol_reinserted": 56,
+    "real_D": {
+     "hits": 123,
+     "rate": 99.2,
+     "n": 124
+    }
+   }
+  }
+ },
+ "real_arms": {},
+ "paired": {
+  "101_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 3,
+    "stat": 1.3333333333333333,
+    "p": 0.24821307898992362
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 2,
+    "stat": 0.5,
+    "p": 0.47950012218695337
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "101_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 10,
+    "stat": 8.1,
+    "p": 0.004426525857919805
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 9,
+    "stat": 7.111111111111111,
+    "p": 0.007660761135179439
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "102_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "102_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 2,
+    "stat": 0.5,
+    "p": 0.47950012218695337
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 2,
+    "stat": 0.5,
+    "p": 0.47950012218695337
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "103_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 3,
+    "stat": 1.3333333333333333,
+    "p": 0.24821307898992362
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 2,
+    "stat": 0.5,
+    "p": 0.47950012218695337
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "103_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 3,
+    "stat": 1.3333333333333333,
+    "p": 0.24821307898992362
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 3,
+    "stat": 1.3333333333333333,
+    "p": 0.24821307898992362
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "D_bootstrap": {
+    "mean": 0.75,
+    "ci95": [
+     0.25,
+     1.0
+    ]
+   }
+  },
+  "104_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "104_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 6,
+    "stat": 4.166666666666667,
+    "p": 0.041226833337163815
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 6,
+    "stat": 4.166666666666667,
+    "p": 0.041226833337163815
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "105_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 5,
+    "stat": 3.2,
+    "p": 0.07363827012030255
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 5,
+    "stat": 3.2,
+    "p": 0.07363827012030255
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "105_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 30,
+    "stat": 28.033333333333335,
+    "p": 1.192436684949172e-07
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 2,
+    "stat": 0.5,
+    "p": 0.47950012218695337
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 28,
+    "stat": 26.035714285714285,
+    "p": 3.3515963071550914e-07
+   },
+   "D_bootstrap": {
+    "mean": 0.9865771812080537,
+    "ci95": [
+     0.9664429530201343,
+     1.0
+    ]
+   }
+  },
+  "106_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "106_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "107_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "107_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 96,
+    "stat": 94.01041666666667,
+    "p": 0.0
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 96,
+    "stat": 94.01041666666667,
+    "p": 0.0
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "108_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 40,
+    "stat": 38.025,
+    "p": 6.984393063902417e-10
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 40,
+    "stat": 38.025,
+    "p": 6.984393063902417e-10
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "108_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 19,
+    "stat": 17.05263157894737,
+    "p": 3.635795520295915e-05
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 2,
+    "stat": 0.5,
+    "p": 0.47950012218695337
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 17,
+    "stat": 15.058823529411764,
+    "p": 0.00010421194515808363
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "201_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 7,
+    "stat": 5.142857142857143,
+    "p": 0.023342202012890834
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 7,
+    "stat": 5.142857142857143,
+    "p": 0.023342202012890834
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "201_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 38,
+    "stat": 36.026315789473685,
+    "p": 1.946706018607358e-09
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 38,
+    "stat": 36.026315789473685,
+    "p": 1.946706018607358e-09
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "202_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 3,
+    "stat": 1.3333333333333333,
+    "p": 0.24821307898992362
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 3,
+    "stat": 1.3333333333333333,
+    "p": 0.24821307898992362
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "202_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 2,
+    "stat": 0.5,
+    "p": 0.47950012218695337
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 2,
+    "stat": 0.5,
+    "p": 0.47950012218695337
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "203_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 29,
+    "stat": 27.03448275862069,
+    "p": 1.9985815080669767e-07
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 28,
+    "stat": 26.035714285714285,
+    "p": 3.3515963071550914e-07
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "203_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 12,
+    "stat": 10.083333333333334,
+    "p": 0.0014961642897455274
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 5,
+    "stat": 3.2,
+    "p": 0.07363827012030255
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 7,
+    "stat": 5.142857142857143,
+    "p": 0.023342202012890834
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "204_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 4,
+    "stat": 2.25,
+    "p": 0.13361440253771584
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 2,
+    "stat": 0.5,
+    "p": 0.47950012218695337
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 2,
+    "stat": 0.5,
+    "p": 0.47950012218695337
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "204_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 7,
+    "stat": 5.142857142857143,
+    "p": 0.023342202012890834
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 6,
+    "stat": 4.166666666666667,
+    "p": 0.041226833337163815
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "205_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 44,
+    "stat": 42.02272727272727,
+    "p": 9.021872138248455e-11
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 44,
+    "stat": 42.02272727272727,
+    "p": 9.021872138248455e-11
+   },
+   "D_bootstrap": {
+    "mean": 0.6574074074074074,
+    "ci95": [
+     0.5648148148148148,
+     0.75
+    ]
+   }
+  },
+  "205_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 34,
+    "stat": 32.029411764705884,
+    "p": 1.5185595558797615e-08
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 33,
+    "stat": 31.03030303030303,
+    "p": 2.5403120162970083e-08
+   },
+   "D_bootstrap": {
+    "mean": 0.5096153846153846,
+    "ci95": [
+     0.41346153846153844,
+     0.6057692307692307
+    ]
+   }
+  },
+  "206_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 27,
+    "stat": 25.037037037037038,
+    "p": 5.623957756162312e-07
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 2,
+    "stat": 0.5,
+    "p": 0.47950012218695337
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 25,
+    "stat": 23.04,
+    "p": 1.586656303897982e-06
+   },
+   "D_bootstrap": {
+    "mean": 0.8790322580645161,
+    "ci95": [
+     0.8145161290322581,
+     0.9354838709677419
+    ]
+   }
+  },
+  "206_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 43,
+    "stat": 41.02325581395349,
+    "p": 1.5042855849856096e-10
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 3,
+    "stat": 1.3333333333333333,
+    "p": 0.24821307898992362
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 40,
+    "stat": 38.025,
+    "p": 6.984393063902417e-10
+   },
+   "D_bootstrap": {
+    "mean": 0.8225806451612904,
+    "ci95": [
+     0.7580645161290323,
+     0.8870967741935484
+    ]
+   }
+  }
+ },
+ "provenance": {
+  "data_dir": "/home/lyw/ellm_mom_20261106/ellm_run_shards",
+  "candidate_lists_complete": false,
+  "selection": "Exclude missing logs and repeated attempts from results or process logs; do not merge attempts; multiple-attempt counts include runlog_multiple.",
+  "rdkit_version": "2026.03.3",
+  "input_files": [
+   {
+    "path": "backup_103_20261109/shard1/task_103_loose.json",
+    "sha256": "5e26f5efed734acdb8295dc75b6763d7866fea210fe76a0377b91e4f82ea445a"
+   },
+   {
+    "path": "backup_103_20261109/shard1/task_103_loose.log",
+    "sha256": "fb9705824bd20074301c1700cff06e64a4c358367fbb6c106e71e8b54ac1686b"
+   },
+   {
+    "path": "backup_103_20261109/shard1/task_103_strict.json",
+    "sha256": "92733c9e0e696bce52e828af19c5c5ac476eae94d7d0635cb40047123ca0d8d7"
+   },
+   {
+    "path": "backup_103_20261109/shard1/task_103_strict.log",
+    "sha256": "2f7aa6c9de142baf70bacef91294987f72d6dee646bec4fa3aa7ee819d3b68e0"
+   },
+   {
+    "path": "backup_103_20261109/shard2/task_103_loose.json",
+    "sha256": "0c844415ebeab9e1c4d427448184aa14802af6bbb3ad23f5b122db06ed88e045"
+   },
+   {
+    "path": "backup_103_20261109/shard2/task_103_loose.log",
+    "sha256": "2bfc2633def20e20d28dcc05d2e64cd645010043ae587c7acc40f69459256c06"
+   },
+   {
+    "path": "backup_103_20261109/shard2/task_103_strict.json",
+    "sha256": "75682babde85d536eed4c2fef67b9f64f0423d2fcb20baf2560204a1bd25ffc0"
+   },
+   {
+    "path": "backup_103_20261109/shard2/task_103_strict.log",
+    "sha256": "347f4a7040eb44a53fb958c71a03fe228d8ea1871cdf8b69dd957c71c40b7931"
+   },
+   {
+    "path": "backup_103_20261109/shard3/task_103_loose.json",
+    "sha256": "1bcab1ef4c7661aa3903e981714b3bd111d6a19ae0937c742e6a66fe68278e94"
+   },
+   {
+    "path": "backup_103_20261109/shard3/task_103_loose.log",
+    "sha256": "be9f4e20507db9a7697f830381c87badfb5d4c46eda98253c61ccc00b25dc2b0"
+   },
+   {
+    "path": "backup_103_20261109/shard3/task_103_strict.json",
+    "sha256": "821df55fbb1b65f6359c30d0fc48fdb9da2c7533f5c5fa3e0fe1bd15c07027a7"
+   },
+   {
+    "path": "backup_103_20261109/shard3/task_103_strict.log",
+    "sha256": "f40b55ae1da081a521dd41c3058fcccb0bc9ec4156f41ecadf36393e9852228b"
+   },
+   {
+    "path": "backup_103_20261109/shard4/task_103_loose.json",
+    "sha256": "4809761041e87e0674be60ae6b4103ae915ea6cb0534511ac0019580b3887567"
+   },
+   {
+    "path": "backup_103_20261109/shard4/task_103_loose.log",
+    "sha256": "6fe07f48f8fdecaf310d45f123dccc86babb0752bd9c5a8e5502f3bc61887658"
+   },
+   {
+    "path": "backup_103_20261109/shard4/task_103_strict.json",
+    "sha256": "e2dbdf5af0496d4aa9e2f77b3f54a72c4d753f4b8a3f43edbb41f31242e9c723"
+   },
+   {
+    "path": "backup_103_20261109/shard4/task_103_strict.log",
+    "sha256": "8bfc52bdde48945d594369ea49821d14279dc8c93c04f909b2da157ea70bf0fd"
+   },
+   {
+    "path": "backup_201_202_20261109/shard1/task_201_loose.json",
+    "sha256": "927468220028e2d7bf73e17376863c499670ffc87b476b1a6529844828da4edb"
+   },
+   {
+    "path": "backup_201_202_20261109/shard1/task_201_strict.json",
+    "sha256": "ec05fc0bd527105fa9f59971bb89ebfd2a522296089361f79cb7e964cad9f8d5"
+   },
+   {
+    "path": "backup_201_202_20261109/shard1/task_202_loose.json",
+    "sha256": "b9fd955484dad9252a103d617c09ff3c72901f201bae9cb6635e2d825c190e36"
+   },
+   {
+    "path": "backup_201_202_20261109/shard1/task_202_strict.json",
+    "sha256": "5358dfb2813890f0c093ca1de7937722f37229077af7afda416b5ecbbdf96693"
+   },
+   {
+    "path": "backup_201_202_20261109/shard2/task_201_loose.json",
+    "sha256": "f9fec736a19a66f4a5729a1d23b512a22ba50ed923df26f9a184203da2171f6d"
+   },
+   {
+    "path": "backup_201_202_20261109/shard2/task_201_strict.json",
+    "sha256": "a60a9093e591dbc34769cc2254e3aca58b5e59e8eb3e7032e05695da15a60732"
+   },
+   {
+    "path": "backup_201_202_20261109/shard2/task_202_loose.json",
+    "sha256": "e8a780aec47a2ef1289e2b5d273b9c6b7388c4323df54b850e633650a3432951"
+   },
+   {
+    "path": "backup_201_202_20261109/shard2/task_202_strict.json",
+    "sha256": "f811c45b3e396bb36af0a67ceecba0b65085142a0d5e4e164d6e0458840a1dec"
+   },
+   {
+    "path": "backup_201_202_20261109/shard3/task_201_loose.json",
+    "sha256": "3109ece85328332b9b93e635d173dfb1ab7fecdbb8c538f29ae7d49114063b0f"
+   },
+   {
+    "path": "backup_201_202_20261109/shard3/task_201_strict.json",
+    "sha256": "5e24b139120f9b57dc2c1c23eb08a51c543b616b151b0fef77abc9d15019e292"
+   },
+   {
+    "path": "backup_201_202_20261109/shard3/task_202_loose.json",
+    "sha256": "98facc348cd7a9fdc565c06b2052a9a2b867453e7cf4d4b758336c3e30d1ae8e"
+   },
+   {
+    "path": "backup_201_202_20261109/shard3/task_202_strict.json",
+    "sha256": "f97609185f11d01c1030fdc9661039fde9f21468f16f9a4a78fbe501af3f99f1"
+   },
+   {
+    "path": "backup_201_202_20261109/shard4/task_201_loose.json",
+    "sha256": "24c9387c34ff1988c8503aebde7d3d3ae13d8e2bfd4f31f7f19f4895546eeab2"
+   },
+   {
+    "path": "backup_201_202_20261109/shard4/task_201_strict.json",
+    "sha256": "0a49045e14923799194791b09e0a3f14e158a318871b86d7dce7a7a01eaee6bb"
+   },
+   {
+    "path": "backup_201_202_20261109/shard4/task_202_loose.json",
+    "sha256": "f9ff4d080113ff83762d9a22444b2dfa5216587fbe04e8e14d85cdf84c26370c"
+   },
+   {
+    "path": "backup_201_202_20261109/shard4/task_202_strict.json",
+    "sha256": "211de1faa0a350fe2ac55bde5c299c6386bab5d952a9a833fa4fa84e8cda6142"
+   },
+   {
+    "path": "backup_203_pre_20261110/shard1/task_203_loose.json",
+    "sha256": "8a8f8d989239bcc55ee7a0904213d28f2513afa9c9d4cfcfe5301d8f607e4155"
+   },
+   {
+    "path": "backup_203_pre_20261110/shard1/task_203_strict.json",
+    "sha256": "4edb5f2419ddc52ebbc7b7c52d0f667e56ca088178a7794e60bc192d06d5666f"
+   },
+   {
+    "path": "backup_203_pre_20261110/shard2/task_203_loose.json",
+    "sha256": "331b3dcc4b897464a56240aa5557c683d13f0cc2134b85d683f36df3c79cb5c8"
+   },
+   {
+    "path": "backup_203_pre_20261110/shard2/task_203_strict.json",
+    "sha256": "9969a1cf6859f9c216970dd3943e886f058712dadce83fa4dee3b9de6af75da4"
+   },
+   {
+    "path": "backup_203_pre_20261110/shard3/task_203_loose.json",
+    "sha256": "2a5c8245a0dcc64783281c953856014b109575d0cd0c2b9e1dd8fa0b02d48468"
+   },
+   {
+    "path": "backup_203_pre_20261110/shard3/task_203_strict.json",
+    "sha256": "78384f684c8a5eb4fc1c8f142429becbe0648972b0afd3c67927c47a96bb79c7"
+   },
+   {
+    "path": "backup_203_pre_20261110/shard4/task_203_loose.json",
+    "sha256": "0642dd6aace7e5832a3913fa04d728c34a526830b75593c2a90159803a98d10e"
+   },
+   {
+    "path": "backup_203_pre_20261110/shard4/task_203_strict.json",
+    "sha256": "3c267a586c859603bfe0c47d7cff32cc841e15dcc48d43feefbb6527c7f85cab"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_101_loose.json",
+    "sha256": "3c3a5280755eb0a40a5fcf8b8f3f63b9c3fa362229970325b3369b09331f75d2"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_101_strict.json",
+    "sha256": "d649f4f637c418b575a993991a478f564de5e1f9ff354abd65ff849c18e00927"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_102_loose.json",
+    "sha256": "3c6238170db4717de332a87aa2b3aecc072480a09cfb82dd4cde598fa5ea4a3e"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_102_strict.json",
+    "sha256": "7062eab13a9acf0f577a857a83005520eb273f7a43066a778d286978b43b0601"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_103_loose.json",
+    "sha256": "4d7f00b77fc974c27d637c72a861e8ce13d42a5bbf0302ea05cc234a30418411"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_103_strict.json",
+    "sha256": "62eeddce433cfa5804a57023c1df74ee34ad5f1212beed2cb530d47fc0155cbf"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_104_loose.json",
+    "sha256": "6aa301dd442660428a4b3f2ea76b49de6ed99fd9c7ac4e9edaa1bc65f15c6210"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_104_strict.json",
+    "sha256": "4007d3f4d42262262b98f38231cdde6e47695f4f69e1a662024a9d27fb8eb110"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_105_loose.json",
+    "sha256": "fd87bf3c9665cb3d71e70963a8c6684a7254ec5cf9f14bd74cf6268a3ce08758"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_105_strict.json",
+    "sha256": "f549728b4eae1c0e7d7ae8be092eb2565c825e8ac95893b27b038f41f35cc50e"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_106_loose.json",
+    "sha256": "7f0bd9648a3545ca79960f96cea38eb274844c1318a0a2f67d568ef1f60d06c2"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_106_strict.json",
+    "sha256": "415a627d9806c3b8ea4f683cc3eade2f92302ffac106d090454fd509cce62386"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_107_loose.json",
+    "sha256": "771524410c5bbf6a2b704f344b8ad9f629e5614f94c8d244de72873502e14f6a"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_107_strict.json",
+    "sha256": "91d77b47d5cd5718d5e4f4cb25c8df7609cb573f16dac1c589ed91b111f4d489"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_108_loose.json",
+    "sha256": "f619ca8aece31be18d44090575e6bd12c5e009e84459ec886b68170925cb4232"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_108_strict.json",
+    "sha256": "fd865042547dc515d67d660b693be3bdce17131b4b5e793e7cd60e7ef74ed5fe"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_201_loose.json",
+    "sha256": "58a15159a6d16b0b2864aed0e43e46f1a5e643dadc2a00018dd2dc09b5ac2e3a"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_201_strict.json",
+    "sha256": "631a4103d6b9c4ab99385c43370fbc5b78f727097c088c0b7fe57c712512acc5"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_202_loose.json",
+    "sha256": "8b02a9e2b4065d50a7702f1922c195028ec9d0387ca6f72e81c23b23d113b54a"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_202_strict.json",
+    "sha256": "5712371061c946226e8f5146bb0de31117c5d8c23e8e253e592d39aa985f69d6"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_203_loose.json",
+    "sha256": "041a049b89a295bfc679b6204d9c2aad95b469b2c3f4fe549b6d5dfa91ff04ac"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_203_strict.json",
+    "sha256": "3cba9ef92be690949cd11065ecce016723ff4f0fa73db72c2d02a02b52ab86a3"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_204_loose.json",
+    "sha256": "14151bc7f14bc925434e1890fab2d2d4ba0f15432819bee84d5a3d5330a54080"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_204_strict.json",
+    "sha256": "b14c4816d4eab0c04606773b247071a55e4492640d618cf14c32a27621da75ae"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_205_loose.json",
+    "sha256": "ad80e31177a1790b5f73daaa0293e9841c653522d71955093d25cf54945e10ea"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_205_strict.json",
+    "sha256": "68580eee672da7d1e2146020e3301324d3fc1290ca6a5242a75358be5c5cbd25"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_206_loose.json",
+    "sha256": "32201c497fb24d7c930ea8899ec385094ebce0508ea5e3971622fc0187cb0591"
+   },
+   {
+    "path": "backup_final_20261110/shard1/task_206_strict.json",
+    "sha256": "398331a1d1276fbc6d7c5583d0ed1687ce0a958bdbb67b87f0361f9080ead06b"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_101_loose.json",
+    "sha256": "9ff0bc7301592daef6d32f18b14b8f5e08619acce73c86d49a27755d15fd6deb"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_101_strict.json",
+    "sha256": "c68c244b3aa293a5eeb8b881f48b3734ec7caaf5b7dd1d3655338384b8cafef4"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_102_loose.json",
+    "sha256": "f265efb1f74d01e5352e7f9d071fcfd90d0bfe886804963fbe3c5d682617aea6"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_102_strict.json",
+    "sha256": "cb308a53bad305144dd6a41d849007a214dc2ad3bb8e7de7e62ec36cef923a0e"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_103_loose.json",
+    "sha256": "097fb0fa00267eeab82423f139a4b989a0b248571e3fcb0add6bbe06f25ab433"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_103_strict.json",
+    "sha256": "d0f764fa0ad83cc8c209c00e4b4af8ac048b34e12582bb44d86f353ab51c7c8c"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_104_loose.json",
+    "sha256": "83fc0914a3df3e55b1be05f0428d8540797cf6f634697f9cbfad92da8ff0678e"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_104_strict.json",
+    "sha256": "aeb86647f7f964a1fc54b546bf96c14f3004c2ea3d5e7b3dae989ea929910015"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_105_loose.json",
+    "sha256": "57e1467dc30ae6ac9348566747cd9ed53b848eaf0a61e9a254cefbcc206f28b6"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_105_strict.json",
+    "sha256": "9927a6d792384183497db1c49ffbe1457fa9062459ade919e5e32dd7662f7cbe"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_106_loose.json",
+    "sha256": "09c02ac2580ca2496b120a4554b5966d217b2819333199c013dc0cce75df57ab"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_106_strict.json",
+    "sha256": "e6c6b11e0fba7b2d43a4e0a5b7270524d293a6eee9c17e3e1960b627f952dfa1"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_107_loose.json",
+    "sha256": "173319a80cdf41fced88a1b93590617ed443c4d0f0cc6fce0cae01ae5d8d81dd"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_107_strict.json",
+    "sha256": "a6dcb4a42336ee05b0fb4b61bc7172ad79330b567ddf2d706d42484fde09c0d1"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_108_loose.json",
+    "sha256": "8d7644e11efb62c2f2f992963290086e1364936326edeea5b30adae4d12d225d"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_108_strict.json",
+    "sha256": "f4b5887612cd1d83a501641a76e129cf62fad2cff1a0bb4191ad8f230bf92189"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_201_loose.json",
+    "sha256": "5ed45a59de2415d6263674fab42ea7e3a1e29c126d324b6050d9d9a4e1295ac6"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_201_strict.json",
+    "sha256": "e0d67c11c00210c1812dd5b91d101a8986cc6efc65f16e107602fbb047d47db0"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_202_loose.json",
+    "sha256": "36f7ae0b934f1ba833359a33baab61f7520d2d91fb6ef5eab849e8912208c526"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_202_strict.json",
+    "sha256": "172cacb6126711a052f27e97f59e938ba8dc4b9ec559089202642dfa2b1ed1b4"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_203_loose.json",
+    "sha256": "70563040ca87cb1bff1c2a63ccbdd59fd0b37d1d6949e174d6e9de9debe2b184"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_203_strict.json",
+    "sha256": "bb327c0965142d15d11da80c5d16986154d042382a381c93d9417f4553c8bbf6"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_204_loose.json",
+    "sha256": "560d5f232183c56888f8ae36fea907aedae1d30f5d984443f0c8e1b31a942e4e"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_204_strict.json",
+    "sha256": "6422b5b11ad062d4a96f751688f818ca9c511f88637d561f27165a37a6a0bdd2"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_205_loose.json",
+    "sha256": "eabb24fd77f51b751bf494bf8d6ea46744084a3f0b90cc0fa1ac3de78e0b47a7"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_205_strict.json",
+    "sha256": "2bc6cc462c8a78e959381f85ab4b824bfca5d2997d4e889244f5fe4e370d40ce"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_206_loose.json",
+    "sha256": "7b8ac231b098665ee7a1359c14f856bc6861a5ef61b0c3534d4eca8f532b5902"
+   },
+   {
+    "path": "backup_final_20261110/shard2/task_206_strict.json",
+    "sha256": "2d0f68c3bb2933c270d5139e5973716af4ec33e0ad32bb5e523e1630030ee887"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_101_loose.json",
+    "sha256": "fb09c68a81f3847e4c6a90589f87f3d1704055516443c6810561b375e645ea03"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_101_strict.json",
+    "sha256": "bd0dc2e7d8a98a8c9d01e01a00e1b26631fc5b552a8a2e5132f2a62837126eaa"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_102_loose.json",
+    "sha256": "999ee7436ae2e3e8759629242ec81e22aac530a4233caba8a493e9f02d49bdd5"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_102_strict.json",
+    "sha256": "999ee7436ae2e3e8759629242ec81e22aac530a4233caba8a493e9f02d49bdd5"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_103_loose.json",
+    "sha256": "89e80fec88ac3ba0372a656cf56bc774aadaa43ac2a018f401b6b38105ae50da"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_103_strict.json",
+    "sha256": "0f717d9a100510fda49171e9f3287ad1d8e837174fbe5a4e018d45405b6471d2"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_104_loose.json",
+    "sha256": "d7a92934214cdae62a0752d7e5b85621f3c849a3f07fff05a3a7cb9e175b2470"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_104_strict.json",
+    "sha256": "37cc3f5b1f20705eea55cbbd9c659e020d91d4415f98bfb33d2362c7c7d2e885"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_105_loose.json",
+    "sha256": "8db3fada94c33945628332f4b54bfbcdc45e6835abc399db39a8982212bc2788"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_105_strict.json",
+    "sha256": "3e88dd01f6babf005a4b6f713f28eef9d545df7c74ee0c08606b15c7ef7eb21a"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_106_loose.json",
+    "sha256": "78e057dfee64118322cce69e1bfe042d91cb0ba05650f0537a1358de6c29f4b4"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_106_strict.json",
+    "sha256": "1420c75724f91c6ea3caafb83b8255f2b91e33e018da415f38b0f6d89f1ae596"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_107_loose.json",
+    "sha256": "3e456c4ed70baecbeb1b7eb8446b99645df1bd8854a15613f6c50de6ec23afa3"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_107_strict.json",
+    "sha256": "8868237bcb822ec069cee39be33f81b8b55357716ca88c9823409c62ec95ae5f"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_108_loose.json",
+    "sha256": "0ee0a76c63b1168c8a19d3f94ddf2259d39c92fa15d4205e5121cfb4231531eb"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_108_strict.json",
+    "sha256": "671aeac803c6617f1e189d5e05443cffacfdd7cec004c5f7231e42e22c169178"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_201_loose.json",
+    "sha256": "34bafce42b43e9638789f64fb72667545ef519740f34c96a313a214d8f97c1ef"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_201_strict.json",
+    "sha256": "2cc17b1a44b66f0d30f56c2c0097529f9fa1dc8231b10e4035f9bb6604602ec3"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_202_loose.json",
+    "sha256": "e11f7f14a6661232ae16ac42e2720d2edd073a42690dc9ce9f6d61ef01b03bb4"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_202_strict.json",
+    "sha256": "5419d07e2511bf74f4a31d43cebaa3fc6a2aef16d9e372f8036ff5ca956e664d"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_203_loose.json",
+    "sha256": "dce3d9a123be15a6d15c3bd09baf9e8b8955faffd11c2882b393d255faa619b3"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_203_strict.json",
+    "sha256": "df543f3171286d224d2c63a0b9dce99bd7b30e6e4eaf4d4643b780d8cc5740aa"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_204_loose.json",
+    "sha256": "51fa4be3d02d9bd54decc425505639a2a7ba6c2ed4a931169f53c423cc8dfcb8"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_204_strict.json",
+    "sha256": "55ea5f4979274d00f5d215a5e294b91a7698e877206122c865b2942b17fc06ab"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_205_loose.json",
+    "sha256": "4c4dc4d966dd3511e91b64ce48a7c14f7ae0e0965b6bfdac6f0c1b61c3ebe889"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_205_strict.json",
+    "sha256": "1d8e348cb168daf4de50706ca3c4f2c4ab12c7200bfc2f917f25bdb7b4814c23"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_206_loose.json",
+    "sha256": "7ddc1b81eb89ec5e0daab0a1005bed1e706852cb4b280b7d586e67287d5ac1ea"
+   },
+   {
+    "path": "backup_final_20261110/shard3/task_206_strict.json",
+    "sha256": "747794e82bfa3826a72d3793a5557d3c0697305c23e93431a0f0e82e8e11d497"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_101_loose.json",
+    "sha256": "5f6b8f04219258cc57d4f2a60129af24a754d441f3b40168e03c61f783c55b7b"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_101_strict.json",
+    "sha256": "40dc22752532953c16f86a4805147b66ccb76a408f615a28ee4cac343b95f05f"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_102_loose.json",
+    "sha256": "a7931f52a78c88a75adfd7ba7d0c42fb788c7cb56e81850e22dfec16fe8c45c0"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_102_strict.json",
+    "sha256": "8583f78f8d1937d3f11cc08015cad7487ef9ddc51daabacee8111d57ebc5158b"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_103_loose.json",
+    "sha256": "3b9f327cc9fa4d1e51cf87c86a21c30a70b59ae2b225b838cf0113641d983b31"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_103_strict.json",
+    "sha256": "d55f2aa6082e98915e1d6e9e3bf924895b446fe8f5a7b6901e19ee71903c9374"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_104_loose.json",
+    "sha256": "339178fabb17b080a0ea0e511152be083183f2ffd67d63f81bef9d3f5347a877"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_104_strict.json",
+    "sha256": "b51a88d76e7492a6c4ce548a4d014297daf9aaa1235336c8168098fd6d7d10d2"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_105_loose.json",
+    "sha256": "3694e938dce5b4356a1b1faca656cc526d98b79be54d52bbd38ac07237051675"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_105_strict.json",
+    "sha256": "9d9f7d6cb7fe4fb58b9d64e065e5a2469e10583d01d3297bb5607980b73a46bc"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_106_loose.json",
+    "sha256": "81b20ef2aa6adee198784798af45543d2f564127be8fafafa0d25d1569dfff04"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_106_strict.json",
+    "sha256": "1212751d2d75b8beff401d5e4600d86c7f2be05853b241d548b5bae6cd974ac6"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_107_loose.json",
+    "sha256": "12eb5d9b6c986d90a8cadd6221069c2650f4ea84e3aeff16021819c57333b639"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_107_strict.json",
+    "sha256": "3d958835f54ca5ae1ef01181d8a55e4b7b1d221e8dd7987cfcf9a15ac8e85d52"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_108_loose.json",
+    "sha256": "52b52be1baa37c30b219e0d73963e51cbf963ae78f181d93bac2e21848076cd1"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_108_strict.json",
+    "sha256": "a8c2f31f118c2f88171ef708eedaf58df49a4aa548957ef27bc2449bbb1992ad"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_201_loose.json",
+    "sha256": "89c6bcdebfda7a5f09f51a763e11aed9c6b8622ac6ac40f7f077459eda1eba63"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_201_strict.json",
+    "sha256": "44ad6c839468c0e25bf1a98575026063ab51b8a20e1a743344ac0cbcd41bdbc2"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_202_loose.json",
+    "sha256": "856609b212337c5f130974617f8bb69033de2d8af97ce040272d250aee205d61"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_202_strict.json",
+    "sha256": "f38ccaceeec1d01b77eb320790fb7b3d8fc00d36556c7956a7e3f59222a88dd7"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_203_loose.json",
+    "sha256": "2d36310acdd7fbbd01b70e9f20a4739cf65b53c57316f1d8d588c11033738076"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_203_strict.json",
+    "sha256": "b9acda8d8e664349575c12c91f1173db1888f5d09972050b2c77795f72f4fcd0"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_204_loose.json",
+    "sha256": "ae58678d8bcd641e596ed6053f841a88834c6d0a60cd2f3dfcb9b441fff73e63"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_204_strict.json",
+    "sha256": "c70a54e1d6a2cba3a73a284cb00f604784cfb6567ca4452ad49e613232f6f9d6"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_205_loose.json",
+    "sha256": "814be380e0979bd024aff7b905356e4164088489844d9f56c4d11333e044ec73"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_205_strict.json",
+    "sha256": "a6dba2ca2ecb5b506cac0651952d02c184fd84038dba568f0edadd9677463b12"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_206_loose.json",
+    "sha256": "b97f8ec17a7af8631b2c56a1ce1054508873bbed2c30418ea4bc26cefeffa14a"
+   },
+   {
+    "path": "backup_final_20261110/shard4/task_206_strict.json",
+    "sha256": "517c93c58c9672b333c3abc5b6a04c998a656f2b227ed0c1006f7c090209fad4"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_101_loose.json",
+    "sha256": "3c3a5280755eb0a40a5fcf8b8f3f63b9c3fa362229970325b3369b09331f75d2"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_101_strict.json",
+    "sha256": "d649f4f637c418b575a993991a478f564de5e1f9ff354abd65ff849c18e00927"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_102_loose.json",
+    "sha256": "3c6238170db4717de332a87aa2b3aecc072480a09cfb82dd4cde598fa5ea4a3e"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_102_strict.json",
+    "sha256": "7062eab13a9acf0f577a857a83005520eb273f7a43066a778d286978b43b0601"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_103_loose.json",
+    "sha256": "4d7f00b77fc974c27d637c72a861e8ce13d42a5bbf0302ea05cc234a30418411"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_103_strict.json",
+    "sha256": "62eeddce433cfa5804a57023c1df74ee34ad5f1212beed2cb530d47fc0155cbf"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_104_loose.json",
+    "sha256": "6aa301dd442660428a4b3f2ea76b49de6ed99fd9c7ac4e9edaa1bc65f15c6210"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_104_strict.json",
+    "sha256": "4007d3f4d42262262b98f38231cdde6e47695f4f69e1a662024a9d27fb8eb110"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_105_loose.json",
+    "sha256": "fd87bf3c9665cb3d71e70963a8c6684a7254ec5cf9f14bd74cf6268a3ce08758"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_105_strict.json",
+    "sha256": "f549728b4eae1c0e7d7ae8be092eb2565c825e8ac95893b27b038f41f35cc50e"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_106_loose.json",
+    "sha256": "7f0bd9648a3545ca79960f96cea38eb274844c1318a0a2f67d568ef1f60d06c2"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_106_strict.json",
+    "sha256": "415a627d9806c3b8ea4f683cc3eade2f92302ffac106d090454fd509cce62386"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_107_loose.json",
+    "sha256": "771524410c5bbf6a2b704f344b8ad9f629e5614f94c8d244de72873502e14f6a"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_107_strict.json",
+    "sha256": "91d77b47d5cd5718d5e4f4cb25c8df7609cb573f16dac1c589ed91b111f4d489"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_108_loose.json",
+    "sha256": "f619ca8aece31be18d44090575e6bd12c5e009e84459ec886b68170925cb4232"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_108_strict.json",
+    "sha256": "fd865042547dc515d67d660b693be3bdce17131b4b5e793e7cd60e7ef74ed5fe"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_201_loose.json",
+    "sha256": "58a15159a6d16b0b2864aed0e43e46f1a5e643dadc2a00018dd2dc09b5ac2e3a"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_201_strict.json",
+    "sha256": "631a4103d6b9c4ab99385c43370fbc5b78f727097c088c0b7fe57c712512acc5"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_202_loose.json",
+    "sha256": "8b02a9e2b4065d50a7702f1922c195028ec9d0387ca6f72e81c23b23d113b54a"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_202_strict.json",
+    "sha256": "5712371061c946226e8f5146bb0de31117c5d8c23e8e253e592d39aa985f69d6"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_203_loose.json",
+    "sha256": "3c01137e6b48c31727c36b5e21da58efe04425be6672c689bae0da8826010034"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_203_strict.json",
+    "sha256": "e8d98a16609191be354d9ed6a57b795269f1c4cfcbc78cc2ec40335ec89a63dd"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_204_loose.json",
+    "sha256": "14151bc7f14bc925434e1890fab2d2d4ba0f15432819bee84d5a3d5330a54080"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_204_strict.json",
+    "sha256": "b14c4816d4eab0c04606773b247071a55e4492640d618cf14c32a27621da75ae"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_205_loose.json",
+    "sha256": "ad80e31177a1790b5f73daaa0293e9841c653522d71955093d25cf54945e10ea"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard1/task_205_strict.json",
+    "sha256": "68580eee672da7d1e2146020e3301324d3fc1290ca6a5242a75358be5c5cbd25"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_101_loose.json",
+    "sha256": "9ff0bc7301592daef6d32f18b14b8f5e08619acce73c86d49a27755d15fd6deb"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_101_strict.json",
+    "sha256": "c68c244b3aa293a5eeb8b881f48b3734ec7caaf5b7dd1d3655338384b8cafef4"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_102_loose.json",
+    "sha256": "f265efb1f74d01e5352e7f9d071fcfd90d0bfe886804963fbe3c5d682617aea6"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_102_strict.json",
+    "sha256": "cb308a53bad305144dd6a41d849007a214dc2ad3bb8e7de7e62ec36cef923a0e"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_103_loose.json",
+    "sha256": "097fb0fa00267eeab82423f139a4b989a0b248571e3fcb0add6bbe06f25ab433"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_103_strict.json",
+    "sha256": "d0f764fa0ad83cc8c209c00e4b4af8ac048b34e12582bb44d86f353ab51c7c8c"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_104_loose.json",
+    "sha256": "83fc0914a3df3e55b1be05f0428d8540797cf6f634697f9cbfad92da8ff0678e"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_104_strict.json",
+    "sha256": "aeb86647f7f964a1fc54b546bf96c14f3004c2ea3d5e7b3dae989ea929910015"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_105_loose.json",
+    "sha256": "57e1467dc30ae6ac9348566747cd9ed53b848eaf0a61e9a254cefbcc206f28b6"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_105_strict.json",
+    "sha256": "9927a6d792384183497db1c49ffbe1457fa9062459ade919e5e32dd7662f7cbe"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_106_loose.json",
+    "sha256": "09c02ac2580ca2496b120a4554b5966d217b2819333199c013dc0cce75df57ab"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_106_strict.json",
+    "sha256": "e6c6b11e0fba7b2d43a4e0a5b7270524d293a6eee9c17e3e1960b627f952dfa1"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_107_loose.json",
+    "sha256": "173319a80cdf41fced88a1b93590617ed443c4d0f0cc6fce0cae01ae5d8d81dd"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_107_strict.json",
+    "sha256": "a6dcb4a42336ee05b0fb4b61bc7172ad79330b567ddf2d706d42484fde09c0d1"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_108_loose.json",
+    "sha256": "8d7644e11efb62c2f2f992963290086e1364936326edeea5b30adae4d12d225d"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_108_strict.json",
+    "sha256": "f4b5887612cd1d83a501641a76e129cf62fad2cff1a0bb4191ad8f230bf92189"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_201_loose.json",
+    "sha256": "5ed45a59de2415d6263674fab42ea7e3a1e29c126d324b6050d9d9a4e1295ac6"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_201_strict.json",
+    "sha256": "e0d67c11c00210c1812dd5b91d101a8986cc6efc65f16e107602fbb047d47db0"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_202_loose.json",
+    "sha256": "36f7ae0b934f1ba833359a33baab61f7520d2d91fb6ef5eab849e8912208c526"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_202_strict.json",
+    "sha256": "172cacb6126711a052f27e97f59e938ba8dc4b9ec559089202642dfa2b1ed1b4"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_203_loose.json",
+    "sha256": "2171aedbe9527e5c0284cdf71e501b9ee2f1efef4b00c2cd7c3e477a2c34fbe5"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_203_strict.json",
+    "sha256": "bd81314992fc0ace9ceb945c4962f94d319acc151c1e87cf673c53a7592d4628"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_204_loose.json",
+    "sha256": "560d5f232183c56888f8ae36fea907aedae1d30f5d984443f0c8e1b31a942e4e"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_204_strict.json",
+    "sha256": "6422b5b11ad062d4a96f751688f818ca9c511f88637d561f27165a37a6a0bdd2"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_205_loose.json",
+    "sha256": "eabb24fd77f51b751bf494bf8d6ea46744084a3f0b90cc0fa1ac3de78e0b47a7"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard2/task_205_strict.json",
+    "sha256": "2bc6cc462c8a78e959381f85ab4b824bfca5d2997d4e889244f5fe4e370d40ce"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_101_loose.json",
+    "sha256": "fb09c68a81f3847e4c6a90589f87f3d1704055516443c6810561b375e645ea03"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_101_strict.json",
+    "sha256": "bd0dc2e7d8a98a8c9d01e01a00e1b26631fc5b552a8a2e5132f2a62837126eaa"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_102_loose.json",
+    "sha256": "999ee7436ae2e3e8759629242ec81e22aac530a4233caba8a493e9f02d49bdd5"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_102_strict.json",
+    "sha256": "999ee7436ae2e3e8759629242ec81e22aac530a4233caba8a493e9f02d49bdd5"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_103_loose.json",
+    "sha256": "89e80fec88ac3ba0372a656cf56bc774aadaa43ac2a018f401b6b38105ae50da"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_103_strict.json",
+    "sha256": "0f717d9a100510fda49171e9f3287ad1d8e837174fbe5a4e018d45405b6471d2"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_104_loose.json",
+    "sha256": "d7a92934214cdae62a0752d7e5b85621f3c849a3f07fff05a3a7cb9e175b2470"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_104_strict.json",
+    "sha256": "37cc3f5b1f20705eea55cbbd9c659e020d91d4415f98bfb33d2362c7c7d2e885"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_105_loose.json",
+    "sha256": "8db3fada94c33945628332f4b54bfbcdc45e6835abc399db39a8982212bc2788"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_105_strict.json",
+    "sha256": "3e88dd01f6babf005a4b6f713f28eef9d545df7c74ee0c08606b15c7ef7eb21a"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_106_loose.json",
+    "sha256": "78e057dfee64118322cce69e1bfe042d91cb0ba05650f0537a1358de6c29f4b4"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_106_strict.json",
+    "sha256": "1420c75724f91c6ea3caafb83b8255f2b91e33e018da415f38b0f6d89f1ae596"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_107_loose.json",
+    "sha256": "3e456c4ed70baecbeb1b7eb8446b99645df1bd8854a15613f6c50de6ec23afa3"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_107_strict.json",
+    "sha256": "8868237bcb822ec069cee39be33f81b8b55357716ca88c9823409c62ec95ae5f"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_108_loose.json",
+    "sha256": "0ee0a76c63b1168c8a19d3f94ddf2259d39c92fa15d4205e5121cfb4231531eb"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_108_strict.json",
+    "sha256": "671aeac803c6617f1e189d5e05443cffacfdd7cec004c5f7231e42e22c169178"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_201_loose.json",
+    "sha256": "34bafce42b43e9638789f64fb72667545ef519740f34c96a313a214d8f97c1ef"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_201_strict.json",
+    "sha256": "2cc17b1a44b66f0d30f56c2c0097529f9fa1dc8231b10e4035f9bb6604602ec3"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_202_loose.json",
+    "sha256": "e11f7f14a6661232ae16ac42e2720d2edd073a42690dc9ce9f6d61ef01b03bb4"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_202_strict.json",
+    "sha256": "5419d07e2511bf74f4a31d43cebaa3fc6a2aef16d9e372f8036ff5ca956e664d"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_203_loose.json",
+    "sha256": "59c66064a45c8b50d2c4c68f5580d21e23b5efe040ca720e928da6a01ff3f311"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_203_strict.json",
+    "sha256": "1c75407f340d5b163c859edec7c77d5b08d9bebdf69aeeef56769350d1af5ac8"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_204_loose.json",
+    "sha256": "51fa4be3d02d9bd54decc425505639a2a7ba6c2ed4a931169f53c423cc8dfcb8"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_204_strict.json",
+    "sha256": "55ea5f4979274d00f5d215a5e294b91a7698e877206122c865b2942b17fc06ab"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_205_loose.json",
+    "sha256": "4c4dc4d966dd3511e91b64ce48a7c14f7ae0e0965b6bfdac6f0c1b61c3ebe889"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard3/task_205_strict.json",
+    "sha256": "1d8e348cb168daf4de50706ca3c4f2c4ab12c7200bfc2f917f25bdb7b4814c23"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_101_loose.json",
+    "sha256": "5f6b8f04219258cc57d4f2a60129af24a754d441f3b40168e03c61f783c55b7b"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_101_strict.json",
+    "sha256": "40dc22752532953c16f86a4805147b66ccb76a408f615a28ee4cac343b95f05f"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_102_loose.json",
+    "sha256": "a7931f52a78c88a75adfd7ba7d0c42fb788c7cb56e81850e22dfec16fe8c45c0"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_102_strict.json",
+    "sha256": "8583f78f8d1937d3f11cc08015cad7487ef9ddc51daabacee8111d57ebc5158b"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_103_loose.json",
+    "sha256": "3b9f327cc9fa4d1e51cf87c86a21c30a70b59ae2b225b838cf0113641d983b31"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_103_strict.json",
+    "sha256": "d55f2aa6082e98915e1d6e9e3bf924895b446fe8f5a7b6901e19ee71903c9374"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_104_loose.json",
+    "sha256": "339178fabb17b080a0ea0e511152be083183f2ffd67d63f81bef9d3f5347a877"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_104_strict.json",
+    "sha256": "b51a88d76e7492a6c4ce548a4d014297daf9aaa1235336c8168098fd6d7d10d2"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_105_loose.json",
+    "sha256": "3694e938dce5b4356a1b1faca656cc526d98b79be54d52bbd38ac07237051675"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_105_strict.json",
+    "sha256": "9d9f7d6cb7fe4fb58b9d64e065e5a2469e10583d01d3297bb5607980b73a46bc"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_106_loose.json",
+    "sha256": "81b20ef2aa6adee198784798af45543d2f564127be8fafafa0d25d1569dfff04"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_106_strict.json",
+    "sha256": "1212751d2d75b8beff401d5e4600d86c7f2be05853b241d548b5bae6cd974ac6"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_107_loose.json",
+    "sha256": "12eb5d9b6c986d90a8cadd6221069c2650f4ea84e3aeff16021819c57333b639"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_107_strict.json",
+    "sha256": "3d958835f54ca5ae1ef01181d8a55e4b7b1d221e8dd7987cfcf9a15ac8e85d52"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_108_loose.json",
+    "sha256": "52b52be1baa37c30b219e0d73963e51cbf963ae78f181d93bac2e21848076cd1"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_108_strict.json",
+    "sha256": "a8c2f31f118c2f88171ef708eedaf58df49a4aa548957ef27bc2449bbb1992ad"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_201_loose.json",
+    "sha256": "89c6bcdebfda7a5f09f51a763e11aed9c6b8622ac6ac40f7f077459eda1eba63"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_201_strict.json",
+    "sha256": "44ad6c839468c0e25bf1a98575026063ab51b8a20e1a743344ac0cbcd41bdbc2"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_202_loose.json",
+    "sha256": "856609b212337c5f130974617f8bb69033de2d8af97ce040272d250aee205d61"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_202_strict.json",
+    "sha256": "f38ccaceeec1d01b77eb320790fb7b3d8fc00d36556c7956a7e3f59222a88dd7"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_203_loose.json",
+    "sha256": "3a3b0a5bdeab346b3e37d33e8971887a77365b2c6cd95152af986f47c296961b"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_203_strict.json",
+    "sha256": "c8ca0aed9302b26f25e622091b2636df2d4473f278b3404ac44afaa1612d26ac"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_204_loose.json",
+    "sha256": "ae58678d8bcd641e596ed6053f841a88834c6d0a60cd2f3dfcb9b441fff73e63"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_204_strict.json",
+    "sha256": "c70a54e1d6a2cba3a73a284cb00f604784cfb6567ca4452ad49e613232f6f9d6"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_205_loose.json",
+    "sha256": "814be380e0979bd024aff7b905356e4164088489844d9f56c4d11333e044ec73"
+   },
+   {
+    "path": "backup_snapshot_20261110/shard4/task_205_strict.json",
+    "sha256": "a6dba2ca2ecb5b506cac0651952d02c184fd84038dba568f0edadd9677463b12"
+   },
+   {
+    "path": "shard1/results/task_101_loose.json",
+    "sha256": "3c3a5280755eb0a40a5fcf8b8f3f63b9c3fa362229970325b3369b09331f75d2"
+   },
+   {
+    "path": "shard1/results/task_101_loose.log",
+    "sha256": "eb10e6337dc02db6e90298e14b7a25b960e9380a184262f5d860eabe9e0672ca"
+   },
+   {
+    "path": "shard1/results/task_101_strict.json",
+    "sha256": "d649f4f637c418b575a993991a478f564de5e1f9ff354abd65ff849c18e00927"
+   },
+   {
+    "path": "shard1/results/task_101_strict.log",
+    "sha256": "38b12ec4f77f182a2e8a3f10b7373c88c45245e939f72d0448e1c4cd1e07b5bc"
+   },
+   {
+    "path": "shard1/results/task_102_loose.json",
+    "sha256": "3c6238170db4717de332a87aa2b3aecc072480a09cfb82dd4cde598fa5ea4a3e"
+   },
+   {
+    "path": "shard1/results/task_102_loose.log",
+    "sha256": "11e2e5b95807953be8a9ae1b43bf10223535dcffeb81b4c65b78a01f8d1d7d8e"
+   },
+   {
+    "path": "shard1/results/task_102_strict.json",
+    "sha256": "7062eab13a9acf0f577a857a83005520eb273f7a43066a778d286978b43b0601"
+   },
+   {
+    "path": "shard1/results/task_102_strict.log",
+    "sha256": "9df896eef3137e9f31a3c89831dfdabbf87a948dab1d7f018fc3231e8cd09a35"
+   },
+   {
+    "path": "shard1/results/task_103_loose.json",
+    "sha256": "4d7f00b77fc974c27d637c72a861e8ce13d42a5bbf0302ea05cc234a30418411"
+   },
+   {
+    "path": "shard1/results/task_103_loose.log",
+    "sha256": "5182bd97f3dd5e90f8207e6e65ff1921b2c3a3cbeee65d061aa65747f85bbbc2"
+   },
+   {
+    "path": "shard1/results/task_103_strict.json",
+    "sha256": "62eeddce433cfa5804a57023c1df74ee34ad5f1212beed2cb530d47fc0155cbf"
+   },
+   {
+    "path": "shard1/results/task_103_strict.log",
+    "sha256": "c4ef28735c4080a3ef2f5466dc2aec3e6ae449d43e5f02d4e797d839b4d8b666"
+   },
+   {
+    "path": "shard1/results/task_104_loose.json",
+    "sha256": "6aa301dd442660428a4b3f2ea76b49de6ed99fd9c7ac4e9edaa1bc65f15c6210"
+   },
+   {
+    "path": "shard1/results/task_104_loose.log",
+    "sha256": "7a6ed73cb05a007c69bcfa1161e87192ef892988f5e5f9c545ec8df283f1dc8e"
+   },
+   {
+    "path": "shard1/results/task_104_strict.json",
+    "sha256": "4007d3f4d42262262b98f38231cdde6e47695f4f69e1a662024a9d27fb8eb110"
+   },
+   {
+    "path": "shard1/results/task_104_strict.log",
+    "sha256": "2d36e94905906403b3fca12685af79c0475bcbc16cc93b77211f16bb1e9e877d"
+   },
+   {
+    "path": "shard1/results/task_105_loose.json",
+    "sha256": "fd87bf3c9665cb3d71e70963a8c6684a7254ec5cf9f14bd74cf6268a3ce08758"
+   },
+   {
+    "path": "shard1/results/task_105_loose.log",
+    "sha256": "7a74fefa1e88376b22ab4fd25d7b1411161ce8e597a932384378c9ffb41d848d"
+   },
+   {
+    "path": "shard1/results/task_105_strict.json",
+    "sha256": "f549728b4eae1c0e7d7ae8be092eb2565c825e8ac95893b27b038f41f35cc50e"
+   },
+   {
+    "path": "shard1/results/task_105_strict.log",
+    "sha256": "3a37d4e80cc7f14b2c70d496924f60b9791ea226620386e8484da6d359222e20"
+   },
+   {
+    "path": "shard1/results/task_106_loose.json",
+    "sha256": "7f0bd9648a3545ca79960f96cea38eb274844c1318a0a2f67d568ef1f60d06c2"
+   },
+   {
+    "path": "shard1/results/task_106_loose.log",
+    "sha256": "325f5402136e68b10761f6e9b488827e6f4e3be5f49722eb52586c24aaba84ec"
+   },
+   {
+    "path": "shard1/results/task_106_strict.json",
+    "sha256": "415a627d9806c3b8ea4f683cc3eade2f92302ffac106d090454fd509cce62386"
+   },
+   {
+    "path": "shard1/results/task_106_strict.log",
+    "sha256": "5d3b8a43215fab9eea0bb54538401ad2019c179e1627257c912c77aae6d95ec6"
+   },
+   {
+    "path": "shard1/results/task_107_loose.json",
+    "sha256": "771524410c5bbf6a2b704f344b8ad9f629e5614f94c8d244de72873502e14f6a"
+   },
+   {
+    "path": "shard1/results/task_107_loose.log",
+    "sha256": "509f90c2f5f72985e2b2f1f0984d73a0bdeebc3dc5dc35e9afd173e1fc0b51ae"
+   },
+   {
+    "path": "shard1/results/task_107_strict.json",
+    "sha256": "91d77b47d5cd5718d5e4f4cb25c8df7609cb573f16dac1c589ed91b111f4d489"
+   },
+   {
+    "path": "shard1/results/task_107_strict.log",
+    "sha256": "c4de4bbaaa257d7066452cdd06fda92e2a6275d10f9dcba45f9209cb051aba2b"
+   },
+   {
+    "path": "shard1/results/task_108_loose.json",
+    "sha256": "f619ca8aece31be18d44090575e6bd12c5e009e84459ec886b68170925cb4232"
+   },
+   {
+    "path": "shard1/results/task_108_loose.log",
+    "sha256": "2e796559591215c24d19eb70546e0d5583673cc535039551002b1d35ee98cd9b"
+   },
+   {
+    "path": "shard1/results/task_108_strict.json",
+    "sha256": "fd865042547dc515d67d660b693be3bdce17131b4b5e793e7cd60e7ef74ed5fe"
+   },
+   {
+    "path": "shard1/results/task_108_strict.log",
+    "sha256": "d3f48b508eb2209d4e62bbb3abfe9dcd831fde8ea0e91649492660d28c9a60b7"
+   },
+   {
+    "path": "shard1/results/task_201_loose.json",
+    "sha256": "58a15159a6d16b0b2864aed0e43e46f1a5e643dadc2a00018dd2dc09b5ac2e3a"
+   },
+   {
+    "path": "shard1/results/task_201_loose.log",
+    "sha256": "37d3d90e0d73e4928058039ed601b9ae4262f5e03a1880a473913703a4f3f4c3"
+   },
+   {
+    "path": "shard1/results/task_201_strict.json",
+    "sha256": "631a4103d6b9c4ab99385c43370fbc5b78f727097c088c0b7fe57c712512acc5"
+   },
+   {
+    "path": "shard1/results/task_201_strict.log",
+    "sha256": "d6c04af60e174b65e015e7264310ade229345368756ddb8a32a0ddbe29f656cb"
+   },
+   {
+    "path": "shard1/results/task_202_loose.json",
+    "sha256": "8b02a9e2b4065d50a7702f1922c195028ec9d0387ca6f72e81c23b23d113b54a"
+   },
+   {
+    "path": "shard1/results/task_202_loose.log",
+    "sha256": "af99fd4625a78b20668871ac8b9ebe43ddfbeda8dd5237131953db6b84e30d1f"
+   },
+   {
+    "path": "shard1/results/task_202_strict.json",
+    "sha256": "5712371061c946226e8f5146bb0de31117c5d8c23e8e253e592d39aa985f69d6"
+   },
+   {
+    "path": "shard1/results/task_202_strict.log",
+    "sha256": "f85915ad728d3896deaca6a9aabd646c1c59a459b0e646e082b1b774cdfb0eb9"
+   },
+   {
+    "path": "shard1/results/task_203_loose.json",
+    "sha256": "041a049b89a295bfc679b6204d9c2aad95b469b2c3f4fe549b6d5dfa91ff04ac"
+   },
+   {
+    "path": "shard1/results/task_203_loose.log",
+    "sha256": "2b57f3e4694d07ab19e6ef74e582f95e2d59ea4ba5c9b893acee4b6c86740c52"
+   },
+   {
+    "path": "shard1/results/task_203_strict.json",
+    "sha256": "3cba9ef92be690949cd11065ecce016723ff4f0fa73db72c2d02a02b52ab86a3"
+   },
+   {
+    "path": "shard1/results/task_203_strict.log",
+    "sha256": "280e10c52df1b5c48f616025e33902850a4373cf28020b6b5997b27e60abe169"
+   },
+   {
+    "path": "shard1/results/task_204_loose.json",
+    "sha256": "14151bc7f14bc925434e1890fab2d2d4ba0f15432819bee84d5a3d5330a54080"
+   },
+   {
+    "path": "shard1/results/task_204_loose.log",
+    "sha256": "f534c52aaaf63fcd89b7f94b8794bc2d90b85da1b9dfe972e91c3f6808105a67"
+   },
+   {
+    "path": "shard1/results/task_204_strict.json",
+    "sha256": "b14c4816d4eab0c04606773b247071a55e4492640d618cf14c32a27621da75ae"
+   },
+   {
+    "path": "shard1/results/task_204_strict.log",
+    "sha256": "7474df4dbb0f462a88f6ea9f2d699b48f4fbb73eb62e6b6ca0e16485d4f3d17c"
+   },
+   {
+    "path": "shard1/results/task_205_loose.json",
+    "sha256": "ad80e31177a1790b5f73daaa0293e9841c653522d71955093d25cf54945e10ea"
+   },
+   {
+    "path": "shard1/results/task_205_loose.log",
+    "sha256": "8aca7836cd52a2fef29d634bc4869320583068a614ce8fef32bdc2cf9923a5f1"
+   },
+   {
+    "path": "shard1/results/task_205_strict.json",
+    "sha256": "68580eee672da7d1e2146020e3301324d3fc1290ca6a5242a75358be5c5cbd25"
+   },
+   {
+    "path": "shard1/results/task_205_strict.log",
+    "sha256": "7363f80e406d4ff65095681374a7532430d96a3b709105f4108077c861bdefc4"
+   },
+   {
+    "path": "shard1/results/task_206_loose.json",
+    "sha256": "32201c497fb24d7c930ea8899ec385094ebce0508ea5e3971622fc0187cb0591"
+   },
+   {
+    "path": "shard1/results/task_206_loose.log",
+    "sha256": "8a155eaaa7ad145c0fd83c4d869d9b1823920f12f24e599a59f0bd989650df36"
+   },
+   {
+    "path": "shard1/results/task_206_strict.json",
+    "sha256": "398331a1d1276fbc6d7c5583d0ed1687ce0a958bdbb67b87f0361f9080ead06b"
+   },
+   {
+    "path": "shard1/results/task_206_strict.log",
+    "sha256": "e05830b852d19a3ce750d157f745cc20df9287bee0fe75ce85a8361fb1328fe4"
+   },
+   {
+    "path": "shard2/results/task_101_loose.json",
+    "sha256": "9ff0bc7301592daef6d32f18b14b8f5e08619acce73c86d49a27755d15fd6deb"
+   },
+   {
+    "path": "shard2/results/task_101_loose.log",
+    "sha256": "c242049fcdea7eae4ec33f114667a819e4cccb7c73a7d66ca3628af787e1c19b"
+   },
+   {
+    "path": "shard2/results/task_101_strict.json",
+    "sha256": "c68c244b3aa293a5eeb8b881f48b3734ec7caaf5b7dd1d3655338384b8cafef4"
+   },
+   {
+    "path": "shard2/results/task_101_strict.log",
+    "sha256": "b98dfd8076df19398343322d295d2a5e55f21aeb07843ce2769d11cc62fcef0b"
+   },
+   {
+    "path": "shard2/results/task_102_loose.json",
+    "sha256": "f265efb1f74d01e5352e7f9d071fcfd90d0bfe886804963fbe3c5d682617aea6"
+   },
+   {
+    "path": "shard2/results/task_102_loose.log",
+    "sha256": "c403c03d98876b8808e00408833909bb216c06fce9f87a45ee587c6284295dcc"
+   },
+   {
+    "path": "shard2/results/task_102_strict.json",
+    "sha256": "cb308a53bad305144dd6a41d849007a214dc2ad3bb8e7de7e62ec36cef923a0e"
+   },
+   {
+    "path": "shard2/results/task_102_strict.log",
+    "sha256": "71a86c577d41c58e66ded2c08f018b4729fafcda98a6802f191dae9ea8cc7a90"
+   },
+   {
+    "path": "shard2/results/task_103_loose.json",
+    "sha256": "097fb0fa00267eeab82423f139a4b989a0b248571e3fcb0add6bbe06f25ab433"
+   },
+   {
+    "path": "shard2/results/task_103_loose.log",
+    "sha256": "cbce1efee7a124fa9c277f52c228ec3596e7fde086860201afea7216aa8e0221"
+   },
+   {
+    "path": "shard2/results/task_103_strict.json",
+    "sha256": "d0f764fa0ad83cc8c209c00e4b4af8ac048b34e12582bb44d86f353ab51c7c8c"
+   },
+   {
+    "path": "shard2/results/task_103_strict.log",
+    "sha256": "8ccbc4966e7dce9a939947f7d7546b3fe58b434b80e912ce39598a089943e9bb"
+   },
+   {
+    "path": "shard2/results/task_104_loose.json",
+    "sha256": "83fc0914a3df3e55b1be05f0428d8540797cf6f634697f9cbfad92da8ff0678e"
+   },
+   {
+    "path": "shard2/results/task_104_loose.log",
+    "sha256": "b26a53351722bb06602b29b7b3b5834d70f2d221be2aa9b87ce67594ae3bd998"
+   },
+   {
+    "path": "shard2/results/task_104_strict.json",
+    "sha256": "aeb86647f7f964a1fc54b546bf96c14f3004c2ea3d5e7b3dae989ea929910015"
+   },
+   {
+    "path": "shard2/results/task_104_strict.log",
+    "sha256": "1014bea94fc74b7f48f0f35add9cbce295d98ed9504df14a6126a79c39229f57"
+   },
+   {
+    "path": "shard2/results/task_105_loose.json",
+    "sha256": "57e1467dc30ae6ac9348566747cd9ed53b848eaf0a61e9a254cefbcc206f28b6"
+   },
+   {
+    "path": "shard2/results/task_105_loose.log",
+    "sha256": "b7436b62da0189879cb65c762d66968afe3cb6dae548f45ad5ac42cb820780c3"
+   },
+   {
+    "path": "shard2/results/task_105_strict.json",
+    "sha256": "9927a6d792384183497db1c49ffbe1457fa9062459ade919e5e32dd7662f7cbe"
+   },
+   {
+    "path": "shard2/results/task_105_strict.log",
+    "sha256": "5075878839ef110a6fbc7a7cb77143e584f208cef08c9498854624f8e14df6cd"
+   },
+   {
+    "path": "shard2/results/task_106_loose.json",
+    "sha256": "09c02ac2580ca2496b120a4554b5966d217b2819333199c013dc0cce75df57ab"
+   },
+   {
+    "path": "shard2/results/task_106_loose.log",
+    "sha256": "e373052b0f80639aa143706abf913684fc1d3d37bf70769ae1153234e40b5a78"
+   },
+   {
+    "path": "shard2/results/task_106_strict.json",
+    "sha256": "e6c6b11e0fba7b2d43a4e0a5b7270524d293a6eee9c17e3e1960b627f952dfa1"
+   },
+   {
+    "path": "shard2/results/task_106_strict.log",
+    "sha256": "86bcdd2bdcbeaafedbbd9c01e2dec7cc739088ca7dc7f5acd8f4d925a0d32993"
+   },
+   {
+    "path": "shard2/results/task_107_loose.json",
+    "sha256": "173319a80cdf41fced88a1b93590617ed443c4d0f0cc6fce0cae01ae5d8d81dd"
+   },
+   {
+    "path": "shard2/results/task_107_loose.log",
+    "sha256": "09488100ac48671768d576c64480a2f366eebe6f6ea9aaedc6179f491ab46d00"
+   },
+   {
+    "path": "shard2/results/task_107_strict.json",
+    "sha256": "a6dcb4a42336ee05b0fb4b61bc7172ad79330b567ddf2d706d42484fde09c0d1"
+   },
+   {
+    "path": "shard2/results/task_107_strict.log",
+    "sha256": "e1b13cbcc3e1f1ee5d9bbe1aeb03b4bd3ac75dd1df5bd27ef8ae820e8cce2bba"
+   },
+   {
+    "path": "shard2/results/task_108_loose.json",
+    "sha256": "8d7644e11efb62c2f2f992963290086e1364936326edeea5b30adae4d12d225d"
+   },
+   {
+    "path": "shard2/results/task_108_loose.log",
+    "sha256": "cbf40a184f0207d63b0d59f197d58546cc9eba137e6e52178b86578a43ea283e"
+   },
+   {
+    "path": "shard2/results/task_108_strict.json",
+    "sha256": "f4b5887612cd1d83a501641a76e129cf62fad2cff1a0bb4191ad8f230bf92189"
+   },
+   {
+    "path": "shard2/results/task_108_strict.log",
+    "sha256": "c686be37cbe9df1ecf91a369005e06c4b8f6329c7469b40891a90f10591b3c60"
+   },
+   {
+    "path": "shard2/results/task_201_loose.json",
+    "sha256": "5ed45a59de2415d6263674fab42ea7e3a1e29c126d324b6050d9d9a4e1295ac6"
+   },
+   {
+    "path": "shard2/results/task_201_loose.log",
+    "sha256": "711a31c21a99390fa0d7329036f08fd0e5e61b7036a8aff4f3ef6b8207a5674c"
+   },
+   {
+    "path": "shard2/results/task_201_strict.json",
+    "sha256": "e0d67c11c00210c1812dd5b91d101a8986cc6efc65f16e107602fbb047d47db0"
+   },
+   {
+    "path": "shard2/results/task_201_strict.log",
+    "sha256": "98ac2ede3b82a038d77f997220273cf080c1e18e7a2341561a6c4f3615624b21"
+   },
+   {
+    "path": "shard2/results/task_202_loose.json",
+    "sha256": "36f7ae0b934f1ba833359a33baab61f7520d2d91fb6ef5eab849e8912208c526"
+   },
+   {
+    "path": "shard2/results/task_202_loose.log",
+    "sha256": "38fa63a280ca67499a2ca71acb130fe5bbd705f1674ddcd8099c14b241061f07"
+   },
+   {
+    "path": "shard2/results/task_202_strict.json",
+    "sha256": "172cacb6126711a052f27e97f59e938ba8dc4b9ec559089202642dfa2b1ed1b4"
+   },
+   {
+    "path": "shard2/results/task_202_strict.log",
+    "sha256": "dd3e4835851bada5d6f9a13ec3a2c9ef628d5023e2d3216c312bed466b873d2f"
+   },
+   {
+    "path": "shard2/results/task_203_loose.json",
+    "sha256": "70563040ca87cb1bff1c2a63ccbdd59fd0b37d1d6949e174d6e9de9debe2b184"
+   },
+   {
+    "path": "shard2/results/task_203_loose.log",
+    "sha256": "a2e1331ad0fd90635cd3a6cec7f0eadab55e54c71f0d753896c7e4e03fc11601"
+   },
+   {
+    "path": "shard2/results/task_203_strict.json",
+    "sha256": "bb327c0965142d15d11da80c5d16986154d042382a381c93d9417f4553c8bbf6"
+   },
+   {
+    "path": "shard2/results/task_203_strict.log",
+    "sha256": "9d1ad7f785daad10a057ca1ecce3232042a8d0f895408a72a3b616d227f92388"
+   },
+   {
+    "path": "shard2/results/task_204_loose.json",
+    "sha256": "560d5f232183c56888f8ae36fea907aedae1d30f5d984443f0c8e1b31a942e4e"
+   },
+   {
+    "path": "shard2/results/task_204_loose.log",
+    "sha256": "64a7c3245d5d2690faa7fd62195392cafda158bdfe751e2f73026fe676b42291"
+   },
+   {
+    "path": "shard2/results/task_204_strict.json",
+    "sha256": "6422b5b11ad062d4a96f751688f818ca9c511f88637d561f27165a37a6a0bdd2"
+   },
+   {
+    "path": "shard2/results/task_204_strict.log",
+    "sha256": "9167caf49aa706c05de068b1ea296eed29745236b647c00e07d816668456a362"
+   },
+   {
+    "path": "shard2/results/task_205_loose.json",
+    "sha256": "eabb24fd77f51b751bf494bf8d6ea46744084a3f0b90cc0fa1ac3de78e0b47a7"
+   },
+   {
+    "path": "shard2/results/task_205_loose.log",
+    "sha256": "7ef26f6e432f6fe96b3e2c62c4ea926abf86db896bba5b0ee94cf8f4ab51f5bb"
+   },
+   {
+    "path": "shard2/results/task_205_strict.json",
+    "sha256": "2bc6cc462c8a78e959381f85ab4b824bfca5d2997d4e889244f5fe4e370d40ce"
+   },
+   {
+    "path": "shard2/results/task_205_strict.log",
+    "sha256": "72021f95cb3724e5a77678242718932486d48240b6c95b38bd749844814f1c27"
+   },
+   {
+    "path": "shard2/results/task_206_loose.json",
+    "sha256": "7b8ac231b098665ee7a1359c14f856bc6861a5ef61b0c3534d4eca8f532b5902"
+   },
+   {
+    "path": "shard2/results/task_206_loose.log",
+    "sha256": "dfee52a13226107df8abcc4f694365f2c32892f8ca095d5cd4f1dff38a89681b"
+   },
+   {
+    "path": "shard2/results/task_206_strict.json",
+    "sha256": "2d0f68c3bb2933c270d5139e5973716af4ec33e0ad32bb5e523e1630030ee887"
+   },
+   {
+    "path": "shard2/results/task_206_strict.log",
+    "sha256": "3c1a9d1da2887a3170c15dc4f4027936d42190ac3fcc25723a1f5411cf961f64"
+   },
+   {
+    "path": "shard3/results/task_101_loose.json",
+    "sha256": "fb09c68a81f3847e4c6a90589f87f3d1704055516443c6810561b375e645ea03"
+   },
+   {
+    "path": "shard3/results/task_101_loose.log",
+    "sha256": "74dac5e85ef8f6d2ec13b61b0b270be60f4d4d67400b84498237152276a1d7e4"
+   },
+   {
+    "path": "shard3/results/task_101_strict.json",
+    "sha256": "bd0dc2e7d8a98a8c9d01e01a00e1b26631fc5b552a8a2e5132f2a62837126eaa"
+   },
+   {
+    "path": "shard3/results/task_101_strict.log",
+    "sha256": "8d22ffec05c710b9806477dcf7a5a74cf2b91858f9186eb298e5f942f953b49b"
+   },
+   {
+    "path": "shard3/results/task_102_loose.json",
+    "sha256": "999ee7436ae2e3e8759629242ec81e22aac530a4233caba8a493e9f02d49bdd5"
+   },
+   {
+    "path": "shard3/results/task_102_loose.log",
+    "sha256": "27e6c51d84b0c9434167ce4bc21615f639c9eee5604125554a43a432227fcb68"
+   },
+   {
+    "path": "shard3/results/task_102_strict.json",
+    "sha256": "999ee7436ae2e3e8759629242ec81e22aac530a4233caba8a493e9f02d49bdd5"
+   },
+   {
+    "path": "shard3/results/task_102_strict.log",
+    "sha256": "94d64f9b577e4b4fc32c7f86c2d6da1657385e3bb03fe5477e94929da836c2ed"
+   },
+   {
+    "path": "shard3/results/task_103_loose.json",
+    "sha256": "89e80fec88ac3ba0372a656cf56bc774aadaa43ac2a018f401b6b38105ae50da"
+   },
+   {
+    "path": "shard3/results/task_103_loose.log",
+    "sha256": "84b472cf593c1ea12d32bc382072ae77c0c9e1bc14bed4504a931c8476bfb203"
+   },
+   {
+    "path": "shard3/results/task_103_strict.json",
+    "sha256": "0f717d9a100510fda49171e9f3287ad1d8e837174fbe5a4e018d45405b6471d2"
+   },
+   {
+    "path": "shard3/results/task_103_strict.log",
+    "sha256": "0ed6e8de302a07ac6c47ff7d98268eaf3b8417ac1477c824e4c647e4659a0d56"
+   },
+   {
+    "path": "shard3/results/task_104_loose.json",
+    "sha256": "d7a92934214cdae62a0752d7e5b85621f3c849a3f07fff05a3a7cb9e175b2470"
+   },
+   {
+    "path": "shard3/results/task_104_loose.log",
+    "sha256": "a8d70cc92922858cf7de47b2c5c4aa9d68c637f40ac096d155c5ebfb107941a0"
+   },
+   {
+    "path": "shard3/results/task_104_strict.json",
+    "sha256": "37cc3f5b1f20705eea55cbbd9c659e020d91d4415f98bfb33d2362c7c7d2e885"
+   },
+   {
+    "path": "shard3/results/task_104_strict.log",
+    "sha256": "da4076fba3262ffe5aadda0d37daf055f3f2b2c5ab946d1e734e338f7391c937"
+   },
+   {
+    "path": "shard3/results/task_105_loose.json",
+    "sha256": "8db3fada94c33945628332f4b54bfbcdc45e6835abc399db39a8982212bc2788"
+   },
+   {
+    "path": "shard3/results/task_105_loose.log",
+    "sha256": "dc6a749d14c4aa18ea9661ff82e64f24b6fd396f3831b6e702ad1d45b9038014"
+   },
+   {
+    "path": "shard3/results/task_105_strict.json",
+    "sha256": "3e88dd01f6babf005a4b6f713f28eef9d545df7c74ee0c08606b15c7ef7eb21a"
+   },
+   {
+    "path": "shard3/results/task_105_strict.log",
+    "sha256": "7fed5c571f3aefc88b0d95e34c4f29a688ce4a5b6378a7450676ff316e5506d7"
+   },
+   {
+    "path": "shard3/results/task_106_loose.json",
+    "sha256": "78e057dfee64118322cce69e1bfe042d91cb0ba05650f0537a1358de6c29f4b4"
+   },
+   {
+    "path": "shard3/results/task_106_loose.log",
+    "sha256": "94d7b78c6c00e75653df6df68da80f6788bbdd3c5ecba017379ebc188aca67ee"
+   },
+   {
+    "path": "shard3/results/task_106_strict.json",
+    "sha256": "1420c75724f91c6ea3caafb83b8255f2b91e33e018da415f38b0f6d89f1ae596"
+   },
+   {
+    "path": "shard3/results/task_106_strict.log",
+    "sha256": "dbebab614dbb37086a53ce0bc474d3909ab4beabc622a9803738f351d2e7da22"
+   },
+   {
+    "path": "shard3/results/task_107_loose.json",
+    "sha256": "3e456c4ed70baecbeb1b7eb8446b99645df1bd8854a15613f6c50de6ec23afa3"
+   },
+   {
+    "path": "shard3/results/task_107_loose.log",
+    "sha256": "1b045991260489efb5fd086f432d5cb307c61554f45d4fbf9617ad939cabbccb"
+   },
+   {
+    "path": "shard3/results/task_107_strict.json",
+    "sha256": "8868237bcb822ec069cee39be33f81b8b55357716ca88c9823409c62ec95ae5f"
+   },
+   {
+    "path": "shard3/results/task_107_strict.log",
+    "sha256": "62873c76f6d1594dbc32d38258eef7042850f5c26bca5c202cf1ebd684076f14"
+   },
+   {
+    "path": "shard3/results/task_108_loose.json",
+    "sha256": "0ee0a76c63b1168c8a19d3f94ddf2259d39c92fa15d4205e5121cfb4231531eb"
+   },
+   {
+    "path": "shard3/results/task_108_loose.log",
+    "sha256": "3696b1a0d3c625102fb1b99ec4eb99ae80f880f1a70384f8be355e100d5eb088"
+   },
+   {
+    "path": "shard3/results/task_108_strict.json",
+    "sha256": "671aeac803c6617f1e189d5e05443cffacfdd7cec004c5f7231e42e22c169178"
+   },
+   {
+    "path": "shard3/results/task_108_strict.log",
+    "sha256": "e1482c0b6b682ea9feec49a935ca583ddc9ec31b05f7ca55e8b00fc43afe7edb"
+   },
+   {
+    "path": "shard3/results/task_201_loose.json",
+    "sha256": "34bafce42b43e9638789f64fb72667545ef519740f34c96a313a214d8f97c1ef"
+   },
+   {
+    "path": "shard3/results/task_201_loose.log",
+    "sha256": "02fb2572f0583c8ad65aa655191b43ce803dc605ab6867cded8f855f1815586d"
+   },
+   {
+    "path": "shard3/results/task_201_strict.json",
+    "sha256": "2cc17b1a44b66f0d30f56c2c0097529f9fa1dc8231b10e4035f9bb6604602ec3"
+   },
+   {
+    "path": "shard3/results/task_201_strict.log",
+    "sha256": "029c488a64303544220840218eeaa91b4b31c37e45a97be5be530461cbe5074d"
+   },
+   {
+    "path": "shard3/results/task_202_loose.json",
+    "sha256": "e11f7f14a6661232ae16ac42e2720d2edd073a42690dc9ce9f6d61ef01b03bb4"
+   },
+   {
+    "path": "shard3/results/task_202_loose.log",
+    "sha256": "28bff05b690ecdd38835d65d24c1d6a342293711619e2a283b75699e5edaa3b7"
+   },
+   {
+    "path": "shard3/results/task_202_strict.json",
+    "sha256": "5419d07e2511bf74f4a31d43cebaa3fc6a2aef16d9e372f8036ff5ca956e664d"
+   },
+   {
+    "path": "shard3/results/task_202_strict.log",
+    "sha256": "b31a43636a31b0c03fb6f7f27980fe8d74c2d58a904492a061e70d4e8f71d878"
+   },
+   {
+    "path": "shard3/results/task_203_loose.json",
+    "sha256": "dce3d9a123be15a6d15c3bd09baf9e8b8955faffd11c2882b393d255faa619b3"
+   },
+   {
+    "path": "shard3/results/task_203_loose.log",
+    "sha256": "033690cb5037c1f2b51caf03b9fb99a1d6f0d94e9d9ed166a00afcb2979b80fa"
+   },
+   {
+    "path": "shard3/results/task_203_strict.json",
+    "sha256": "df543f3171286d224d2c63a0b9dce99bd7b30e6e4eaf4d4643b780d8cc5740aa"
+   },
+   {
+    "path": "shard3/results/task_203_strict.log",
+    "sha256": "4284fee2d29ef09c8459bcf9e56c97f328e2bc844cd1016bce8b605e8279362d"
+   },
+   {
+    "path": "shard3/results/task_204_loose.json",
+    "sha256": "51fa4be3d02d9bd54decc425505639a2a7ba6c2ed4a931169f53c423cc8dfcb8"
+   },
+   {
+    "path": "shard3/results/task_204_loose.log",
+    "sha256": "975a7f0a50330f69cc9574c60bd38668a195964cdf4370caf778df27885802ab"
+   },
+   {
+    "path": "shard3/results/task_204_strict.json",
+    "sha256": "55ea5f4979274d00f5d215a5e294b91a7698e877206122c865b2942b17fc06ab"
+   },
+   {
+    "path": "shard3/results/task_204_strict.log",
+    "sha256": "6182aed9b4cceb2cdd0ed37b7047a8c796a5310abc939e71dde75b9071d66d59"
+   },
+   {
+    "path": "shard3/results/task_205_loose.json",
+    "sha256": "4c4dc4d966dd3511e91b64ce48a7c14f7ae0e0965b6bfdac6f0c1b61c3ebe889"
+   },
+   {
+    "path": "shard3/results/task_205_loose.log",
+    "sha256": "a1bd20a68f3764ee9529c70f57fa14031f666a0dad0b696e30dde63811a1e464"
+   },
+   {
+    "path": "shard3/results/task_205_strict.json",
+    "sha256": "1d8e348cb168daf4de50706ca3c4f2c4ab12c7200bfc2f917f25bdb7b4814c23"
+   },
+   {
+    "path": "shard3/results/task_205_strict.log",
+    "sha256": "0045c20e401f3579216242fa47898e004a4ac5b9a7341c2b43ec2dd19d584ec9"
+   },
+   {
+    "path": "shard3/results/task_206_loose.json",
+    "sha256": "7ddc1b81eb89ec5e0daab0a1005bed1e706852cb4b280b7d586e67287d5ac1ea"
+   },
+   {
+    "path": "shard3/results/task_206_loose.log",
+    "sha256": "f0d59fc409611874cfc1239f78cca3333d1175f2e7c8a081605fcb77bbebf046"
+   },
+   {
+    "path": "shard3/results/task_206_strict.json",
+    "sha256": "747794e82bfa3826a72d3793a5557d3c0697305c23e93431a0f0e82e8e11d497"
+   },
+   {
+    "path": "shard3/results/task_206_strict.log",
+    "sha256": "95ea6effcf13c6f5c4160f6b07a5a8928e78e9096701fc8f8900e0e650e8d978"
+   },
+   {
+    "path": "shard4/results/task_101_loose.json",
+    "sha256": "5f6b8f04219258cc57d4f2a60129af24a754d441f3b40168e03c61f783c55b7b"
+   },
+   {
+    "path": "shard4/results/task_101_loose.log",
+    "sha256": "fa3c0b582fddc43a3c2f8c596b3432cae704fd752471e1a0427ef77b2008b544"
+   },
+   {
+    "path": "shard4/results/task_101_strict.json",
+    "sha256": "40dc22752532953c16f86a4805147b66ccb76a408f615a28ee4cac343b95f05f"
+   },
+   {
+    "path": "shard4/results/task_101_strict.log",
+    "sha256": "7a6ccb481413b75bc763b5146c7a491be8df6f9d89fb693234e84444c112cfa6"
+   },
+   {
+    "path": "shard4/results/task_102_loose.json",
+    "sha256": "a7931f52a78c88a75adfd7ba7d0c42fb788c7cb56e81850e22dfec16fe8c45c0"
+   },
+   {
+    "path": "shard4/results/task_102_loose.log",
+    "sha256": "5c7932173a9f08b39e1a06c2d8a025063ce1f1b26af51fd87a265c506f6254e9"
+   },
+   {
+    "path": "shard4/results/task_102_strict.json",
+    "sha256": "8583f78f8d1937d3f11cc08015cad7487ef9ddc51daabacee8111d57ebc5158b"
+   },
+   {
+    "path": "shard4/results/task_102_strict.log",
+    "sha256": "f2a0f7bf17ec639feb686e2e9a6a62fa51b9bd48ba3632d0eea429161a6a2c6b"
+   },
+   {
+    "path": "shard4/results/task_103_loose.json",
+    "sha256": "3b9f327cc9fa4d1e51cf87c86a21c30a70b59ae2b225b838cf0113641d983b31"
+   },
+   {
+    "path": "shard4/results/task_103_loose.log",
+    "sha256": "2ff42a3c1ff4bec84500b71e1f835ca5bed722cfef9886c372dfe22299953ae6"
+   },
+   {
+    "path": "shard4/results/task_103_strict.json",
+    "sha256": "d55f2aa6082e98915e1d6e9e3bf924895b446fe8f5a7b6901e19ee71903c9374"
+   },
+   {
+    "path": "shard4/results/task_103_strict.log",
+    "sha256": "83895371d36a35a09f9a0b9214165a52df09bd24ccaba23fee98256d1b03eccb"
+   },
+   {
+    "path": "shard4/results/task_104_loose.json",
+    "sha256": "339178fabb17b080a0ea0e511152be083183f2ffd67d63f81bef9d3f5347a877"
+   },
+   {
+    "path": "shard4/results/task_104_loose.log",
+    "sha256": "a2bc7f558880a28709f2de81b731fabc83d0e174f3a1813e10b17e6057a00bc1"
+   },
+   {
+    "path": "shard4/results/task_104_strict.json",
+    "sha256": "b51a88d76e7492a6c4ce548a4d014297daf9aaa1235336c8168098fd6d7d10d2"
+   },
+   {
+    "path": "shard4/results/task_104_strict.log",
+    "sha256": "17564c14799dc99b41bb50b1e2d89e64eb15f99d4c0c3504d4ec8048e5316e3f"
+   },
+   {
+    "path": "shard4/results/task_105_loose.json",
+    "sha256": "3694e938dce5b4356a1b1faca656cc526d98b79be54d52bbd38ac07237051675"
+   },
+   {
+    "path": "shard4/results/task_105_loose.log",
+    "sha256": "0d6697228762db1af965d27d98b0730f03fe28b67f5bf638a61288cd128e2690"
+   },
+   {
+    "path": "shard4/results/task_105_strict.json",
+    "sha256": "9d9f7d6cb7fe4fb58b9d64e065e5a2469e10583d01d3297bb5607980b73a46bc"
+   },
+   {
+    "path": "shard4/results/task_105_strict.log",
+    "sha256": "7fac7d400f068a07c5debd87e00ce3e1a9b4c060917fca4512f33022d6e02d1f"
+   },
+   {
+    "path": "shard4/results/task_106_loose.json",
+    "sha256": "81b20ef2aa6adee198784798af45543d2f564127be8fafafa0d25d1569dfff04"
+   },
+   {
+    "path": "shard4/results/task_106_loose.log",
+    "sha256": "d0f9d2f577e043eeece5d48b576cc3c74f8de2f3072347615360601e79c17002"
+   },
+   {
+    "path": "shard4/results/task_106_strict.json",
+    "sha256": "1212751d2d75b8beff401d5e4600d86c7f2be05853b241d548b5bae6cd974ac6"
+   },
+   {
+    "path": "shard4/results/task_106_strict.log",
+    "sha256": "2d6495bed0f151ad79139f73b0bf371f58ef7847da3401ff2fe46f6e49120810"
+   },
+   {
+    "path": "shard4/results/task_107_loose.json",
+    "sha256": "12eb5d9b6c986d90a8cadd6221069c2650f4ea84e3aeff16021819c57333b639"
+   },
+   {
+    "path": "shard4/results/task_107_loose.log",
+    "sha256": "a36bc655be775954562e9989aed9effc5e3367ca33a1aede806b8b257cd83239"
+   },
+   {
+    "path": "shard4/results/task_107_strict.json",
+    "sha256": "3d958835f54ca5ae1ef01181d8a55e4b7b1d221e8dd7987cfcf9a15ac8e85d52"
+   },
+   {
+    "path": "shard4/results/task_107_strict.log",
+    "sha256": "1a1c87175665c0006fa13c8dfe2efb18aa4b90750b500b5eee30e8a18549a8e5"
+   },
+   {
+    "path": "shard4/results/task_108_loose.json",
+    "sha256": "52b52be1baa37c30b219e0d73963e51cbf963ae78f181d93bac2e21848076cd1"
+   },
+   {
+    "path": "shard4/results/task_108_loose.log",
+    "sha256": "7f22e06b917d91639a0be3b9848292f876b8382f55303c49c7a6f9162c9ae5d8"
+   },
+   {
+    "path": "shard4/results/task_108_strict.json",
+    "sha256": "a8c2f31f118c2f88171ef708eedaf58df49a4aa548957ef27bc2449bbb1992ad"
+   },
+   {
+    "path": "shard4/results/task_108_strict.log",
+    "sha256": "4443e4ddb553e87ee72ce0168d6d7f0ebfc3ba8c251376f511d0d07ac2ec41e6"
+   },
+   {
+    "path": "shard4/results/task_201_loose.json",
+    "sha256": "89c6bcdebfda7a5f09f51a763e11aed9c6b8622ac6ac40f7f077459eda1eba63"
+   },
+   {
+    "path": "shard4/results/task_201_loose.log",
+    "sha256": "eb671ceb92424ca3bc4d99ff7aa3657afa701a803431a936f0a7601ad55aeeb8"
+   },
+   {
+    "path": "shard4/results/task_201_strict.json",
+    "sha256": "44ad6c839468c0e25bf1a98575026063ab51b8a20e1a743344ac0cbcd41bdbc2"
+   },
+   {
+    "path": "shard4/results/task_201_strict.log",
+    "sha256": "f2cb831d3b295d2c665d35ca88d517d8709fee803994353b0daf0069a9f96eaa"
+   },
+   {
+    "path": "shard4/results/task_202_loose.json",
+    "sha256": "856609b212337c5f130974617f8bb69033de2d8af97ce040272d250aee205d61"
+   },
+   {
+    "path": "shard4/results/task_202_loose.log",
+    "sha256": "98bbeccd66a15f1163dc6534e04c87ce729cdcbf25472f70d6f8a4613e5be376"
+   },
+   {
+    "path": "shard4/results/task_202_strict.json",
+    "sha256": "f38ccaceeec1d01b77eb320790fb7b3d8fc00d36556c7956a7e3f59222a88dd7"
+   },
+   {
+    "path": "shard4/results/task_202_strict.log",
+    "sha256": "33a36e13080558e6335b70f29844e345c09b9901ddd4448054dd2758570f5370"
+   },
+   {
+    "path": "shard4/results/task_203_loose.json",
+    "sha256": "2d36310acdd7fbbd01b70e9f20a4739cf65b53c57316f1d8d588c11033738076"
+   },
+   {
+    "path": "shard4/results/task_203_loose.log",
+    "sha256": "d41590141d10c4b6519e9164cbb2b8e56f6d9bb40383a53417babde3145dbea0"
+   },
+   {
+    "path": "shard4/results/task_203_strict.json",
+    "sha256": "b9acda8d8e664349575c12c91f1173db1888f5d09972050b2c77795f72f4fcd0"
+   },
+   {
+    "path": "shard4/results/task_203_strict.log",
+    "sha256": "b10a6396f0a3d5f80caaeb9d4480b3bb8d375aa25cea8762e908256b6994ad8b"
+   },
+   {
+    "path": "shard4/results/task_204_loose.json",
+    "sha256": "ae58678d8bcd641e596ed6053f841a88834c6d0a60cd2f3dfcb9b441fff73e63"
+   },
+   {
+    "path": "shard4/results/task_204_loose.log",
+    "sha256": "5f10b6c86adaf38e657545dca3dd4e62124437b216d41145d10ade1c544f3114"
+   },
+   {
+    "path": "shard4/results/task_204_strict.json",
+    "sha256": "c70a54e1d6a2cba3a73a284cb00f604784cfb6567ca4452ad49e613232f6f9d6"
+   },
+   {
+    "path": "shard4/results/task_204_strict.log",
+    "sha256": "1d371976f8b9288a40fb7036ac76f714ea58603f04a52873b960841f173192fe"
+   },
+   {
+    "path": "shard4/results/task_205_loose.json",
+    "sha256": "814be380e0979bd024aff7b905356e4164088489844d9f56c4d11333e044ec73"
+   },
+   {
+    "path": "shard4/results/task_205_loose.log",
+    "sha256": "3ef5d9419b1afb3b0d40f727240aa9bf830a567f8ded8cd76700bb95ccd5dca0"
+   },
+   {
+    "path": "shard4/results/task_205_strict.json",
+    "sha256": "a6dba2ca2ecb5b506cac0651952d02c184fd84038dba568f0edadd9677463b12"
+   },
+   {
+    "path": "shard4/results/task_205_strict.log",
+    "sha256": "82052d9aae43a009a3ef2734daaa60052c566682e8a3d55fa1b912bfd802df0d"
+   },
+   {
+    "path": "shard4/results/task_206_loose.json",
+    "sha256": "b97f8ec17a7af8631b2c56a1ce1054508873bbed2c30418ea4bc26cefeffa14a"
+   },
+   {
+    "path": "shard4/results/task_206_loose.log",
+    "sha256": "5f1f0fece1c33f62698671eed3f33531ab440a0d618c7298866bb4a66f1ac668"
+   },
+   {
+    "path": "shard4/results/task_206_strict.json",
+    "sha256": "517c93c58c9672b333c3abc5b6a04c998a656f2b227ed0c1006f7c090209fad4"
+   },
+   {
+    "path": "shard4/results/task_206_strict.log",
+    "sha256": "298c32b816446a9d2b2f5d2d95b09ef23ea6dfec8fd5f60fdc1e1940bdbeb91d"
+   }
+  ],
+  "matrix_conservation": {
+   "recorded": 5600,
+   "evaluable": 3293,
+   "excluded_multiple": 2271,
+   "excluded_missing": 36
+  },
+  "legacy_metadata": {
+   "source_sha256": "30de954cefa71d72e10b5087d36b43bfc24ae479e614daa7bc1f79407661844a",
+   "evaluator_sha256": "b87183ca3ddb25ee97d3b14c00291e356773130e5b9e3dde484ee79529d94ade",
+   "regeneration_note": "Excluded counts for all four protocol variants (cond_A/B/C, full_A) were recomputed from replay_pool_provenance.json so that every protocol cell satisfies n_evaluable + excluded_multiple_attempts + excluded_missing_log = n_recorded. The source/evaluator hashes above identify the current code; the original cond_A numbers were produced by the 2026-11-27 run of an earlier revision."
+  },
+  "historical_generation": {
+   "status": "Historical generating-code identity is not authenticated.",
+   "reported_run_date": "2026-11-27",
+   "scope": "Existing hit counts for all four protocols are preserved, not regenerated by this script.",
+   "legacy_hash_meaning": "Previously overwritten source/evaluator hashes identify then-current code, not certified original generator bytes."
+  },
+  "current_reproduction_code": {
+   "replay": {
+    "path": "ellm_code/p04_replay_abcd.py",
+    "sha256": "30de954cefa71d72e10b5087d36b43bfc24ae479e614daa7bc1f79407661844a"
+   },
+   "evaluator": {
+    "path": "ellm_code/review_common.py",
+    "sha256": "b87183ca3ddb25ee97d3b14c00291e356773130e5b9e3dde484ee79529d94ade"
+   }
+  },
+  "current_reproduction_code_scope": "Reference hashes only; no replay/evaluator execution by this postprocessor.",
+  "postprocessing_history": [
+   {
+    "operation": "Status-derived exclusion counts and S3c table regeneration; all hit counts preserved.",
+    "at_utc": "2026-11-29T03:27:03.667359+00:00",
+    "input_result_sha256": "dfec3a56eaff7e25a6c4f9fb0b59669a76773e69660f20e75825ce58bb017592",
+    "input_pool_sha256": "c57922a3e881f8982765c6e395e6c0e90323b19140f6104e8639bc08796343f7",
+    "postprocessor_sha256": "d0dc79b1676f0fd4f921e525aabcef030eebd1b2969d89507b303e3edfe375de",
+    "changed_count_fields": []
+   }
+  ]
+ }
+}

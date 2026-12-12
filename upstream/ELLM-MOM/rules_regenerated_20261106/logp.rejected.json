@@ -1,0 +1,692 @@
+[
+  {
+    "id": "R137",
+    "edit_op": "transform: OCH3 → *[C@@H](CC(=O)O)C(=O)O",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OCH3 with the dicarboxylic acid fragment *[C@@H](CC(=O)O)C(=O)O introduces two COOH groups, increasing polar surface area and hydrogen bonding with water and decreasing neutral-species logP. Deprotonation of these acids additionally lowers pH-dependent logD.",
+    "confidence": 2
+  },
+  {
+    "id": "R141",
+    "edit_op": "transform: CHO → *C(=O)CCCCC",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with the ketone fragment *C(=O)CCCCC retains one carbonyl H-bond acceptor while adding a five-carbon alkyl chain. The increased nonpolar surface and molecular volume favor octanol partitioning and increase logP.",
+    "confidence": 3
+  },
+  {
+    "id": "R143",
+    "edit_op": "transform: OCH3 → *CC=O",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OCH3 with the aldehyde-containing fragment *CC=O retains one H-bond acceptor but introduces a more strongly dipolar carbonyl and greater oxygen-associated polar surface area. These changes support a context-dependent decrease in logP through stronger aqueous solvation.",
+    "confidence": 2
+  },
+  {
+    "id": "R144",
+    "edit_op": "transform: CONH2 → *N",
+    "smarts_trigger": [
+      "CONH2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CONH2 with the primary amino group *N removes the amide carbonyl and lowers polar surface area, supporting increased neutral-species logP through reduced hydration. The effect is context-dependent because protonation of *N increases hydration and lowers pH-dependent logD.",
+    "confidence": 3
+  },
+  {
+    "id": "R146",
+    "edit_op": "transform: CHO → *O[P@@](=O)(O)O[P@@](=O)(O)OP(=O)(O)O",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing CHO with the triphosphate ester *O[P@@](=O)(O)O[P@@](=O)(O)OP(=O)(O)O introduces numerous polar oxygens and acidic OH groups, greatly increasing hydrogen bonding and polar surface area and decreasing neutral-species logP. Multiple phosphate deprotonations further strengthen hydration and lower pH-dependent logD.",
+    "confidence": 1
+  },
+  {
+    "id": "R151",
+    "edit_op": "transform: COOCH3 → *[C@H](CCC(=O)O)C(=O)O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with the dicarboxylic acid fragment *[C@H](CCC(=O)O)C(=O)O adds a second carboxyl group and introduces two acidic H-bond donors, increasing polar surface area and supporting decreased neutral-species logP despite additional alkyl carbons. Carboxylate formation further lowers pH-dependent logD.",
+    "confidence": 2
+  },
+  {
+    "id": "R152",
+    "edit_op": "transform: CHO → *OC(F)(F)F",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with the trifluoromethoxy group *OC(F)(F)F removes a strongly dipolar carbonyl and adds fluorinated, non-H-bond-donating surface. The larger fluorinated volume and reduced oxygen-associated polar surface favor octanol partitioning and increase logP.",
+    "confidence": 3
+  },
+  {
+    "id": "R154",
+    "edit_op": "transform: COOCH3 → *C1C[C@@H](O)C[C@H](O)C1=C",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing COOCH3 with the methylenecyclohexanediol fragment *C1C[C@@H](O)C[C@H](O)C1=C substantially enlarges the nonpolar carbon framework while retaining only two oxygen atoms. The requested increase in logP is context-dependent because the two alcohol OH groups add H-bond donation that opposes the hydrophobic contribution of the ring.",
+    "confidence": 1
+  },
+  {
+    "id": "R157",
+    "edit_op": "transform: OCH3 → COO",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OCH3 with COO, interpreted as a carboxyl group, introduces a carbonyl oxygen and an acidic H-bond donor, increasing polar surface area and hydration and decreasing neutral-species logP. Carboxyl ionization additionally lowers pH-dependent logD.",
+    "confidence": 3
+  },
+  {
+    "id": "R158",
+    "edit_op": "transform: CONH2 → *[C@H]1CCCNC1",
+    "smarts_trigger": [
+      "CONH2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CONH2 with the piperidine ring *[C@H]1CCCNC1 removes the amide carbonyl and adds substantial nonpolar methylene surface, increasing neutral-species logP. The basic ring nitrogen increases protonation and aqueous hydration at acidic pH, making the corresponding logD change context-dependent.",
+    "confidence": 3
+  },
+  {
+    "id": "R160",
+    "edit_op": "transform: CHO → *C(=O)CO",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing CHO with the hydroxymethyl ketone *C(=O)CO retains a carbonyl acceptor and adds an alcohol H-bond donor and acceptor. The increased polar surface area and hydration decrease logP despite the additional carbon.",
+    "confidence": 3
+  },
+  {
+    "id": "R168",
+    "edit_op": "transform: CHO → *C(=O)CC",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with the ethyl ketone *C(=O)CC retains one carbonyl H-bond acceptor while adding two nonpolar carbons. This increases hydrophobic surface without increasing H-bond donor count, raising logP.",
+    "confidence": 4
+  },
+  {
+    "id": "R169",
+    "edit_op": "transform: COOCH3 → *O[P@](=O)(O)O[P@@](=O)(O)OP(=O)(O)O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with the triphosphate group *O[P@](=O)(O)O[P@@](=O)(O)OP(=O)(O)O introduces numerous polar oxygens and acidic H-bond donors, greatly increasing hydration and decreasing logP. Multiple phosphate ionizations further lower pH-dependent logD.",
+    "confidence": 1
+  },
+  {
+    "id": "R172",
+    "edit_op": "transform: NO2 → *N1CCC(C)CC1",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing NO2 with the 4-methylpiperidin-1-yl ring *N1CCC(C)CC1 removes two polar oxygens and adds substantial nonpolar ring and methyl surface, increasing neutral-species logP. The ring nitrogen introduces basicity, so protonation makes the pH-dependent logD change context-dependent.",
+    "confidence": 3
+  },
+  {
+    "id": "R174",
+    "edit_op": "transform: NO2 → *[N+](C)(C)C",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NO2 with the trimethylammonium group *[N+](C)(C)C introduces a permanent positive charge whose strong ion–dipole hydration outweighs the three methyl groups, decreasing apparent logP. Partitioning is context-dependent on counterion and ion pairing, and a neutral-species logP is not directly applicable to this permanently charged product.",
+    "confidence": 2
+  },
+  {
+    "id": "R175",
+    "edit_op": "transform: OCH3 → *O[P@](=O)(O)OP(=O)(O)O",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OCH3 with the diphosphate group *O[P@](=O)(O)OP(=O)(O)O removes a hydrophobic methyl group and introduces multiple polar oxygens and acidic H-bond donors, decreasing logP through increased hydration. Phosphate ionization additionally lowers pH-dependent logD.",
+    "confidence": 2
+  },
+  {
+    "id": "R176",
+    "edit_op": "transform: COOCH3 → *C(=O)CCCCCCCCCCCCCCC",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing COOCH3 with the long-chain ketone *C(=O)CCCCCCCCCCCCCCC removes the ester alkoxy oxygen and introduces extensive nonpolar alkyl surface. Reduced H-bond acceptance together with the much larger hydrocarbon chain strongly increases logP.",
+    "confidence": 1
+  },
+  {
+    "id": "R177",
+    "edit_op": "transform: NO2 → *N",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NO2 with *N (a primary amino group, NH2) introduces H-bond donation and replaces the strongly electron-withdrawing nitro group with a resonance-donating amine, favoring hydration and decreasing logP. The magnitude is context-dependent because the replacement also reduces polar surface area.",
+    "confidence": 5
+  },
+  {
+    "id": "R180",
+    "edit_op": "transform: CHO → *O[P@](=O)(O)O[P@@](=O)(O)OP(=O)(O)O",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing CHO with *O[P@](=O)(O)O[P@@](=O)(O)OP(=O)(O)O installs an oxygen-linked triphosphate group with multiple acidic OH groups and phosphoryl H-bond acceptors. The large increase in TPSA and hydrogen-bonding capacity decreases logP, while ionization further lowers pH-dependent logD.",
+    "confidence": 2
+  },
+  {
+    "id": "R181",
+    "edit_op": "transform: COOCH3 → *CC(C)=O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing COOCH3 with *CC(C)=O installs a 2-oxopropyl ketone, retaining a carbonyl H-bond acceptor but removing the ester oxygen and adding nonpolar carbon surface. A decrease in logP is context-dependent and not the intrinsic expectation, because the reduced TPSA generally favors increased logP.",
+    "confidence": 2
+  },
+  {
+    "id": "R184",
+    "edit_op": "transform: COOCH3 → *[C@@H](CCC(=O)O)C(=O)O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with *[C@@H](CCC(=O)O)C(=O)O introduces two carboxylic acid groups, increasing H-bond donation and TPSA sufficiently to favor decreased logP despite the added hydrocarbon chain. Deprotonation of these acids further lowers pH-dependent logD.",
+    "confidence": 2
+  },
+  {
+    "id": "R186",
+    "edit_op": "transform: OCH3 → *OP(=O)(O)O",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OCH3 with *OP(=O)(O)O installs a phosphate monoester, removing a hydrophobic methyl group and adding acidic OH groups and a phosphoryl H-bond acceptor. Increased TPSA and hydrogen bonding decrease logP, with phosphate ionization further lowering pH-dependent logD.",
+    "confidence": 4
+  },
+  {
+    "id": "R189",
+    "edit_op": "transform: COOCH3 → *[C@H](C(=O)O)[C@@H](C)O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with *[C@H](C(=O)O)[C@@H](C)O introduces a carboxylic acid and a secondary alcohol, increasing H-bond donation and TPSA. These additional hydration sites decrease logP despite the added carbon surface, and acid ionization further lowers pH-dependent logD.",
+    "confidence": 2
+  },
+  {
+    "id": "R195",
+    "edit_op": "transform: COOCH3 → *OCP(=O)(O)O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with *OCP(=O)(O)O installs a phosphonomethoxy group containing two acidic OH groups, a phosphoryl H-bond acceptor, and an ether oxygen. Increased TPSA and hydrogen bonding decrease logP, with phosphonic acid ionization further lowering pH-dependent logD.",
+    "confidence": 3
+  },
+  {
+    "id": "R196",
+    "edit_op": "transform: COOCH3 → *[C@H]1CCC(=O)NC1=O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with *[C@H]1CCC(=O)NC1=O installs a glutarimide ring containing two carbonyl H-bond acceptors and an imide NH donor. Its increased TPSA and strong carbonyl dipoles favor hydration and decreased logP despite the added saturated ring carbons.",
+    "confidence": 3
+  },
+  {
+    "id": "R197",
+    "edit_op": "transform: NO2 → *[C@@H]1CCCN1",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NO2 with the pyrrolidin-2-yl group *[C@@H]1CCCN1 introduces a secondary amine H-bond donor and acceptor that supports hydration and a context-dependent decrease in neutral-species logP. Protonation of the pyrrolidine nitrogen additionally lowers pH-dependent logD, which is distinct from logP.",
+    "confidence": 2
+  },
+  {
+    "id": "R200",
+    "edit_op": "transform: CHO → *[C@@H](CC(=O)O)C(=O)O",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing CHO with the substituted succinic acid fragment *[C@@H](CC(=O)O)C(=O)O introduces two carboxylic acids, increasing oxygen content, H-bond donation, and polar surface area to decrease neutral-species logP. Carboxylate formation above the acid pKa values further lowers logD.",
+    "confidence": 1
+  },
+  {
+    "id": "R201",
+    "edit_op": "transform: CHO → *C(=O)C1=C(O)CCCC1=O",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing CHO with *C(=O)C1=C(O)CCCC1=O adds an enol OH and another carbonyl, increasing H-bonding capacity and polar surface area to favor decreased logP. This decrease is context-dependent because the added carbon ring and intramolecular hydrogen bonding counteract the added polarity.",
+    "confidence": 1
+  },
+  {
+    "id": "R210",
+    "edit_op": "transform: OCH3 → *CCCCC(=O)O",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OCH3 with *CCCCC(=O)O adds a four-methylene spacer terminating in a carboxylic acid, with the increased hydrocarbon surface favoring higher neutral-species logP. This increase is context-dependent because the acid adds H-bonding capacity, and its ionization lowers logD rather than intrinsic logP.",
+    "confidence": 2
+  },
+  {
+    "id": "R213",
+    "edit_op": "transform: COOCH3 → *S(C)(=O)=O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with the methylsulfonyl group *S(C)(=O)=O introduces strongly polarized sulfone bonds and two sulfonyl oxygen H-bond acceptors, increasing hydration and favoring decreased logP. The methylsulfonyl group also has greater polar surface area than the methyl ester.",
+    "confidence": 3
+  },
+  {
+    "id": "R218",
+    "edit_op": "transform: CHO → *O[P@@](=O)(O)O[P@](=O)(O)OP(=O)(O)O",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing CHO with *O[P@@](=O)(O)O[P@](=O)(O)OP(=O)(O)O introduces a triphosphate group with multiple hydrogen-bonding oxygens and acidic OH groups, greatly increasing polar surface area and decreasing logP. Its extensive ionization further decreases pH-dependent logD.",
+    "confidence": 2
+  },
+  {
+    "id": "R219",
+    "edit_op": "transform: CONH2 → NMe2",
+    "smarts_trigger": [
+      "CONH2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CONH2 with NMe2 removes an amide carbonyl and NH hydrogen-bond donors while adding two nonpolar methyl groups, increasing neutral-species logP. Protonation of the more basic NMe2 group affects logD rather than intrinsic logP.",
+    "confidence": 3
+  },
+  {
+    "id": "R221",
+    "edit_op": "transform: COOCH3 → *N1C(=O)c2ccccc2C1=O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing COOCH3 with *N1C(=O)c2ccccc2C1=O introduces a rigid phthalimide containing an additional fused benzene ring. The larger nonpolar aromatic surface increases logP despite the polarity of its two imide carbonyls.",
+    "confidence": 3
+  },
+  {
+    "id": "R222",
+    "edit_op": "transform: CONH2 → NO2",
+    "smarts_trigger": [
+      "CONH2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CONH2 with NO2 eliminates amide NH hydrogen-bond donation while retaining an electron-withdrawing, polar group, shifting partitioning toward the organic phase and increasing logP. The magnitude is context-dependent because NO2 retains substantial polar surface area.",
+    "confidence": 3
+  },
+  {
+    "id": "R223",
+    "edit_op": "transform: OCH3 → *C(C)(C)C(=O)O",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OCH3 with *C(C)(C)C(=O)O adds a gem-dimethyl carbon framework whose nonpolar surface favors increased neutral-species logP despite the hydrogen-bonding carboxylic acid. This increase is context-dependent, and carboxylate formation instead lowers pH-dependent logD.",
+    "confidence": 2
+  },
+  {
+    "id": "R225",
+    "edit_op": "transform: OCH3 → *[C@H](C)CCCC(C)(C)O",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OCH3 with *[C@H](C)CCCC(C)(C)O introduces a much larger branched hydrocarbon framework while retaining only one oxygen. The expanded nonpolar surface outweighs hydrogen bonding from the terminal tertiary alcohol, increasing logP.",
+    "confidence": 2
+  },
+  {
+    "id": "R226",
+    "edit_op": "transform: OCH3 → *[C@H](O)[C@H](O)CO",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OCH3 with *[C@H](O)[C@H](O)CO introduces a triol with three hydrogen-bond donors and three acceptors. Its increased polar surface and hydration outweigh the additional carbon surface, decreasing logP.",
+    "confidence": 2
+  },
+  {
+    "id": "R228",
+    "edit_op": "transform: COOCH3 → *OC",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with *OC gives a methoxy group and removes the ester carbonyl, reducing molecular volume but also removing a hydrogen-bond acceptor. A decrease in logP is context-dependent and requires the reduction in organic-phase dispersion interactions to outweigh the loss of carbonyl-mediated hydration.",
+    "confidence": 3
+  },
+  {
+    "id": "R230",
+    "edit_op": "transform: OCH3 → *O[P@@](=O)(O)O[P@@](=O)(O)OP(=O)(O)O",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OCH3 with *O[P@@](=O)(O)O[P@@](=O)(O)OP(=O)(O)O removes a methyl group and introduces an oxygen-rich triphosphate with multiple hydrogen-bonding sites, decreasing logP. Ionization of its acidic phosphate OH groups further decreases pH-dependent logD.",
+    "confidence": 2
+  },
+  {
+    "id": "R231",
+    "edit_op": "transform: CHO → *CC=O",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with *CC=O inserts a methylene between the scaffold and the aldehyde while retaining one carbonyl hydrogen-bond acceptor. The added nonpolar carbon surface increases logP without adding polar surface area.",
+    "confidence": 3
+  },
+  {
+    "id": "R234",
+    "edit_op": "transform: COOCH3 → *N1C(=O)CCC1=O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with *N1C(=O)CCC1=O introduces an N-substituted succinimide with two strongly polar carbonyls instead of a methyl ester. Increased carbonyl-mediated hydration favors a context-dependent decrease in logP despite the larger cyclic carbon framework.",
+    "confidence": 3
+  },
+  {
+    "id": "R235",
+    "edit_op": "transform: OCH3 → *C(C)(C)O",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OCH3 with *C(C)(C)O introduces a tertiary alcohol hydrogen-bond donor while retaining an oxygen acceptor, strengthening hydration. A decrease in logP is context-dependent because the two methyl groups and larger carbon framework increase nonpolar surface and oppose this effect.",
+    "confidence": 3
+  },
+  {
+    "id": "R236",
+    "edit_op": "transform: OCH3 → *C(O)C(=O)O",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OCH3 with *C(O)C(=O)O introduces an alpha-hydroxy carboxylic acid, adding hydrogen-bond donors and increasing oxygen-rich polar surface area to decrease logP. Carboxylic acid ionization further lowers pH-dependent logD.",
+    "confidence": 3
+  },
+  {
+    "id": "R239",
+    "edit_op": "transform: OCH3 → *CC(=O)O",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OCH3 with CC(=O)O introduces a carboxylic acid with an H-bond donor and a strongly polar carbonyl, increasing hydration and decreasing neutral-species logP. Carboxylate formation above the acid's pKa additionally lowers pH-dependent logD.",
+    "confidence": 4
+  },
+  {
+    "id": "R245",
+    "edit_op": "transform: CHO → *C(=O)CCCCCCCCCCCCC",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with C(=O)CCCCCCCCCCCCC retains a carbonyl H-bond acceptor while adding a long hydrocarbon chain. The large increase in nonpolar surface strongly favors organic-phase partitioning and increases logP.",
+    "confidence": 2
+  },
+  {
+    "id": "R246",
+    "edit_op": "transform: COOCH3 → *[C@@H]1SC[C@@H]2NC(=O)N[C@@H]21",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with [C@@H]1SC[C@@H]2NC(=O)N[C@@H]21 introduces a fused cyclic urea–thioether system with two NH H-bond donors and a strongly polar urea carbonyl. These hydration-promoting features favor decreased logP, although the net decrease is context-dependent because the fused ring also adds nonpolar surface.",
+    "confidence": 1
+  },
+  {
+    "id": "R249",
+    "edit_op": "transform: OCH3 → *OC(F)(F)F",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OCH3 with OC(F)(F)F creates a trifluoromethoxy group with greater molecular volume and lipophilic fluorinated surface. The electron-withdrawing CF3 group also weakens the ether oxygen's H-bond basicity, favoring organic-phase partitioning and increasing logP.",
+    "confidence": 5
+  },
+  {
+    "id": "R250",
+    "edit_op": "transform: OCH3 → *O[P@@](=O)(O)O[P@](=O)(O)OP(=O)(O)O",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OCH3 with O[P@@](=O)(O)O[P@](=O)(O)OP(=O)(O)O removes a hydrophobic methyl group and introduces a triphosphate group rich in polar oxygens and acidic OH groups, decreasing logP through stronger hydration. Multiple phosphate ionizations further lower pH-dependent logD.",
+    "confidence": 1
+  },
+  {
+    "id": "R257",
+    "edit_op": "transform: NO2 → *C1CCNCC1",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NO2 with the piperidine group *C1CCNCC1 introduces an NH hydrogen-bond donor and a basic nitrogen that strengthens aqueous interactions. A decrease in neutral-species logP is context-dependent because the added hydrocarbon ring opposes hydration; protonation more directly decreases pH-dependent logD.",
+    "confidence": 3
+  },
+  {
+    "id": "R259",
+    "edit_op": "transform: CHO → *C(=O)CCCCCCC",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with the ketone *C(=O)CCCCCCC adds a seven-carbon alkyl chain while retaining one carbonyl hydrogen-bond acceptor. The large increase in nonpolar surface without additional hydrogen-bonding capacity increases logP.",
+    "confidence": 3
+  },
+  {
+    "id": "R260",
+    "edit_op": "transform: COOCH3 → *S(=O)(=O)CC",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with the ethylsulfonyl group *S(=O)(=O)CC introduces two strongly polar sulfone oxygens and increases TPSA. Their hydration favors decreased logP despite the ethyl group's nonpolar surface.",
+    "confidence": 3
+  },
+  {
+    "id": "R261",
+    "edit_op": "transform: NO2 → CN",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NO2 with cyano CN removes the larger, more polarizable nitro group while retaining a strongly dipolar hydrogen-bond acceptor. The specified decrease in logP is context-dependent because CN also has lower TPSA and fewer acceptor atoms than NO2.",
+    "confidence": 4
+  },
+  {
+    "id": "R262",
+    "edit_op": "transform: CONH2 → *C1CCN(C)CC1",
+    "smarts_trigger": [
+      "CONH2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CONH2 with N-methylpiperidine *C1CCN(C)CC1 removes the amide carbonyl and NH donors while adding substantial saturated hydrocarbon surface. Reduced neutral-state polarity and increased nonpolar surface increase logP, although amine protonation lowers pH-dependent logD.",
+    "confidence": 3
+  },
+  {
+    "id": "R263",
+    "edit_op": "transform: NO2 → *N1CCCC1",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing NO2 with pyrrolidin-1-yl *N1CCCC1 removes two polar nitro oxygens and adds four methylene groups. The increased nonpolar surface and reduced TPSA increase neutral-species logP.",
+    "confidence": 4
+  },
+  {
+    "id": "R264",
+    "edit_op": "transform: COOCH3 → *C(C)=O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with acetyl *C(C)=O retains a strongly dipolar carbonyl acceptor but removes the ester alkoxy oxygen. The specified decrease in logP is context-dependent: stronger ketone-carbonyl hydration favors it, whereas the reduced TPSA opposes it.",
+    "confidence": 3
+  },
+  {
+    "id": "R267",
+    "edit_op": "transform: COOCH3 → *C(=O)CCCCCCC",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing COOCH3 with the ketone *C(=O)CCCCCCC removes an ester oxygen and replaces the methoxy group with a seven-carbon alkyl chain. Lower TPSA and substantially greater nonpolar surface increase logP.",
+    "confidence": 3
+  },
+  {
+    "id": "R270",
+    "edit_op": "transform: CHO → *CC(=O)O",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing CHO with the carboxymethyl group *CC(=O)O introduces a carboxylic acid OH donor and increases TPSA despite adding a methylene. Stronger hydration decreases neutral-species logP, and carboxylate formation above the acid pKa further lowers pH-dependent logD.",
+    "confidence": 4
+  },
+  {
+    "id": "R271",
+    "edit_op": "transform: COOCH3 → OCF3",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing COOCH3 with OCF3 removes the ester carbonyl and reduces oxygen-based hydrogen-bond acceptor capacity and TPSA. The fluorinated trifluoromethoxy surface and weaker aqueous hydrogen bonding favor organic-phase partitioning, increasing logP.",
+    "confidence": 4
+  },
+  {
+    "id": "R272",
+    "edit_op": "transform: CHO → *C(=O)C(C)C",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with the isopropyl ketone *C(=O)C(C)C adds a branched three-carbon alkyl group while retaining one carbonyl acceptor. Increased nonpolar surface without increased TPSA raises logP.",
+    "confidence": 4
+  },
+  {
+    "id": "R273",
+    "edit_op": "transform: OCH3 → *[C@H](CCC(=O)O)C(=O)O",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OCH3 with the dicarboxylic acid substituent *[C@H](CCC(=O)O)C(=O)O introduces two acid OH donors and two carbonyl acceptors. The substantial increase in TPSA and hydration decreases neutral-species logP despite the larger carbon skeleton, while ionization further lowers pH-dependent logD.",
+    "confidence": 2
+  },
+  {
+    "id": "R274",
+    "edit_op": "transform: OCH3 → *C(=O)C(C)C",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OCH3 with the isopropyl ketone *C(=O)C(C)C adds three carbons overall while retaining a single oxygen acceptor. The expanded branched hydrocarbon surface outweighs the carbonyl's stronger polarity, increasing logP.",
+    "confidence": 3
+  },
+  {
+    "id": "R276",
+    "edit_op": "transform: COOCH3 → *C1C[C@@H](O)C(=C)[C@H](O)C1",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing COOCH3 with the methylenecyclohexanediol group *C1C[C@@H](O)C(=C)[C@H](O)C1 expands the nonpolar carbon framework and removes the ester carbonyl. The larger hydrocarbon surface favors increased logP, with the net effect context-dependent because the two OH groups introduce hydrogen-bond donation and stronger hydration.",
+    "confidence": 1
+  },
+  {
+    "id": "R284",
+    "edit_op": "transform: CHO → *[C@H]1CCCO1",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with the tetrahydrofuran-2-yl ring *[C@H]1CCCO1 adds saturated hydrocarbon surface while retaining one oxygen H-bond acceptor. The larger nonpolar surface and replacement of the strongly dipolar aldehyde carbonyl with an ether favor increased logP.",
+    "confidence": 3
+  },
+  {
+    "id": "R285",
+    "edit_op": "transform: CHO → *[C@H](C)C(=O)O",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with *[C@H](C)C(=O)O adds a methyl-bearing carbon framework that favors increased neutral-species logP through greater nonpolar surface. This increase is context-dependent because the carboxylic acid adds polarity and H-bond donation, and its ionization lowers pH-dependent logD.",
+    "confidence": 3
+  },
+  {
+    "id": "R291",
+    "edit_op": "transform: CHO → *CCCO",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CHO with the 3-hydroxypropyl group *CCCO adds two carbons and greater nonpolar surface, favoring increased logP. This increase is context-dependent because the terminal alcohol introduces H-bond donation and retains oxygen-mediated H-bond acceptance, strengthening hydration.",
+    "confidence": 3
+  },
+  {
+    "id": "R293",
+    "edit_op": "transform: NO2 → *N(C)C",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing NO2 with the dimethylamino group *N(C)C removes two polar nitro oxygens and adds two nonpolar methyl groups, favoring increased neutral-species logP through lower polar surface area and greater hydrocarbon surface. The increase is context-dependent because the dimethylamino nitrogen introduces basicity, and protonation lowers pH-dependent logD.",
+    "confidence": 4
+  },
+  {
+    "id": "R297",
+    "edit_op": "transform: CHO → *O[P@](=O)(O)OP(=O)(O)O",
+    "smarts_trigger": [
+      "CHO"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing CHO with the diphosphate group *O[P@](=O)(O)OP(=O)(O)O introduces multiple polar oxygen atoms and acidic OH groups, greatly increasing polar surface area and hydrogen bonding with water and decreasing neutral-species logP. Deprotonation of the diphosphate additionally lowers pH-dependent logD.",
+    "confidence": 1
+  },
+  {
+    "id": "R298",
+    "edit_op": "transform: NO2 → *N1CCCCCC1",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing NO2 with the azepan-1-yl group *N1CCCCCC1 removes two polar oxygens and introduces six aliphatic carbons, increasing nonpolar surface area and neutral-species logP. The effect is context-dependent because protonation of the basic azepane nitrogen increases hydration and lowers pH-dependent logD.",
+    "confidence": 3
+  },
+  {
+    "id": "R299",
+    "edit_op": "transform: CONH2 → *CC#N",
+    "smarts_trigger": [
+      "CONH2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing CONH2 with the cyanomethyl group *CC#N removes amide hydrogen-bond donation, lowers polar surface area, and introduces a nonpolar methylene while retaining a nitrile hydrogen-bond acceptor. Reduced aqueous hydration and increased hydrocarbon surface increase logP.",
+    "confidence": 4
+  }
+]

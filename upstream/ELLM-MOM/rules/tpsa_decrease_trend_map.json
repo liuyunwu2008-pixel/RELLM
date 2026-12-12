@@ -1,0 +1,8 @@
+{
+  "increases polarity": -1,
+  "decreases polarity": 1,
+  "adds hydrogen bond donor": -1,
+  "removes hydrogen bond donor": 1,
+  "adds hydrogen bond acceptor": -1,
+  "removes hydrogen bond acceptor": 1
+}

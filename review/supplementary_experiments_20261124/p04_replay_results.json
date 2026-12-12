@@ -1,0 +1,3843 @@
+{
+ "settings": {
+  "101_loose": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 194,
+      "rate": 97.0
+     },
+     "B": {
+      "hits": 195,
+      "rate": 97.5
+     },
+     "C": {
+      "hits": 198,
+      "rate": 99.0
+     },
+     "D": {
+      "hits": 199,
+      "rate": 99.5
+     }
+    },
+    "empty_rounds": 9,
+    "chatmol_reinserted": 158,
+    "real_D": {
+     "hits": 195,
+     "rate": 97.5,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 195,
+      "rate": 97.5
+     },
+     "B": {
+      "hits": 196,
+      "rate": 98.0
+     },
+     "C": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 9,
+    "chatmol_reinserted": 158,
+    "real_D": {
+     "hits": 195,
+     "rate": 97.5,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 195,
+      "rate": 97.5
+     },
+     "B": {
+      "hits": 196,
+      "rate": 98.0
+     },
+     "C": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 9,
+    "chatmol_reinserted": 158,
+    "real_D": {
+     "hits": 195,
+     "rate": 97.5,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 194,
+      "rate": 97.0
+     },
+     "B": {
+      "hits": 195,
+      "rate": 97.5
+     },
+     "C": {
+      "hits": 198,
+      "rate": 99.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 9,
+    "chatmol_reinserted": 158,
+    "real_D": {
+     "hits": 195,
+     "rate": 97.5,
+     "n": 200
+    }
+   }
+  },
+  "101_strict": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 188,
+      "rate": 94.0
+     },
+     "B": {
+      "hits": 190,
+      "rate": 95.0
+     },
+     "C": {
+      "hits": 197,
+      "rate": 98.5
+     },
+     "D": {
+      "hits": 199,
+      "rate": 99.5
+     }
+    },
+    "empty_rounds": 31,
+    "chatmol_reinserted": 153,
+    "real_D": {
+     "hits": 191,
+     "rate": 95.5,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 188,
+      "rate": 94.0
+     },
+     "B": {
+      "hits": 192,
+      "rate": 96.0
+     },
+     "C": {
+      "hits": 196,
+      "rate": 98.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 31,
+    "chatmol_reinserted": 153,
+    "real_D": {
+     "hits": 191,
+     "rate": 95.5,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 188,
+      "rate": 94.0
+     },
+     "B": {
+      "hits": 192,
+      "rate": 96.0
+     },
+     "C": {
+      "hits": 196,
+      "rate": 98.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 31,
+    "chatmol_reinserted": 153,
+    "real_D": {
+     "hits": 191,
+     "rate": 95.5,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 188,
+      "rate": 94.0
+     },
+     "B": {
+      "hits": 190,
+      "rate": 95.0
+     },
+     "C": {
+      "hits": 197,
+      "rate": 98.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 31,
+    "chatmol_reinserted": 153,
+    "real_D": {
+     "hits": 191,
+     "rate": 95.5,
+     "n": 200
+    }
+   }
+  },
+  "102_loose": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "B": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "C": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 2,
+    "chatmol_reinserted": 152,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 198,
+      "rate": 99.0
+     },
+     "B": {
+      "hits": 198,
+      "rate": 99.0
+     },
+     "C": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "D": {
+      "hits": 199,
+      "rate": 99.5
+     }
+    },
+    "empty_rounds": 4,
+    "chatmol_reinserted": 152,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 186,
+      "rate": 93.0
+     },
+     "B": {
+      "hits": 189,
+      "rate": 94.5
+     },
+     "C": {
+      "hits": 187,
+      "rate": 93.5
+     },
+     "D": {
+      "hits": 190,
+      "rate": 95.0
+     }
+    },
+    "empty_rounds": 22,
+    "chatmol_reinserted": 152,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "B": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "C": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 2,
+    "chatmol_reinserted": 152,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   }
+  },
+  "102_strict": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 196,
+      "rate": 98.0
+     },
+     "B": {
+      "hits": 197,
+      "rate": 98.5
+     },
+     "C": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 5,
+    "chatmol_reinserted": 150,
+    "real_D": {
+     "hits": 198,
+     "rate": 99.0,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 183,
+      "rate": 91.5
+     },
+     "B": {
+      "hits": 187,
+      "rate": 93.5
+     },
+     "C": {
+      "hits": 185,
+      "rate": 92.5
+     },
+     "D": {
+      "hits": 189,
+      "rate": 94.5
+     }
+    },
+    "empty_rounds": 26,
+    "chatmol_reinserted": 150,
+    "real_D": {
+     "hits": 198,
+     "rate": 99.0,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 160,
+      "rate": 80.0
+     },
+     "B": {
+      "hits": 167,
+      "rate": 83.5
+     },
+     "C": {
+      "hits": 163,
+      "rate": 81.5
+     },
+     "D": {
+      "hits": 170,
+      "rate": 85.0
+     }
+    },
+    "empty_rounds": 65,
+    "chatmol_reinserted": 150,
+    "real_D": {
+     "hits": 198,
+     "rate": 99.0,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 196,
+      "rate": 98.0
+     },
+     "B": {
+      "hits": 197,
+      "rate": 98.5
+     },
+     "C": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 5,
+    "chatmol_reinserted": 150,
+    "real_D": {
+     "hits": 198,
+     "rate": 99.0,
+     "n": 200
+    }
+   }
+  },
+  "103_loose": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 100,
+      "rate": 50.0
+     },
+     "B": {
+      "hits": 114,
+      "rate": 57.0
+     },
+     "C": {
+      "hits": 173,
+      "rate": 86.5
+     },
+     "D": {
+      "hits": 187,
+      "rate": 93.5
+     }
+    },
+    "empty_rounds": 89,
+    "chatmol_reinserted": 80,
+    "real_D": {
+     "hits": 157,
+     "rate": 78.5,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 100,
+      "rate": 50.0
+     },
+     "B": {
+      "hits": 114,
+      "rate": 57.0
+     },
+     "C": {
+      "hits": 173,
+      "rate": 86.5
+     },
+     "D": {
+      "hits": 187,
+      "rate": 93.5
+     }
+    },
+    "empty_rounds": 89,
+    "chatmol_reinserted": 80,
+    "real_D": {
+     "hits": 157,
+     "rate": 78.5,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 100,
+      "rate": 50.0
+     },
+     "B": {
+      "hits": 114,
+      "rate": 57.0
+     },
+     "C": {
+      "hits": 173,
+      "rate": 86.5
+     },
+     "D": {
+      "hits": 187,
+      "rate": 93.5
+     }
+    },
+    "empty_rounds": 89,
+    "chatmol_reinserted": 80,
+    "real_D": {
+     "hits": 157,
+     "rate": 78.5,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 100,
+      "rate": 50.0
+     },
+     "B": {
+      "hits": 113,
+      "rate": 56.5
+     },
+     "C": {
+      "hits": 171,
+      "rate": 85.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 88,
+    "chatmol_reinserted": 80,
+    "real_D": {
+     "hits": 157,
+     "rate": 78.5,
+     "n": 200
+    }
+   }
+  },
+  "103_strict": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 10,
+      "rate": 5.0
+     },
+     "B": {
+      "hits": 13,
+      "rate": 6.5
+     },
+     "C": {
+      "hits": 130,
+      "rate": 65.0
+     },
+     "D": {
+      "hits": 133,
+      "rate": 66.5
+     }
+    },
+    "empty_rounds": 253,
+    "chatmol_reinserted": 8,
+    "real_D": {
+     "hits": 77,
+     "rate": 38.5,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 10,
+      "rate": 5.0
+     },
+     "B": {
+      "hits": 13,
+      "rate": 6.5
+     },
+     "C": {
+      "hits": 130,
+      "rate": 65.0
+     },
+     "D": {
+      "hits": 133,
+      "rate": 66.5
+     }
+    },
+    "empty_rounds": 253,
+    "chatmol_reinserted": 8,
+    "real_D": {
+     "hits": 77,
+     "rate": 38.5,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 10,
+      "rate": 5.0
+     },
+     "B": {
+      "hits": 13,
+      "rate": 6.5
+     },
+     "C": {
+      "hits": 130,
+      "rate": 65.0
+     },
+     "D": {
+      "hits": 133,
+      "rate": 66.5
+     }
+    },
+    "empty_rounds": 253,
+    "chatmol_reinserted": 8,
+    "real_D": {
+     "hits": 77,
+     "rate": 38.5,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 10,
+      "rate": 5.0
+     },
+     "B": {
+      "hits": 13,
+      "rate": 6.5
+     },
+     "C": {
+      "hits": 124,
+      "rate": 62.0
+     },
+     "D": {
+      "hits": 150,
+      "rate": 75.0
+     }
+    },
+    "empty_rounds": 252,
+    "chatmol_reinserted": 8,
+    "real_D": {
+     "hits": 77,
+     "rate": 38.5,
+     "n": 200
+    }
+   }
+  },
+  "104_loose": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 194,
+      "rate": 97.0
+     },
+     "B": {
+      "hits": 195,
+      "rate": 97.5
+     },
+     "C": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 15,
+    "chatmol_reinserted": 150,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 194,
+      "rate": 97.0
+     },
+     "B": {
+      "hits": 195,
+      "rate": 97.5
+     },
+     "C": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 15,
+    "chatmol_reinserted": 150,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 194,
+      "rate": 97.0
+     },
+     "B": {
+      "hits": 195,
+      "rate": 97.5
+     },
+     "C": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 15,
+    "chatmol_reinserted": 150,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 194,
+      "rate": 97.0
+     },
+     "B": {
+      "hits": 195,
+      "rate": 97.5
+     },
+     "C": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 15,
+    "chatmol_reinserted": 150,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   }
+  },
+  "104_strict": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 188,
+      "rate": 94.0
+     },
+     "B": {
+      "hits": 191,
+      "rate": 95.5
+     },
+     "C": {
+      "hits": 197,
+      "rate": 98.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 34,
+    "chatmol_reinserted": 146,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 188,
+      "rate": 94.0
+     },
+     "B": {
+      "hits": 191,
+      "rate": 95.5
+     },
+     "C": {
+      "hits": 197,
+      "rate": 98.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 34,
+    "chatmol_reinserted": 146,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 188,
+      "rate": 94.0
+     },
+     "B": {
+      "hits": 191,
+      "rate": 95.5
+     },
+     "C": {
+      "hits": 197,
+      "rate": 98.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 34,
+    "chatmol_reinserted": 146,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 187,
+      "rate": 93.5
+     },
+     "B": {
+      "hits": 190,
+      "rate": 95.0
+     },
+     "C": {
+      "hits": 196,
+      "rate": 98.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 34,
+    "chatmol_reinserted": 146,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   }
+  },
+  "105_loose": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 187,
+      "rate": 93.5
+     },
+     "B": {
+      "hits": 188,
+      "rate": 94.0
+     },
+     "C": {
+      "hits": 197,
+      "rate": 98.5
+     },
+     "D": {
+      "hits": 198,
+      "rate": 99.0
+     }
+    },
+    "empty_rounds": 19,
+    "chatmol_reinserted": 141,
+    "real_D": {
+     "hits": 187,
+     "rate": 93.5,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 187,
+      "rate": 93.5
+     },
+     "B": {
+      "hits": 188,
+      "rate": 94.0
+     },
+     "C": {
+      "hits": 197,
+      "rate": 98.5
+     },
+     "D": {
+      "hits": 198,
+      "rate": 99.0
+     }
+    },
+    "empty_rounds": 19,
+    "chatmol_reinserted": 141,
+    "real_D": {
+     "hits": 187,
+     "rate": 93.5,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 187,
+      "rate": 93.5
+     },
+     "B": {
+      "hits": 188,
+      "rate": 94.0
+     },
+     "C": {
+      "hits": 197,
+      "rate": 98.5
+     },
+     "D": {
+      "hits": 198,
+      "rate": 99.0
+     }
+    },
+    "empty_rounds": 19,
+    "chatmol_reinserted": 141,
+    "real_D": {
+     "hits": 187,
+     "rate": 93.5,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 187,
+      "rate": 93.5
+     },
+     "B": {
+      "hits": 188,
+      "rate": 94.0
+     },
+     "C": {
+      "hits": 197,
+      "rate": 98.5
+     },
+     "D": {
+      "hits": 199,
+      "rate": 99.5
+     }
+    },
+    "empty_rounds": 19,
+    "chatmol_reinserted": 141,
+    "real_D": {
+     "hits": 187,
+     "rate": 93.5,
+     "n": 200
+    }
+   }
+  },
+  "105_strict": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 146,
+      "rate": 73.0
+     },
+     "B": {
+      "hits": 157,
+      "rate": 78.5
+     },
+     "C": {
+      "hits": 184,
+      "rate": 92.0
+     },
+     "D": {
+      "hits": 195,
+      "rate": 97.5
+     }
+    },
+    "empty_rounds": 78,
+    "chatmol_reinserted": 114,
+    "real_D": {
+     "hits": 160,
+     "rate": 80.0,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 146,
+      "rate": 73.0
+     },
+     "B": {
+      "hits": 157,
+      "rate": 78.5
+     },
+     "C": {
+      "hits": 184,
+      "rate": 92.0
+     },
+     "D": {
+      "hits": 195,
+      "rate": 97.5
+     }
+    },
+    "empty_rounds": 78,
+    "chatmol_reinserted": 114,
+    "real_D": {
+     "hits": 160,
+     "rate": 80.0,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 146,
+      "rate": 73.0
+     },
+     "B": {
+      "hits": 157,
+      "rate": 78.5
+     },
+     "C": {
+      "hits": 184,
+      "rate": 92.0
+     },
+     "D": {
+      "hits": 195,
+      "rate": 97.5
+     }
+    },
+    "empty_rounds": 78,
+    "chatmol_reinserted": 114,
+    "real_D": {
+     "hits": 160,
+     "rate": 80.0,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 146,
+      "rate": 73.0
+     },
+     "B": {
+      "hits": 157,
+      "rate": 78.5
+     },
+     "C": {
+      "hits": 184,
+      "rate": 92.0
+     },
+     "D": {
+      "hits": 199,
+      "rate": 99.5
+     }
+    },
+    "empty_rounds": 78,
+    "chatmol_reinserted": 114,
+    "real_D": {
+     "hits": 160,
+     "rate": 80.0,
+     "n": 200
+    }
+   }
+  },
+  "106_loose": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "B": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "C": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 5,
+    "chatmol_reinserted": 172,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "B": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "C": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 5,
+    "chatmol_reinserted": 172,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "B": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "C": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 5,
+    "chatmol_reinserted": 172,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "B": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "C": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 5,
+    "chatmol_reinserted": 172,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   }
+  },
+  "106_strict": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 198,
+      "rate": 99.0
+     },
+     "B": {
+      "hits": 198,
+      "rate": 99.0
+     },
+     "C": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 7,
+    "chatmol_reinserted": 171,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 198,
+      "rate": 99.0
+     },
+     "B": {
+      "hits": 198,
+      "rate": 99.0
+     },
+     "C": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 7,
+    "chatmol_reinserted": 171,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 198,
+      "rate": 99.0
+     },
+     "B": {
+      "hits": 198,
+      "rate": 99.0
+     },
+     "C": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 7,
+    "chatmol_reinserted": 171,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 197,
+      "rate": 98.5
+     },
+     "B": {
+      "hits": 197,
+      "rate": 98.5
+     },
+     "C": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 7,
+    "chatmol_reinserted": 171,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   }
+  },
+  "107_loose": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "B": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 152,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "B": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 152,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "B": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 152,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "B": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "C": {
+      "hits": 200,
+      "rate": 100.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 1,
+    "chatmol_reinserted": 152,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   }
+  },
+  "107_strict": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 155,
+      "rate": 77.5
+     },
+     "B": {
+      "hits": 185,
+      "rate": 92.5
+     },
+     "C": {
+      "hits": 170,
+      "rate": 85.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 124,
+    "chatmol_reinserted": 138,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 155,
+      "rate": 77.5
+     },
+     "B": {
+      "hits": 185,
+      "rate": 92.5
+     },
+     "C": {
+      "hits": 170,
+      "rate": 85.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 124,
+    "chatmol_reinserted": 138,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 155,
+      "rate": 77.5
+     },
+     "B": {
+      "hits": 185,
+      "rate": 92.5
+     },
+     "C": {
+      "hits": 170,
+      "rate": 85.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 124,
+    "chatmol_reinserted": 138,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 155,
+      "rate": 77.5
+     },
+     "B": {
+      "hits": 185,
+      "rate": 92.5
+     },
+     "C": {
+      "hits": 170,
+      "rate": 85.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 124,
+    "chatmol_reinserted": 138,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   }
+  },
+  "108_loose": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 186,
+      "rate": 93.0
+     },
+     "B": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "C": {
+      "hits": 187,
+      "rate": 93.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 40,
+    "chatmol_reinserted": 151,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 186,
+      "rate": 93.0
+     },
+     "B": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "C": {
+      "hits": 187,
+      "rate": 93.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 40,
+    "chatmol_reinserted": 151,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 186,
+      "rate": 93.0
+     },
+     "B": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "C": {
+      "hits": 187,
+      "rate": 93.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 40,
+    "chatmol_reinserted": 151,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 186,
+      "rate": 93.0
+     },
+     "B": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "C": {
+      "hits": 187,
+      "rate": 93.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 40,
+    "chatmol_reinserted": 151,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   }
+  },
+  "108_strict": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 147,
+      "rate": 73.5
+     },
+     "B": {
+      "hits": 153,
+      "rate": 76.5
+     },
+     "C": {
+      "hits": 193,
+      "rate": 96.5
+     },
+     "D": {
+      "hits": 199,
+      "rate": 99.5
+     }
+    },
+    "empty_rounds": 152,
+    "chatmol_reinserted": 107,
+    "real_D": {
+     "hits": 184,
+     "rate": 92.0,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 147,
+      "rate": 73.5
+     },
+     "B": {
+      "hits": 153,
+      "rate": 76.5
+     },
+     "C": {
+      "hits": 193,
+      "rate": 96.5
+     },
+     "D": {
+      "hits": 199,
+      "rate": 99.5
+     }
+    },
+    "empty_rounds": 152,
+    "chatmol_reinserted": 107,
+    "real_D": {
+     "hits": 184,
+     "rate": 92.0,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 147,
+      "rate": 73.5
+     },
+     "B": {
+      "hits": 153,
+      "rate": 76.5
+     },
+     "C": {
+      "hits": 193,
+      "rate": 96.5
+     },
+     "D": {
+      "hits": 199,
+      "rate": 99.5
+     }
+    },
+    "empty_rounds": 152,
+    "chatmol_reinserted": 107,
+    "real_D": {
+     "hits": 184,
+     "rate": 92.0,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 138,
+      "rate": 69.0
+     },
+     "B": {
+      "hits": 144,
+      "rate": 72.0
+     },
+     "C": {
+      "hits": 182,
+      "rate": 91.0
+     },
+     "D": {
+      "hits": 199,
+      "rate": 99.5
+     }
+    },
+    "empty_rounds": 152,
+    "chatmol_reinserted": 107,
+    "real_D": {
+     "hits": 184,
+     "rate": 92.0,
+     "n": 200
+    }
+   }
+  },
+  "201_loose": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 184,
+      "rate": 92.0
+     },
+     "B": {
+      "hits": 190,
+      "rate": 95.0
+     },
+     "C": {
+      "hits": 192,
+      "rate": 96.0
+     },
+     "D": {
+      "hits": 198,
+      "rate": 99.0
+     }
+    },
+    "empty_rounds": 37,
+    "chatmol_reinserted": 156,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 191,
+      "rate": 95.5
+     },
+     "B": {
+      "hits": 192,
+      "rate": 96.0
+     },
+     "C": {
+      "hits": 198,
+      "rate": 99.0
+     },
+     "D": {
+      "hits": 199,
+      "rate": 99.5
+     }
+    },
+    "empty_rounds": 35,
+    "chatmol_reinserted": 156,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 191,
+      "rate": 95.5
+     },
+     "B": {
+      "hits": 192,
+      "rate": 96.0
+     },
+     "C": {
+      "hits": 199,
+      "rate": 99.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 34,
+    "chatmol_reinserted": 156,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 183,
+      "rate": 91.5
+     },
+     "B": {
+      "hits": 189,
+      "rate": 94.5
+     },
+     "C": {
+      "hits": 191,
+      "rate": 95.5
+     },
+     "D": {
+      "hits": 199,
+      "rate": 99.5
+     }
+    },
+    "empty_rounds": 36,
+    "chatmol_reinserted": 156,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   }
+  },
+  "201_strict": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 137,
+      "rate": 68.5
+     },
+     "B": {
+      "hits": 153,
+      "rate": 76.5
+     },
+     "C": {
+      "hits": 180,
+      "rate": 90.0
+     },
+     "D": {
+      "hits": 196,
+      "rate": 98.0
+     }
+    },
+    "empty_rounds": 114,
+    "chatmol_reinserted": 121,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 139,
+      "rate": 69.5
+     },
+     "B": {
+      "hits": 157,
+      "rate": 78.5
+     },
+     "C": {
+      "hits": 181,
+      "rate": 90.5
+     },
+     "D": {
+      "hits": 199,
+      "rate": 99.5
+     }
+    },
+    "empty_rounds": 111,
+    "chatmol_reinserted": 121,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 140,
+      "rate": 70.0
+     },
+     "B": {
+      "hits": 158,
+      "rate": 79.0
+     },
+     "C": {
+      "hits": 182,
+      "rate": 91.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 110,
+    "chatmol_reinserted": 122,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 134,
+      "rate": 67.0
+     },
+     "B": {
+      "hits": 150,
+      "rate": 75.0
+     },
+     "C": {
+      "hits": 177,
+      "rate": 88.5
+     },
+     "D": {
+      "hits": 199,
+      "rate": 99.5
+     }
+    },
+    "empty_rounds": 112,
+    "chatmol_reinserted": 121,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   }
+  },
+  "202_loose": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 152,
+      "rate": 76.0
+     },
+     "B": {
+      "hits": 179,
+      "rate": 89.5
+     },
+     "C": {
+      "hits": 171,
+      "rate": 85.5
+     },
+     "D": {
+      "hits": 198,
+      "rate": 99.0
+     }
+    },
+    "empty_rounds": 74,
+    "chatmol_reinserted": 143,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 122,
+      "rate": 61.0
+     },
+     "B": {
+      "hits": 147,
+      "rate": 73.5
+     },
+     "C": {
+      "hits": 132,
+      "rate": 66.0
+     },
+     "D": {
+      "hits": 162,
+      "rate": 81.0
+     }
+    },
+    "empty_rounds": 131,
+    "chatmol_reinserted": 143,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 128,
+      "rate": 64.0
+     },
+     "B": {
+      "hits": 150,
+      "rate": 75.0
+     },
+     "C": {
+      "hits": 142,
+      "rate": 71.0
+     },
+     "D": {
+      "hits": 165,
+      "rate": 82.5
+     }
+    },
+    "empty_rounds": 125,
+    "chatmol_reinserted": 143,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 152,
+      "rate": 76.0
+     },
+     "B": {
+      "hits": 179,
+      "rate": 89.5
+     },
+     "C": {
+      "hits": 171,
+      "rate": 85.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 73,
+    "chatmol_reinserted": 143,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   }
+  },
+  "202_strict": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 87,
+      "rate": 43.5
+     },
+     "B": {
+      "hits": 114,
+      "rate": 57.0
+     },
+     "C": {
+      "hits": 161,
+      "rate": 80.5
+     },
+     "D": {
+      "hits": 188,
+      "rate": 94.0
+     }
+    },
+    "empty_rounds": 116,
+    "chatmol_reinserted": 88,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 47,
+      "rate": 23.5
+     },
+     "B": {
+      "hits": 64,
+      "rate": 32.0
+     },
+     "C": {
+      "hits": 76,
+      "rate": 38.0
+     },
+     "D": {
+      "hits": 102,
+      "rate": 51.0
+     }
+    },
+    "empty_rounds": 196,
+    "chatmol_reinserted": 100,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 66,
+      "rate": 33.0
+     },
+     "B": {
+      "hits": 87,
+      "rate": 43.5
+     },
+     "C": {
+      "hits": 104,
+      "rate": 52.0
+     },
+     "D": {
+      "hits": 132,
+      "rate": 66.0
+     }
+    },
+    "empty_rounds": 173,
+    "chatmol_reinserted": 98,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 87,
+      "rate": 43.5
+     },
+     "B": {
+      "hits": 107,
+      "rate": 53.5
+     },
+     "C": {
+      "hits": 161,
+      "rate": 80.5
+     },
+     "D": {
+      "hits": 199,
+      "rate": 99.5
+     }
+    },
+    "empty_rounds": 115,
+    "chatmol_reinserted": 88,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   }
+  },
+  "203_loose": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 148,
+      "rate": 74.0
+     },
+     "B": {
+      "hits": 173,
+      "rate": 86.5
+     },
+     "C": {
+      "hits": 173,
+      "rate": 86.5
+     },
+     "D": {
+      "hits": 198,
+      "rate": 99.0
+     }
+    },
+    "empty_rounds": 80,
+    "chatmol_reinserted": 141,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 153,
+      "rate": 76.5
+     },
+     "B": {
+      "hits": 178,
+      "rate": 89.0
+     },
+     "C": {
+      "hits": 174,
+      "rate": 87.0
+     },
+     "D": {
+      "hits": 199,
+      "rate": 99.5
+     }
+    },
+    "empty_rounds": 81,
+    "chatmol_reinserted": 141,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 154,
+      "rate": 77.0
+     },
+     "B": {
+      "hits": 178,
+      "rate": 89.0
+     },
+     "C": {
+      "hits": 176,
+      "rate": 88.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 80,
+    "chatmol_reinserted": 141,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 148,
+      "rate": 74.0
+     },
+     "B": {
+      "hits": 173,
+      "rate": 86.5
+     },
+     "C": {
+      "hits": 167,
+      "rate": 83.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 80,
+    "chatmol_reinserted": 141,
+    "real_D": {
+     "hits": 200,
+     "rate": 100.0,
+     "n": 200
+    }
+   }
+  },
+  "203_strict": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 98,
+      "rate": 49.0
+     },
+     "B": {
+      "hits": 113,
+      "rate": 56.5
+     },
+     "C": {
+      "hits": 178,
+      "rate": 89.0
+     },
+     "D": {
+      "hits": 193,
+      "rate": 96.5
+     }
+    },
+    "empty_rounds": 113,
+    "chatmol_reinserted": 92,
+    "real_D": {
+     "hits": 198,
+     "rate": 99.0,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 101,
+      "rate": 50.5
+     },
+     "B": {
+      "hits": 116,
+      "rate": 58.0
+     },
+     "C": {
+      "hits": 178,
+      "rate": 89.0
+     },
+     "D": {
+      "hits": 193,
+      "rate": 96.5
+     }
+    },
+    "empty_rounds": 115,
+    "chatmol_reinserted": 92,
+    "real_D": {
+     "hits": 198,
+     "rate": 99.0,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 101,
+      "rate": 50.5
+     },
+     "B": {
+      "hits": 116,
+      "rate": 58.0
+     },
+     "C": {
+      "hits": 179,
+      "rate": 89.5
+     },
+     "D": {
+      "hits": 194,
+      "rate": 97.0
+     }
+    },
+    "empty_rounds": 113,
+    "chatmol_reinserted": 92,
+    "real_D": {
+     "hits": 198,
+     "rate": 99.0,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 91,
+      "rate": 45.5
+     },
+     "B": {
+      "hits": 106,
+      "rate": 53.0
+     },
+     "C": {
+      "hits": 164,
+      "rate": 82.0
+     },
+     "D": {
+      "hits": 198,
+      "rate": 99.0
+     }
+    },
+    "empty_rounds": 113,
+    "chatmol_reinserted": 92,
+    "real_D": {
+     "hits": 198,
+     "rate": 99.0,
+     "n": 200
+    }
+   }
+  },
+  "204_loose": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 139,
+      "rate": 69.5
+     },
+     "B": {
+      "hits": 170,
+      "rate": 85.0
+     },
+     "C": {
+      "hits": 167,
+      "rate": 83.5
+     },
+     "D": {
+      "hits": 198,
+      "rate": 99.0
+     }
+    },
+    "empty_rounds": 74,
+    "chatmol_reinserted": 130,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 62,
+      "rate": 31.0
+     },
+     "B": {
+      "hits": 87,
+      "rate": 43.5
+     },
+     "C": {
+      "hits": 80,
+      "rate": 40.0
+     },
+     "D": {
+      "hits": 117,
+      "rate": 58.5
+     }
+    },
+    "empty_rounds": 191,
+    "chatmol_reinserted": 130,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 81,
+      "rate": 40.5
+     },
+     "B": {
+      "hits": 105,
+      "rate": 52.5
+     },
+     "C": {
+      "hits": 102,
+      "rate": 51.0
+     },
+     "D": {
+      "hits": 127,
+      "rate": 63.5
+     }
+    },
+    "empty_rounds": 192,
+    "chatmol_reinserted": 130,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 137,
+      "rate": 68.5
+     },
+     "B": {
+      "hits": 165,
+      "rate": 82.5
+     },
+     "C": {
+      "hits": 164,
+      "rate": 82.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 73,
+    "chatmol_reinserted": 130,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   }
+  },
+  "204_strict": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 45,
+      "rate": 22.5
+     },
+     "B": {
+      "hits": 62,
+      "rate": 31.0
+     },
+     "C": {
+      "hits": 157,
+      "rate": 78.5
+     },
+     "D": {
+      "hits": 174,
+      "rate": 87.0
+     }
+    },
+    "empty_rounds": 142,
+    "chatmol_reinserted": 50,
+    "real_D": {
+     "hits": 192,
+     "rate": 96.0,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 24,
+      "rate": 12.0
+     },
+     "B": {
+      "hits": 37,
+      "rate": 18.5
+     },
+     "C": {
+      "hits": 55,
+      "rate": 27.5
+     },
+     "D": {
+      "hits": 72,
+      "rate": 36.0
+     }
+    },
+    "empty_rounds": 231,
+    "chatmol_reinserted": 54,
+    "real_D": {
+     "hits": 192,
+     "rate": 96.0,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 24,
+      "rate": 12.0
+     },
+     "B": {
+      "hits": 36,
+      "rate": 18.0
+     },
+     "C": {
+      "hits": 74,
+      "rate": 37.0
+     },
+     "D": {
+      "hits": 91,
+      "rate": 45.5
+     }
+    },
+    "empty_rounds": 213,
+    "chatmol_reinserted": 54,
+    "real_D": {
+     "hits": 192,
+     "rate": 96.0,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 45,
+      "rate": 22.5
+     },
+     "B": {
+      "hits": 59,
+      "rate": 29.5
+     },
+     "C": {
+      "hits": 150,
+      "rate": 75.0
+     },
+     "D": {
+      "hits": 193,
+      "rate": 96.5
+     }
+    },
+    "empty_rounds": 142,
+    "chatmol_reinserted": 50,
+    "real_D": {
+     "hits": 192,
+     "rate": 96.0,
+     "n": 200
+    }
+   }
+  },
+  "205_loose": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 44,
+      "rate": 22.0
+     },
+     "B": {
+      "hits": 62,
+      "rate": 31.0
+     },
+     "C": {
+      "hits": 162,
+      "rate": 81.0
+     },
+     "D": {
+      "hits": 180,
+      "rate": 90.0
+     }
+    },
+    "empty_rounds": 139,
+    "chatmol_reinserted": 32,
+    "real_D": {
+     "hits": 61,
+     "rate": 30.5,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 46,
+      "rate": 23.0
+     },
+     "B": {
+      "hits": 68,
+      "rate": 34.0
+     },
+     "C": {
+      "hits": 164,
+      "rate": 82.0
+     },
+     "D": {
+      "hits": 186,
+      "rate": 93.0
+     }
+    },
+    "empty_rounds": 139,
+    "chatmol_reinserted": 32,
+    "real_D": {
+     "hits": 61,
+     "rate": 30.5,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 47,
+      "rate": 23.5
+     },
+     "B": {
+      "hits": 68,
+      "rate": 34.0
+     },
+     "C": {
+      "hits": 163,
+      "rate": 81.5
+     },
+     "D": {
+      "hits": 184,
+      "rate": 92.0
+     }
+    },
+    "empty_rounds": 139,
+    "chatmol_reinserted": 32,
+    "real_D": {
+     "hits": 61,
+     "rate": 30.5,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 43,
+      "rate": 21.5
+     },
+     "B": {
+      "hits": 59,
+      "rate": 29.5
+     },
+     "C": {
+      "hits": 161,
+      "rate": 80.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 139,
+    "chatmol_reinserted": 32,
+    "real_D": {
+     "hits": 61,
+     "rate": 30.5,
+     "n": 200
+    }
+   }
+  },
+  "205_strict": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 20,
+      "rate": 10.0
+     },
+     "B": {
+      "hits": 32,
+      "rate": 16.0
+     },
+     "C": {
+      "hits": 159,
+      "rate": 79.5
+     },
+     "D": {
+      "hits": 171,
+      "rate": 85.5
+     }
+    },
+    "empty_rounds": 147,
+    "chatmol_reinserted": 12,
+    "real_D": {
+     "hits": 30,
+     "rate": 15.0,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 19,
+      "rate": 9.5
+     },
+     "B": {
+      "hits": 32,
+      "rate": 16.0
+     },
+     "C": {
+      "hits": 157,
+      "rate": 78.5
+     },
+     "D": {
+      "hits": 170,
+      "rate": 85.0
+     }
+    },
+    "empty_rounds": 149,
+    "chatmol_reinserted": 12,
+    "real_D": {
+     "hits": 30,
+     "rate": 15.0,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 21,
+      "rate": 10.5
+     },
+     "B": {
+      "hits": 37,
+      "rate": 18.5
+     },
+     "C": {
+      "hits": 155,
+      "rate": 77.5
+     },
+     "D": {
+      "hits": 171,
+      "rate": 85.5
+     }
+    },
+    "empty_rounds": 149,
+    "chatmol_reinserted": 12,
+    "real_D": {
+     "hits": 30,
+     "rate": 15.0,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 18,
+      "rate": 9.0
+     },
+     "B": {
+      "hits": 26,
+      "rate": 13.0
+     },
+     "C": {
+      "hits": 156,
+      "rate": 78.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 147,
+    "chatmol_reinserted": 12,
+    "real_D": {
+     "hits": 30,
+     "rate": 15.0,
+     "n": 200
+    }
+   }
+  },
+  "206_loose": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 164,
+      "rate": 82.0
+     },
+     "B": {
+      "hits": 174,
+      "rate": 87.0
+     },
+     "C": {
+      "hits": 181,
+      "rate": 90.5
+     },
+     "D": {
+      "hits": 191,
+      "rate": 95.5
+     }
+    },
+    "empty_rounds": 46,
+    "chatmol_reinserted": 154,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 176,
+      "rate": 88.0
+     },
+     "B": {
+      "hits": 178,
+      "rate": 89.0
+     },
+     "C": {
+      "hits": 191,
+      "rate": 95.5
+     },
+     "D": {
+      "hits": 193,
+      "rate": 96.5
+     }
+    },
+    "empty_rounds": 44,
+    "chatmol_reinserted": 154,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 176,
+      "rate": 88.0
+     },
+     "B": {
+      "hits": 178,
+      "rate": 89.0
+     },
+     "C": {
+      "hits": 193,
+      "rate": 96.5
+     },
+     "D": {
+      "hits": 195,
+      "rate": 97.5
+     }
+    },
+    "empty_rounds": 42,
+    "chatmol_reinserted": 154,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 164,
+      "rate": 82.0
+     },
+     "B": {
+      "hits": 174,
+      "rate": 87.0
+     },
+     "C": {
+      "hits": 181,
+      "rate": 90.5
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 37,
+    "chatmol_reinserted": 154,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   }
+  },
+  "206_strict": {
+   "cond_A": {
+    "replay": {
+     "A": {
+      "hits": 144,
+      "rate": 72.0
+     },
+     "B": {
+      "hits": 157,
+      "rate": 78.5
+     },
+     "C": {
+      "hits": 174,
+      "rate": 87.0
+     },
+     "D": {
+      "hits": 187,
+      "rate": 93.5
+     }
+    },
+    "empty_rounds": 64,
+    "chatmol_reinserted": 142,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_B": {
+    "replay": {
+     "A": {
+      "hits": 153,
+      "rate": 76.5
+     },
+     "B": {
+      "hits": 161,
+      "rate": 80.5
+     },
+     "C": {
+      "hits": 181,
+      "rate": 90.5
+     },
+     "D": {
+      "hits": 189,
+      "rate": 94.5
+     }
+    },
+    "empty_rounds": 64,
+    "chatmol_reinserted": 142,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "cond_C": {
+    "replay": {
+     "A": {
+      "hits": 153,
+      "rate": 76.5
+     },
+     "B": {
+      "hits": 160,
+      "rate": 80.0
+     },
+     "C": {
+      "hits": 183,
+      "rate": 91.5
+     },
+     "D": {
+      "hits": 190,
+      "rate": 95.0
+     }
+    },
+    "empty_rounds": 62,
+    "chatmol_reinserted": 142,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   },
+   "full_A": {
+    "replay": {
+     "A": {
+      "hits": 144,
+      "rate": 72.0
+     },
+     "B": {
+      "hits": 157,
+      "rate": 78.5
+     },
+     "C": {
+      "hits": 174,
+      "rate": 87.0
+     },
+     "D": {
+      "hits": 200,
+      "rate": 100.0
+     }
+    },
+    "empty_rounds": 51,
+    "chatmol_reinserted": 142,
+    "real_D": {
+     "hits": 199,
+     "rate": 99.5,
+     "n": 200
+    }
+   }
+  }
+ },
+ "real_arms": {},
+ "paired": {
+  "101_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 5,
+    "stat": 3.2,
+    "p": 0.07363827012030255
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 4,
+    "stat": 2.25,
+    "p": 0.13361440253771584
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "D_bootstrap": {
+    "mean": 0.995,
+    "ci95": [
+     0.985,
+     1.0
+    ]
+   }
+  },
+  "101_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 11,
+    "stat": 9.090909090909092,
+    "p": 0.002568831527022697
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 9,
+    "stat": 7.111111111111111,
+    "p": 0.007660761135179439
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 2,
+    "stat": 0.5,
+    "p": 0.47950012218695337
+   },
+   "D_bootstrap": {
+    "mean": 0.995,
+    "ci95": [
+     0.985,
+     1.0
+    ]
+   }
+  },
+  "102_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "102_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 4,
+    "stat": 2.25,
+    "p": 0.13361440253771584
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 3,
+    "stat": 1.3333333333333333,
+    "p": 0.24821307898992362
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "103_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 87,
+    "stat": 85.01149425287356,
+    "p": 0.0
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 73,
+    "stat": 71.01369863013699,
+    "p": 0.0
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 14,
+    "stat": 12.071428571428571,
+    "p": 0.0005120045221899128
+   },
+   "D_bootstrap": {
+    "mean": 0.935,
+    "ci95": [
+     0.9,
+     0.965
+    ]
+   }
+  },
+  "103_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 123,
+    "stat": 121.00813008130082,
+    "p": 0.0
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 120,
+    "stat": 118.00833333333334,
+    "p": 0.0
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 3,
+    "stat": 1.3333333333333333,
+    "p": 0.24821307898992362
+   },
+   "D_bootstrap": {
+    "mean": 0.665,
+    "ci95": [
+     0.6,
+     0.73
+    ]
+   }
+  },
+  "104_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 6,
+    "stat": 4.166666666666667,
+    "p": 0.041226833337163815
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 5,
+    "stat": 3.2,
+    "p": 0.07363827012030255
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "104_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 12,
+    "stat": 10.083333333333334,
+    "p": 0.0014961642897455274
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 9,
+    "stat": 7.111111111111111,
+    "p": 0.007660761135179439
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 3,
+    "stat": 1.3333333333333333,
+    "p": 0.24821307898992362
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "105_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 11,
+    "stat": 9.090909090909092,
+    "p": 0.002568831527022697
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 10,
+    "stat": 8.1,
+    "p": 0.004426525857919805
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "D_bootstrap": {
+    "mean": 0.99,
+    "ci95": [
+     0.975,
+     1.0
+    ]
+   }
+  },
+  "105_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 49,
+    "stat": 47.02040816326531,
+    "p": 7.025158232920603e-12
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 38,
+    "stat": 36.026315789473685,
+    "p": 1.946706018607358e-09
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 11,
+    "stat": 9.090909090909092,
+    "p": 0.002568831527022697
+   },
+   "D_bootstrap": {
+    "mean": 0.975,
+    "ci95": [
+     0.95,
+     0.995
+    ]
+   }
+  },
+  "106_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "106_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 2,
+    "stat": 0.5,
+    "p": 0.47950012218695337
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 2,
+    "stat": 0.5,
+    "p": 0.47950012218695337
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "107_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 0,
+    "stat": null,
+    "p": null
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "107_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 45,
+    "stat": 43.022222222222226,
+    "p": 5.412159609363698e-11
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 15,
+    "stat": 13.066666666666666,
+    "p": 0.00030059760744050035
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 30,
+    "stat": 28.033333333333335,
+    "p": 1.192436684949172e-07
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "108_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 14,
+    "stat": 12.071428571428571,
+    "p": 0.0005120045221899128
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 1,
+    "stat": 0.0,
+    "p": 1.0
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 13,
+    "stat": 11.076923076923077,
+    "p": 0.0008740872112984466
+   },
+   "D_bootstrap": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "108_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 52,
+    "stat": 50.01923076923077,
+    "p": 1.5224488336684772e-12
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 46,
+    "stat": 44.02173913043478,
+    "p": 3.247491164870553e-11
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 6,
+    "stat": 4.166666666666667,
+    "p": 0.041226833337163815
+   },
+   "D_bootstrap": {
+    "mean": 0.995,
+    "ci95": [
+     0.985,
+     1.0
+    ]
+   }
+  },
+  "201_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 14,
+    "stat": 12.071428571428571,
+    "p": 0.0005120045221899128
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 8,
+    "stat": 6.125,
+    "p": 0.013328328780817578
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 6,
+    "stat": 4.166666666666667,
+    "p": 0.041226833337163815
+   },
+   "D_bootstrap": {
+    "mean": 0.99,
+    "ci95": [
+     0.975,
+     1.0
+    ]
+   }
+  },
+  "201_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 59,
+    "stat": 57.016949152542374,
+    "p": 4.318767565791859e-14
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 43,
+    "stat": 41.02325581395349,
+    "p": 1.5042855849856096e-10
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 16,
+    "stat": 14.0625,
+    "p": 0.00017683457040162942
+   },
+   "D_bootstrap": {
+    "mean": 0.98,
+    "ci95": [
+     0.96,
+     0.995
+    ]
+   }
+  },
+  "202_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 46,
+    "stat": 44.02173913043478,
+    "p": 3.247491164870553e-11
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 19,
+    "stat": 17.05263157894737,
+    "p": 3.635795520295915e-05
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 27,
+    "stat": 25.037037037037038,
+    "p": 5.623957756162312e-07
+   },
+   "D_bootstrap": {
+    "mean": 0.99,
+    "ci95": [
+     0.975,
+     1.0
+    ]
+   }
+  },
+  "202_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 101,
+    "stat": 99.00990099009901,
+    "p": 0.0
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 74,
+    "stat": 72.01351351351352,
+    "p": 0.0
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 27,
+    "stat": 25.037037037037038,
+    "p": 5.623957756162312e-07
+   },
+   "D_bootstrap": {
+    "mean": 0.94,
+    "ci95": [
+     0.905,
+     0.97
+    ]
+   }
+  },
+  "203_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 50,
+    "stat": 48.02,
+    "p": 4.218958515878057e-12
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 25,
+    "stat": 23.04,
+    "p": 1.586656303897982e-06
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 25,
+    "stat": 23.04,
+    "p": 1.586656303897982e-06
+   },
+   "D_bootstrap": {
+    "mean": 0.99,
+    "ci95": [
+     0.975,
+     1.0
+    ]
+   }
+  },
+  "203_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 95,
+    "stat": 93.01052631578948,
+    "p": 0.0
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 80,
+    "stat": 78.0125,
+    "p": 0.0
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 15,
+    "stat": 13.066666666666666,
+    "p": 0.00030059760744050035
+   },
+   "D_bootstrap": {
+    "mean": 0.965,
+    "ci95": [
+     0.94,
+     0.99
+    ]
+   }
+  },
+  "204_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 59,
+    "stat": 57.016949152542374,
+    "p": 4.318767565791859e-14
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 28,
+    "stat": 26.035714285714285,
+    "p": 3.3515963071550914e-07
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 31,
+    "stat": 29.032258064516128,
+    "p": 7.118304168329814e-08
+   },
+   "D_bootstrap": {
+    "mean": 0.99,
+    "ci95": [
+     0.975,
+     1.0
+    ]
+   }
+  },
+  "204_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 129,
+    "stat": 127.0077519379845,
+    "p": 0.0
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 112,
+    "stat": 110.00892857142857,
+    "p": 0.0
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 17,
+    "stat": 15.058823529411764,
+    "p": 0.00010421194515808363
+   },
+   "D_bootstrap": {
+    "mean": 0.87,
+    "ci95": [
+     0.82,
+     0.915
+    ]
+   }
+  },
+  "205_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 136,
+    "stat": 134.00735294117646,
+    "p": 0.0
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 118,
+    "stat": 116.00847457627118,
+    "p": 0.0
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 18,
+    "stat": 16.055555555555557,
+    "p": 6.151089035277835e-05
+   },
+   "D_bootstrap": {
+    "mean": 0.9,
+    "ci95": [
+     0.86,
+     0.94
+    ]
+   }
+  },
+  "205_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 151,
+    "stat": 149.0066225165563,
+    "p": 0.0
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 139,
+    "stat": 137.0071942446043,
+    "p": 0.0
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 12,
+    "stat": 10.083333333333334,
+    "p": 0.0014961642897455274
+   },
+   "D_bootstrap": {
+    "mean": 0.855,
+    "ci95": [
+     0.805,
+     0.9001249999999982
+    ]
+   }
+  },
+  "206_loose": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 27,
+    "stat": 25.037037037037038,
+    "p": 5.623957756162312e-07
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 17,
+    "stat": 15.058823529411764,
+    "p": 0.00010421194515808363
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 10,
+    "stat": 8.1,
+    "p": 0.004426525857919805
+   },
+   "D_bootstrap": {
+    "mean": 0.955,
+    "ci95": [
+     0.925,
+     0.98
+    ]
+   }
+  },
+  "206_strict": {
+   "A_vs_D": {
+    "b": 0,
+    "c": 43,
+    "stat": 41.02325581395349,
+    "p": 1.5042855849856096e-10
+   },
+   "B_vs_D": {
+    "b": 0,
+    "c": 30,
+    "stat": 28.033333333333335,
+    "p": 1.192436684949172e-07
+   },
+   "C_vs_D": {
+    "b": 0,
+    "c": 13,
+    "stat": 11.076923076923077,
+    "p": 0.0008740872112984466
+   },
+   "D_bootstrap": {
+    "mean": 0.935,
+    "ci95": [
+     0.9,
+     0.965
+    ]
+   }
+  }
+ }
+}

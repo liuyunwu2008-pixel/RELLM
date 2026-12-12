@@ -1,0 +1,870 @@
+{
+ "101_loose": {
+  "n_xr": 15,
+  "sim_median": 0.346,
+  "sim_q25": 0.284,
+  "sim_q75": 0.381,
+  "sim_min": 0.125,
+  "sim_max": 0.582,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 73.3,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.4": {
+    "frac_xr_above": 20.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.5": {
+    "frac_xr_above": 6.7,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   }
+  },
+  "scaffold_retention_above_0.3": 0.0
+ },
+ "101_strict": {
+  "n_xr": 48,
+  "sim_median": 0.311,
+  "sim_q25": 0.262,
+  "sim_q75": 0.362,
+  "sim_min": 0.107,
+  "sim_max": 0.582,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 54.2,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.4": {
+    "frac_xr_above": 6.2,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.5": {
+    "frac_xr_above": 2.1,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   }
+  },
+  "scaffold_retention_above_0.3": 3.8
+ },
+ "102_loose": {
+  "n_xr": 3,
+  "sim_median": 0.265,
+  "sim_q25": 0.24,
+  "sim_q75": 0.308,
+  "sim_min": 0.215,
+  "sim_max": 0.351,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 33.3,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.4": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.5": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   }
+  },
+  "scaffold_retention_above_0.3": 0.0
+ },
+ "102_strict": {
+  "n_xr": 8,
+  "sim_median": 0.341,
+  "sim_q25": 0.265,
+  "sim_q75": 0.462,
+  "sim_min": 0.215,
+  "sim_max": 0.614,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 62.5,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.4": {
+    "frac_xr_above": 37.5,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.5": {
+    "frac_xr_above": 25.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.6": {
+    "frac_xr_above": 25.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   }
+  },
+  "scaffold_retention_above_0.3": 0.0
+ },
+ "103_loose": {
+  "n_xr": 189,
+  "sim_median": 0.365,
+  "sim_q25": 0.301,
+  "sim_q75": 0.436,
+  "sim_min": 0.07,
+  "sim_max": 0.608,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 77.2,
+    "fallback_wins_above": 31,
+    "fallback_wins_total": 46
+   },
+   "0.4": {
+    "frac_xr_above": 39.7,
+    "fallback_wins_above": 16,
+    "fallback_wins_total": 46
+   },
+   "0.5": {
+    "frac_xr_above": 7.4,
+    "fallback_wins_above": 5,
+    "fallback_wins_total": 46
+   },
+   "0.6": {
+    "frac_xr_above": 1.1,
+    "fallback_wins_above": 1,
+    "fallback_wins_total": 46
+   }
+  },
+  "scaffold_retention_above_0.3": 6.2
+ },
+ "103_strict": {
+  "n_xr": 266,
+  "sim_median": 0.35,
+  "sim_q25": 0.286,
+  "sim_q75": 0.416,
+  "sim_min": 0.059,
+  "sim_max": 0.614,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 69.5,
+    "fallback_wins_above": 31,
+    "fallback_wins_total": 59
+   },
+   "0.4": {
+    "frac_xr_above": 28.2,
+    "fallback_wins_above": 5,
+    "fallback_wins_total": 59
+   },
+   "0.5": {
+    "frac_xr_above": 4.1,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 59
+   },
+   "0.6": {
+    "frac_xr_above": 0.8,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 59
+   }
+  },
+  "scaffold_retention_above_0.3": 4.9
+ },
+ "104_loose": {
+  "n_xr": 18,
+  "sim_median": 0.366,
+  "sim_q25": 0.295,
+  "sim_q75": 0.469,
+  "sim_min": 0.135,
+  "sim_max": 0.486,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 72.2,
+    "fallback_wins_above": 3,
+    "fallback_wins_total": 4
+   },
+   "0.4": {
+    "frac_xr_above": 44.4,
+    "fallback_wins_above": 1,
+    "fallback_wins_total": 4
+   },
+   "0.5": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 4
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 4
+   }
+  },
+  "scaffold_retention_above_0.3": 23.1
+ },
+ "104_strict": {
+  "n_xr": 48,
+  "sim_median": 0.35,
+  "sim_q25": 0.294,
+  "sim_q75": 0.386,
+  "sim_min": 0.157,
+  "sim_max": 0.486,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 70.8,
+    "fallback_wins_above": 2,
+    "fallback_wins_total": 5
+   },
+   "0.4": {
+    "frac_xr_above": 22.9,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 5
+   },
+   "0.5": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 5
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 5
+   }
+  },
+  "scaffold_retention_above_0.3": 11.8
+ },
+ "105_loose": {
+  "n_xr": 29,
+  "sim_median": 0.337,
+  "sim_q25": 0.294,
+  "sim_q75": 0.355,
+  "sim_min": 0.148,
+  "sim_max": 0.388,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 72.4,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.4": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.5": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   }
+  },
+  "scaffold_retention_above_0.3": 0.0
+ },
+ "105_strict": {
+  "n_xr": 136,
+  "sim_median": 0.329,
+  "sim_q25": 0.284,
+  "sim_q75": 0.388,
+  "sim_min": 0.084,
+  "sim_max": 0.614,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 66.2,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.4": {
+    "frac_xr_above": 18.4,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.5": {
+    "frac_xr_above": 3.7,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.6": {
+    "frac_xr_above": 0.7,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   }
+  },
+  "scaffold_retention_above_0.3": 3.3
+ },
+ "106_loose": {
+  "n_xr": 5,
+  "sim_median": 0.184,
+  "sim_q25": 0.179,
+  "sim_q75": 0.456,
+  "sim_min": 0.149,
+  "sim_max": 0.495,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 40.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 1
+   },
+   "0.4": {
+    "frac_xr_above": 40.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 1
+   },
+   "0.5": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 1
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 1
+   }
+  },
+  "scaffold_retention_above_0.3": 0.0
+ },
+ "106_strict": {
+  "n_xr": 8,
+  "sim_median": 0.277,
+  "sim_q25": 0.179,
+  "sim_q75": 0.347,
+  "sim_min": 0.153,
+  "sim_max": 0.495,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 37.5,
+    "fallback_wins_above": 1,
+    "fallback_wins_total": 2
+   },
+   "0.4": {
+    "frac_xr_above": 25.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 2
+   },
+   "0.5": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 2
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 2
+   }
+  },
+  "scaffold_retention_above_0.3": 0.0
+ },
+ "107_loose": {
+  "n_xr": 1,
+  "sim_median": 0.568,
+  "sim_q25": 0.568,
+  "sim_q75": 0.568,
+  "sim_min": 0.568,
+  "sim_max": 0.568,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 100.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.4": {
+    "frac_xr_above": 100.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.5": {
+    "frac_xr_above": 100.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   }
+  },
+  "scaffold_retention_above_0.3": 0.0
+ },
+ "107_strict": {
+  "n_xr": 178,
+  "sim_median": 0.33,
+  "sim_q25": 0.289,
+  "sim_q75": 0.389,
+  "sim_min": 0.132,
+  "sim_max": 0.73,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 66.9,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 2
+   },
+   "0.4": {
+    "frac_xr_above": 21.9,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 2
+   },
+   "0.5": {
+    "frac_xr_above": 3.9,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 2
+   },
+   "0.6": {
+    "frac_xr_above": 0.6,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 2
+   }
+  },
+  "scaffold_retention_above_0.3": 2.5
+ },
+ "108_loose": {
+  "n_xr": 53,
+  "sim_median": 0.348,
+  "sim_q25": 0.293,
+  "sim_q75": 0.391,
+  "sim_min": 0.183,
+  "sim_max": 0.589,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 73.6,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.4": {
+    "frac_xr_above": 22.6,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.5": {
+    "frac_xr_above": 7.5,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   }
+  },
+  "scaffold_retention_above_0.3": 7.7
+ },
+ "108_strict": {
+  "n_xr": 250,
+  "sim_median": 0.297,
+  "sim_q25": 0.248,
+  "sim_q75": 0.344,
+  "sim_min": 0.108,
+  "sim_max": 0.5,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 48.8,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.4": {
+    "frac_xr_above": 9.6,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.5": {
+    "frac_xr_above": 0.4,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   }
+  },
+  "scaffold_retention_above_0.3": 3.3
+ },
+ "201_loose": {
+  "n_xr": 43,
+  "sim_median": 0.319,
+  "sim_q25": 0.264,
+  "sim_q75": 0.389,
+  "sim_min": 0.122,
+  "sim_max": 0.575,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 55.8,
+    "fallback_wins_above": 2,
+    "fallback_wins_total": 7
+   },
+   "0.4": {
+    "frac_xr_above": 23.3,
+    "fallback_wins_above": 1,
+    "fallback_wins_total": 7
+   },
+   "0.5": {
+    "frac_xr_above": 4.7,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 7
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 7
+   }
+  },
+  "scaffold_retention_above_0.3": 0.0
+ },
+ "201_strict": {
+  "n_xr": 178,
+  "sim_median": 0.277,
+  "sim_q25": 0.226,
+  "sim_q75": 0.322,
+  "sim_min": 0.122,
+  "sim_max": 0.591,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 33.7,
+    "fallback_wins_above": 3,
+    "fallback_wins_total": 11
+   },
+   "0.4": {
+    "frac_xr_above": 7.9,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 11
+   },
+   "0.5": {
+    "frac_xr_above": 3.9,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 11
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 11
+   }
+  },
+  "scaffold_retention_above_0.3": 3.3
+ },
+ "202_loose": {
+  "n_xr": 98,
+  "sim_median": 0.323,
+  "sim_q25": 0.28,
+  "sim_q75": 0.382,
+  "sim_min": 0.122,
+  "sim_max": 0.537,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 60.2,
+    "fallback_wins_above": 8,
+    "fallback_wins_total": 20
+   },
+   "0.4": {
+    "frac_xr_above": 19.4,
+    "fallback_wins_above": 3,
+    "fallback_wins_total": 20
+   },
+   "0.5": {
+    "frac_xr_above": 7.1,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 20
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 20
+   }
+  },
+  "scaffold_retention_above_0.3": 0.0
+ },
+ "202_strict": {
+  "n_xr": 168,
+  "sim_median": 0.287,
+  "sim_q25": 0.239,
+  "sim_q75": 0.345,
+  "sim_min": 0.084,
+  "sim_max": 0.521,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 45.8,
+    "fallback_wins_above": 36,
+    "fallback_wins_total": 74
+   },
+   "0.4": {
+    "frac_xr_above": 11.3,
+    "fallback_wins_above": 10,
+    "fallback_wins_total": 74
+   },
+   "0.5": {
+    "frac_xr_above": 1.2,
+    "fallback_wins_above": 2,
+    "fallback_wins_total": 74
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 74
+   }
+  },
+  "scaffold_retention_above_0.3": 1.3
+ },
+ "203_loose": {
+  "n_xr": 104,
+  "sim_median": 0.325,
+  "sim_q25": 0.256,
+  "sim_q75": 0.38,
+  "sim_min": 0.114,
+  "sim_max": 0.52,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 63.5,
+    "fallback_wins_above": 19,
+    "fallback_wins_total": 28
+   },
+   "0.4": {
+    "frac_xr_above": 19.2,
+    "fallback_wins_above": 10,
+    "fallback_wins_total": 28
+   },
+   "0.5": {
+    "frac_xr_above": 1.9,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 28
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 28
+   }
+  },
+  "scaffold_retention_above_0.3": 1.5
+ },
+ "203_strict": {
+  "n_xr": 193,
+  "sim_median": 0.267,
+  "sim_q25": 0.208,
+  "sim_q75": 0.309,
+  "sim_min": 0.071,
+  "sim_max": 0.481,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 31.1,
+    "fallback_wins_above": 15,
+    "fallback_wins_total": 52
+   },
+   "0.4": {
+    "frac_xr_above": 3.1,
+    "fallback_wins_above": 2,
+    "fallback_wins_total": 52
+   },
+   "0.5": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 52
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 52
+   }
+  },
+  "scaffold_retention_above_0.3": 0.0
+ },
+ "204_loose": {
+  "n_xr": 114,
+  "sim_median": 0.335,
+  "sim_q25": 0.28,
+  "sim_q75": 0.384,
+  "sim_min": 0.103,
+  "sim_max": 0.589,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 63.2,
+    "fallback_wins_above": 22,
+    "fallback_wins_total": 37
+   },
+   "0.4": {
+    "frac_xr_above": 21.9,
+    "fallback_wins_above": 7,
+    "fallback_wins_total": 37
+   },
+   "0.5": {
+    "frac_xr_above": 6.1,
+    "fallback_wins_above": 2,
+    "fallback_wins_total": 37
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 37
+   }
+  },
+  "scaffold_retention_above_0.3": 0.0
+ },
+ "204_strict": {
+  "n_xr": 188,
+  "sim_median": 0.263,
+  "sim_q25": 0.227,
+  "sim_q75": 0.311,
+  "sim_min": 0.07,
+  "sim_max": 0.491,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 30.3,
+    "fallback_wins_above": 40,
+    "fallback_wins_total": 128
+   },
+   "0.4": {
+    "frac_xr_above": 5.3,
+    "fallback_wins_above": 6,
+    "fallback_wins_total": 128
+   },
+   "0.5": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 128
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 128
+   }
+  },
+  "scaffold_retention_above_0.3": 0.0
+ },
+ "205_loose": {
+  "n_xr": 339,
+  "sim_median": 0.284,
+  "sim_q25": 0.222,
+  "sim_q75": 0.337,
+  "sim_min": 0.063,
+  "sim_max": 0.494,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 44.2,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.4": {
+    "frac_xr_above": 9.4,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.5": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 0
+   }
+  },
+  "scaffold_retention_above_0.3": 0.0
+ },
+ "205_strict": {
+  "n_xr": 375,
+  "sim_median": 0.239,
+  "sim_q25": 0.192,
+  "sim_q75": 0.295,
+  "sim_min": 0.035,
+  "sim_max": 0.464,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 24.3,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 1
+   },
+   "0.4": {
+    "frac_xr_above": 1.1,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 1
+   },
+   "0.5": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 1
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 1
+   }
+  },
+  "scaffold_retention_above_0.3": 2.2
+ },
+ "206_loose": {
+  "n_xr": 37,
+  "sim_median": 0.361,
+  "sim_q25": 0.186,
+  "sim_q75": 0.429,
+  "sim_min": 0.104,
+  "sim_max": 0.525,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 59.5,
+    "fallback_wins_above": 12,
+    "fallback_wins_total": 25
+   },
+   "0.4": {
+    "frac_xr_above": 32.4,
+    "fallback_wins_above": 7,
+    "fallback_wins_total": 25
+   },
+   "0.5": {
+    "frac_xr_above": 5.4,
+    "fallback_wins_above": 1,
+    "fallback_wins_total": 25
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 25
+   }
+  },
+  "scaffold_retention_above_0.3": 13.6
+ },
+ "206_strict": {
+  "n_xr": 54,
+  "sim_median": 0.328,
+  "sim_q25": 0.199,
+  "sim_q75": 0.378,
+  "sim_min": 0.086,
+  "sim_max": 0.524,
+  "thresholds": {
+   "0.3": {
+    "frac_xr_above": 57.4,
+    "fallback_wins_above": 23,
+    "fallback_wins_total": 42
+   },
+   "0.4": {
+    "frac_xr_above": 18.5,
+    "fallback_wins_above": 7,
+    "fallback_wins_total": 42
+   },
+   "0.5": {
+    "frac_xr_above": 5.6,
+    "fallback_wins_above": 2,
+    "fallback_wins_total": 42
+   },
+   "0.6": {
+    "frac_xr_above": 0.0,
+    "fallback_wins_above": 0,
+    "fallback_wins_total": 42
+   }
+  },
+  "scaffold_retention_above_0.3": 9.7
+ }
+}

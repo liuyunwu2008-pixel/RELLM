@@ -1,0 +1,3053 @@
+{
+  "rules": [
+    {
+      "id": "R1",
+      "edit_op": "+OH@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OH at the para position introduces a phenolic oxygen with H-bond donor and acceptor capacity, increasing TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R2",
+      "edit_op": "+OCH3@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OCH3 at the meta position introduces an ether oxygen that acts as an H-bond acceptor, increasing TPSA despite the added methyl group's nonpolar surface.",
+      "confidence": 5
+    },
+    {
+      "id": "R3",
+      "edit_op": "+CN@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CN at the ortho position introduces an electron-withdrawing nitrile nitrogen with H-bond acceptor capacity, increasing TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R4",
+      "edit_op": "+NH2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding NH2 at the para position introduces an aniline nitrogen with H-bond donor and acceptor capacity, increasing TPSA even though resonance delocalization reduces its basicity.",
+      "confidence": 5
+    },
+    {
+      "id": "R5",
+      "edit_op": "replace: phenyl → pyridine",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing phenyl with pyridine exchanges an aromatic CH for an H-bond-accepting ring nitrogen, increasing TPSA while preserving the six-membered aromatic framework.",
+      "confidence": 5
+    },
+    {
+      "id": "R6",
+      "edit_op": "replace: cyclohexane → piperidine",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cyclohexane with piperidine introduces a basic secondary amine in place of a methylene, adding H-bond donor and acceptor capacity in the neutral form and increasing TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R7",
+      "edit_op": "replace: cyclohexane → tetrahydropyran",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cyclohexane with tetrahydropyran exchanges a methylene for an ether oxygen, adding an H-bond acceptor and increasing TPSA without changing ring size.",
+      "confidence": 5
+    },
+    {
+      "id": "R8",
+      "edit_op": "replace: furan → oxazole",
+      "smarts_trigger": [
+        "o1cccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing furan with oxazole introduces a pyridine-like nitrogen into the five-membered aromatic ring while retaining its oxygen, adding an H-bond acceptor and increasing TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R9",
+      "edit_op": "transform: CHO → COOH",
+      "smarts_trigger": [
+        "[#6][CX3H1]=[OX1]",
+        "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C"
+      ],
+      "direction": "increase",
+      "rationale": "Converting CHO to COOH adds a hydroxyl oxygen alongside the carbonyl oxygen, introducing an acidic H-bond donor and increasing TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R10",
+      "edit_op": "transform: C#N → CONH2",
+      "smarts_trigger": [
+        "[#6][CX2]#[NX1]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting C#N to CONH2 replaces a nitrile acceptor with a primary amide containing a carbonyl acceptor and NH2 donor, increasing TPSA through the additional oxygen and altered nitrogen environment.",
+      "confidence": 5
+    },
+    {
+      "id": "R11",
+      "edit_op": "replace: pyridine → phenyl",
+      "smarts_trigger": [
+        "n1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing pyridine with phenyl exchanges the H-bond-accepting aromatic nitrogen for CH, removing its polar contribution and decreasing TPSA while retaining ring size and aromaticity.",
+      "confidence": 5
+    },
+    {
+      "id": "R12",
+      "edit_op": "replace: piperidine → cyclohexane",
+      "smarts_trigger": [
+        "[NH]1CCCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing piperidine with cyclohexane exchanges the basic secondary amine for a methylene, removing H-bond donor and acceptor capacity and decreasing TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R13",
+      "edit_op": "replace: tetrahydropyran → cyclohexane",
+      "smarts_trigger": [
+        "O1CCCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing tetrahydropyran with cyclohexane exchanges the ring ether oxygen for a methylene, removing an H-bond acceptor and decreasing TPSA without changing ring size.",
+      "confidence": 4
+    },
+    {
+      "id": "R14",
+      "edit_op": "replace: oxazole → furan",
+      "smarts_trigger": [
+        "o1cncc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing oxazole with furan exchanges the pyridine-like ring nitrogen for CH while retaining the oxygen, removing an H-bond acceptor and decreasing TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R15",
+      "edit_op": "transform: COOH → CHO",
+      "smarts_trigger": [
+        "[#6][CX3](=[OX1])[OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting COOH to CHO removes the acidic hydroxyl oxygen and its H-bond donor capacity while retaining a carbonyl acceptor, decreasing TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R16",
+      "edit_op": "transform: CONH2 → C#N",
+      "smarts_trigger": [
+        "[#6][CX3](=[OX1])[NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CONH2 to C#N removes the amide oxygen and NH2 donor functionality, leaving a single nitrile acceptor and decreasing TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R17",
+      "edit_op": "transform: NO2 → NH2",
+      "smarts_trigger": [
+        "[#6][N+](=[OX1])[O-]",
+        "[N+](=O)[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting NO2 to NH2 removes two nitro oxygens and replaces the strongly electron-withdrawing nitro group with an amine donor group, decreasing TPSA despite introducing H-bond donor capacity.",
+      "confidence": 5
+    },
+    {
+      "id": "R18",
+      "edit_op": "transform: COOH → COOCH3",
+      "smarts_trigger": [
+        "[#6][CX3](=[OX1])[OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting COOH to COOCH3 methylates the acidic hydroxyl, eliminating H-bond donor capacity and changing the hydroxyl oxygen to an ester alkoxy oxygen with a smaller TPSA contribution.",
+      "confidence": 5
+    },
+    {
+      "id": "R19",
+      "edit_op": "transform: SO2CH3 → SCH3",
+      "smarts_trigger": [
+        "[#6][SX4](=[OX1])(=[OX1])[CH3]",
+        "*S(=O)(=O)C"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting SO2CH3 to SCH3 removes both sulfone oxygens and their strong polar H-bond acceptor contributions, decreasing TPSA while retaining a polarizable thioether sulfur.",
+      "confidence": 3
+    },
+    {
+      "id": "R20",
+      "edit_op": "transform: CH2OH → CH3",
+      "smarts_trigger": [
+        "[#6][CX4H2][OX2H1]",
+        "[CH2]O"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2OH to CH3 removes the alcohol oxygen and its H-bond donor and acceptor capacity, decreasing TPSA and replacing a polar hydroxymethyl group with a nonpolar methyl group.",
+      "confidence": 4
+    },
+    {
+      "id": "R21",
+      "edit_op": "+CN@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CN at the meta position introduces a polar, electron-withdrawing nitrile with a nitrogen H-bond acceptor, increasing TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R22",
+      "edit_op": "+SO2NH2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding SO2NH2 at the para position introduces two sulfonyl oxygen H-bond acceptors and a sulfonamide H-bond donor, substantially increasing TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R23",
+      "edit_op": "+OCH3@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OCH3 at the ortho position introduces an ether oxygen H-bond acceptor, increasing TPSA despite the added methyl group's nonpolar bulk.",
+      "confidence": 5
+    },
+    {
+      "id": "R24",
+      "edit_op": "replace: benzene → pyridazine",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing benzene with pyridazine introduces two adjacent aromatic nitrogen H-bond acceptors in place of ring CH units, increasing polarity and TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R25",
+      "edit_op": "replace: thiophene → thiazole",
+      "smarts_trigger": [
+        "s1cccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing thiophene with thiazole adds an aromatic nitrogen H-bond acceptor while retaining the ring sulfur, increasing the ring's polar atom contribution and TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R26",
+      "edit_op": "replace: cyclobutane → oxetane",
+      "smarts_trigger": [
+        "C1CCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cyclobutane with oxetane substitutes an ether oxygen for a ring methylene, introducing an H-bond acceptor and increasing TPSA while retaining a four-membered ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R27",
+      "edit_op": "replace: indene → indazole",
+      "smarts_trigger": [
+        "c1ccc2c(c1)CC=C2"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing indene with indazole introduces two ring nitrogens, typically providing one H-bond acceptor and one NH H-bond donor in the neutral unsubstituted heterocycle, increasing TPSA over the hydrocarbon ring system.",
+      "confidence": 4
+    },
+    {
+      "id": "R28",
+      "edit_op": "replace: naphthalene → quinazoline",
+      "smarts_trigger": [
+        "c1ccc2ccccc2c1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing naphthalene with quinazoline substitutes two aromatic nitrogen H-bond acceptors for ring CH units, increasing TPSA while preserving the rigid fused aromatic framework.",
+      "confidence": 5
+    },
+    {
+      "id": "R29",
+      "edit_op": "replace: pyridine → benzene",
+      "smarts_trigger": [
+        "n1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing pyridine with benzene removes the aromatic nitrogen H-bond acceptor and its basic site, decreasing TPSA by converting the ring to an all-carbon aromatic system.",
+      "confidence": 5
+    },
+    {
+      "id": "R30",
+      "edit_op": "replace: morpholine → tetrahydropyran",
+      "smarts_trigger": [
+        "O1CCNCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing morpholine with tetrahydropyran removes the ring amine nitrogen and its basic, polar contribution while retaining the ether oxygen H-bond acceptor, decreasing TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R31",
+      "edit_op": "replace: imidazole → pyrrole",
+      "smarts_trigger": [
+        "[nH]1cncc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing imidazole with pyrrole removes the pyridine-like nitrogen H-bond acceptor while retaining the pyrrolic NH donor, decreasing TPSA and eliminating the principal basic site.",
+      "confidence": 4
+    },
+    {
+      "id": "R32",
+      "edit_op": "replace: pyrimidine → pyridine",
+      "smarts_trigger": [
+        "n1cnccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing pyrimidine with pyridine exchanges one aromatic nitrogen for CH, removing an H-bond acceptor and decreasing TPSA while retaining one ring nitrogen.",
+      "confidence": 5
+    },
+    {
+      "id": "R33",
+      "edit_op": "transform: CONH2 → CN",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CONH2 to CN replaces a primary amide's carbonyl acceptor and NH donor with a single nitrile nitrogen acceptor, reducing the polar fragment contribution and decreasing TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R34",
+      "edit_op": "transform: NO2 → NH2",
+      "smarts_trigger": [
+        "[N+](=[OX1])[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting NO2 to NH2 removes the two nitro oxygens and introduces an amino H-bond donor with a smaller polar fragment contribution, decreasing TPSA despite retaining hydrogen-bonding capacity.",
+      "confidence": 5
+    },
+    {
+      "id": "R35",
+      "edit_op": "transform: COOH → COOCH3",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting COOH to COOCH3 replaces the acidic hydroxyl with a methyl ester, eliminating an H-bond donor and giving the ester oxygens a lower combined TPSA contribution than the carboxylic acid oxygens.",
+      "confidence": 5
+    },
+    {
+      "id": "R36",
+      "edit_op": "transform: CH2OH → CH3",
+      "smarts_trigger": [
+        "[CH2][OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2OH to CH3 removes the alcohol oxygen and its H-bond donor and acceptor functionality, decreasing TPSA and leaving a nonpolar methyl group.",
+      "confidence": 5
+    },
+    {
+      "id": "R37",
+      "edit_op": "transform: SO2CH3 → SCH3",
+      "smarts_trigger": [
+        "[SX4](=[OX1])(=[OX1])[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting SO2CH3 to SCH3 removes both sulfonyl oxygen H-bond acceptors and leaves a less polar thioether sulfur, decreasing TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R38",
+      "edit_op": "transform: NHCOCH3 → N(CH3)2",
+      "smarts_trigger": [
+        "[NX3H1][CX3](=[OX1])[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting NHCOCH3 to N(CH3)2 removes the amide carbonyl oxygen and NH H-bond donor, leaving a tertiary amine with a substantially smaller neutral-form TPSA contribution despite its greater basicity.",
+      "confidence": 4
+    },
+    {
+      "id": "R39",
+      "edit_op": "+CONH2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CONH2 at the ortho position introduces a carbonyl H-bond acceptor and an amide NH2 H-bond donor, increasing TPSA. Ortho steric effects can alter amide orientation but do not remove these polar-atom contributions.",
+      "confidence": 5
+    },
+    {
+      "id": "R40",
+      "edit_op": "+NHCOCH3@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding NHCOCH3 at the meta position introduces an amide carbonyl H-bond acceptor and an NH H-bond donor, increasing TPSA. Resonance delocalization makes the amide nitrogen nonbasic while retaining its polar surface contribution.",
+      "confidence": 5
+    },
+    {
+      "id": "R41",
+      "edit_op": "transform: CHO → COOH",
+      "smarts_trigger": [
+        "[CX3H1](=[OX1])",
+        "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C"
+      ],
+      "direction": "increase",
+      "rationale": "Converting CHO to COOH adds a hydroxyl oxygen alongside the carbonyl oxygen, increasing TPSA and introducing an H-bond donor in the neutral acid. The COOH group also introduces acidity and substantial ionization near physiological pH.",
+      "confidence": 5
+    },
+    {
+      "id": "R42",
+      "edit_op": "transform: SCH3 → S(=O)(=O)CH3",
+      "smarts_trigger": [
+        "[SX2H0][CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Oxidizing SCH3 to S(=O)(=O)CH3 introduces two strongly polar sulfone oxygens that act as H-bond acceptors. These additional oxygen contributions increase TPSA relative to the thioether.",
+      "confidence": 5
+    },
+    {
+      "id": "R43",
+      "edit_op": "transform: CH2CH3 → CH2CH2NH2",
+      "smarts_trigger": [
+        "[CH2][CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting CH2CH3 to CH2CH2NH2 adds a primary amine nitrogen, introducing an H-bond donor and, in its neutral form, an H-bond acceptor, thereby increasing TPSA. The basic NH2 group also increases the propensity for protonation in aqueous media.",
+      "confidence": 5
+    },
+    {
+      "id": "R44",
+      "edit_op": "transform: NHOH → NH2",
+      "smarts_trigger": [
+        "[NX3H1][OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting NHOH to NH2 removes the hydroxyl oxygen and its polar surface contribution while retaining a nitrogen H-bond donor. Although nitrogen basicity and its individual TPSA contribution change, the net loss of oxygen decreases TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R45",
+      "edit_op": "transform: OOH → OH",
+      "smarts_trigger": [
+        "[OX2H0][OX2H1]",
+        "CCCCC(=O)C1=C(O)C2=C(O)C=C(O)C(O)=C2C(O)=C1O"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting OOH to OH removes one peroxide oxygen while retaining a hydroxyl H-bond donor. The reduction in oxygen count removes a polar-atom contribution and decreases TPSA.",
+      "confidence": 2
+    },
+    {
+      "id": "R46",
+      "edit_op": "replace: morpholine → tetrahydropyran",
+      "smarts_trigger": [
+        "[OX2]1[CH2][CH2][NH1][CH2][CH2]1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing morpholine with tetrahydropyran exchanges the ring NH for CH2 while retaining the ether oxygen and six-membered ring. Removing the basic nitrogen eliminates its H-bonding and polar surface contributions, decreasing TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R47",
+      "edit_op": "replace: imidazole → furan",
+      "smarts_trigger": [
+        "[nH]1cncc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing imidazole with furan exchanges two ring nitrogens, including an NH H-bond donor, for one ether-like aromatic oxygen. Furan retains an H-bond acceptor but has a lower total heteroatom polar surface contribution, decreasing TPSA and removing the basic imidazole nitrogen.",
+      "confidence": 3
+    },
+    {
+      "id": "R48",
+      "edit_op": "replace: piperazine → piperidine",
+      "smarts_trigger": [
+        "[NH1]1[CH2][CH2][NH1][CH2][CH2]1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing piperazine with piperidine exchanges one ring NH for CH2 while retaining the six-membered saturated ring. Removing one amine nitrogen reduces H-bonding capacity and the number of polar atoms, decreasing TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R49",
+      "edit_op": "replace: 1,3,4-oxadiazole → furan",
+      "smarts_trigger": [
+        "o1cnnc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing 1,3,4-oxadiazole with furan exchanges both aromatic nitrogens for CH units while retaining the ring oxygen and five-membered aromatic framework. Removing two H-bond acceptor nitrogens reduces the ring's polar surface contribution and decreases TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R50",
+      "edit_op": "+OMe@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OMe at the meta position introduces an ether oxygen that acts as an H-bond acceptor and adds a polar atom contribution, increasing TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R51",
+      "edit_op": "+NH2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding NH2 at the ortho position introduces an amino nitrogen with H-bond donor and acceptor capacity, increasing TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R52",
+      "edit_op": "+COOH@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding COOH at the para position introduces a carbonyl oxygen and a hydroxyl oxygen, increasing TPSA through their polar atom contributions. The COOH group also introduces acidity and H-bond donor and acceptor capacity.",
+      "confidence": 5
+    },
+    {
+      "id": "R53",
+      "edit_op": "+SO2NH2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding SO2NH2 at the meta position introduces two sulfonyl oxygen acceptors and a sulfonamide NH2 donor, substantially increasing TPSA through the added polar functional group.",
+      "confidence": 5
+    },
+    {
+      "id": "R54",
+      "edit_op": "replace: cyclohexane → morpholine",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cyclohexane with morpholine exchanges two ring carbons for an ether oxygen and an amine nitrogen. These heteroatoms introduce H-bonding capacity and polar atom contributions absent from cyclohexane, increasing TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R55",
+      "edit_op": "replace: cyclobutane → azetidine",
+      "smarts_trigger": [
+        "C1CCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cyclobutane with azetidine exchanges one ring carbon for a basic amine nitrogen. The azetidine nitrogen introduces H-bonding capacity and a polar atom contribution, increasing TPSA relative to the hydrocarbon ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R56",
+      "edit_op": "transform: CHO → COOH",
+      "smarts_trigger": [
+        "[#6]-[CX3H1](=[OX1])",
+        "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C"
+      ],
+      "direction": "increase",
+      "rationale": "Transforming CHO into COOH retains the carbonyl oxygen and adds a hydroxyl oxygen, increasing TPSA. The resulting COOH group also introduces an acidic proton and H-bond donor capacity absent from CHO.",
+      "confidence": 5
+    },
+    {
+      "id": "R57",
+      "edit_op": "transform: SCH3 → S(=O)(=O)CH3",
+      "smarts_trigger": [
+        "[#6]-[SX2]-[CH3]",
+        "*SC"
+      ],
+      "direction": "increase",
+      "rationale": "Oxidizing SCH3 to S(=O)(=O)CH3 adds two sulfonyl oxygen acceptors and creates strongly polarized sulfur–oxygen bonds. The resulting methyl sulfone has a higher total polar atom contribution and thus higher TPSA than the thioether.",
+      "confidence": 5
+    },
+    {
+      "id": "R58",
+      "edit_op": "replace: morpholine → piperidine",
+      "smarts_trigger": [
+        "O1CCNCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing morpholine with piperidine exchanges the ring ether oxygen for a methylene group while retaining the amine nitrogen. Removing this oxygen H-bond acceptor decreases TPSA, even though loss of its inductive withdrawal increases amine basicity.",
+      "confidence": 5
+    },
+    {
+      "id": "R59",
+      "edit_op": "replace: piperazine → piperidine",
+      "smarts_trigger": [
+        "N1CCNCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing piperazine with piperidine exchanges one ring nitrogen for a methylene group. Removing an amine polar center reduces H-bonding capacity and decreases TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R60",
+      "edit_op": "replace: 1,3-dioxolane → tetrahydrofuran",
+      "smarts_trigger": [
+        "O1COCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing 1,3-dioxolane with tetrahydrofuran exchanges one of the two ring oxygens for a methylene group. This removes an ether H-bond acceptor and its polar atom contribution, decreasing TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R61",
+      "edit_op": "transform: COOH → COOCH3",
+      "smarts_trigger": [
+        "[CX3](=[OX1])-[OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming COOH into COOCH3 methylates the acidic hydroxyl oxygen, eliminating H-bond donor capacity and forming a methyl ester. The ester oxygen has a smaller TPSA contribution than the carboxylic acid hydroxyl oxygen, so TPSA decreases despite retaining both oxygens.",
+      "confidence": 5
+    },
+    {
+      "id": "R62",
+      "edit_op": "transform: CONH2 → CON(CH3)2",
+      "smarts_trigger": [
+        "[CX3](=[OX1])-[NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming CONH2 into CON(CH3)2 replaces both amide N–H bonds with N–CH3 bonds, eliminating H-bond donor capacity. The tertiary amide nitrogen has a smaller TPSA contribution than the primary amide nitrogen, decreasing TPSA while retaining the carbonyl acceptor.",
+      "confidence": 5
+    },
+    {
+      "id": "R63",
+      "edit_op": "transform: SO2NH2 → SO2CH3",
+      "smarts_trigger": [
+        "[SX4](=[OX1])(=[OX1])-[NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming SO2NH2 into SO2CH3 replaces the sulfonamide NH2 group with a nonpolar methyl group while retaining both sulfonyl oxygens. Removing the nitrogen polar center and its H-bond donor capacity decreases TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R64",
+      "edit_op": "transform: NH2 → N(CH3)2",
+      "smarts_trigger": [
+        "[#6]-[NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming NH2 into N(CH3)2 replaces two N–H bonds with N–CH3 bonds, eliminating H-bond donor capacity and adding nonpolar methyl bulk. The tertiary amine nitrogen has a smaller TPSA contribution than the primary amine nitrogen, decreasing TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R65",
+      "edit_op": "transform: OH → OCH3",
+      "smarts_trigger": [
+        "[c]-[OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming OH into OCH3 methylates the phenolic oxygen, removing H-bond donor capacity while retaining an oxygen acceptor. The ether oxygen has a smaller TPSA contribution than the hydroxyl oxygen, so TPSA decreases as nonpolar methyl bulk is added.",
+      "confidence": 5
+    },
+    {
+      "id": "R66",
+      "edit_op": "transform: NHCH3 → N(CH3)2",
+      "smarts_trigger": [
+        "[#6]-[NX3H1]-[CH3]",
+        "[*]NC"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming NHCH3 into N(CH3)2 replaces the remaining N–H bond with N–CH3, eliminating H-bond donor capacity and adding nonpolar methyl bulk. The tertiary amine nitrogen has a smaller TPSA contribution than the secondary amine nitrogen, decreasing TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R67",
+      "edit_op": "+C#N@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C#N at the para position introduces a polar, electron-withdrawing nitrile nitrogen that acts as an H-bond acceptor, increasing TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R68",
+      "edit_op": "+NO2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding NO2 at the meta position introduces two polar oxygen atoms and strong inductive electron withdrawal; the added nitro heteroatoms increase TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 4
+    },
+    {
+      "id": "R69",
+      "edit_op": "+P(=O)(OH)2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding P(=O)(OH)2 at the ortho position introduces a highly polar phosphonic acid group with three oxygen atoms and acidic OH groups, increasing TPSA and H-bonding capacity.",
+      "confidence": 3
+    },
+    {
+      "id": "R70",
+      "edit_op": "replace: thiophene → thiophene-1,1-dioxide",
+      "smarts_trigger": [
+        "s1cccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing thiophene with thiophene-1,1-dioxide adds two strongly polar S=O bonds and oxygen H-bond acceptors, increasing TPSA while disrupting thiophene aromaticity.",
+      "confidence": 2
+    },
+    {
+      "id": "R71",
+      "edit_op": "transform: CH2CH3 → C(=O)NH2",
+      "smarts_trigger": [
+        "[CH2X4][CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing CH2CH3 with C(=O)NH2 introduces a polar primary amide containing a carbonyl H-bond acceptor and an NH2 H-bond donor, increasing TPSA over the nonpolar ethyl group.",
+      "confidence": 4
+    },
+    {
+      "id": "R72",
+      "edit_op": "ring_fusion: pyrrole",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusion of a pyrrole ring introduces a pyrrolic NH H-bond donor, whose nitrogen contributes additional TPSA relative to the original carbocycle; ring fusion also increases scaffold rigidity.",
+      "confidence": 3
+    },
+    {
+      "id": "R73",
+      "edit_op": "transform: NO2 → NH2",
+      "smarts_trigger": [
+        "[N+X3](=[OX1])[O-]",
+        "[N+](=O)[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting NO2 to NH2 removes two polar oxygen atoms and replaces the strongly electron-withdrawing nitro group with an H-bond-donating amino group; the neutral NH2 group contributes less TPSA than NO2.",
+      "confidence": 5
+    },
+    {
+      "id": "R74",
+      "edit_op": "transform: C#N → CHO",
+      "smarts_trigger": [
+        "[CX2]#[NX1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting C#N to CHO replaces a nitrile nitrogen with an aldehyde carbonyl oxygen while retaining one H-bond acceptor; the CHO oxygen has a smaller standard TPSA contribution than the nitrile nitrogen, decreasing TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R75",
+      "edit_op": "transform: N=N → CH=CH",
+      "smarts_trigger": [
+        "[NX2H0]=[NX2H0]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing N=N with CH=CH removes both polar azo nitrogen atoms and their H-bond-accepting functionality, leaving a hydrocarbon alkene with no heteroatom TPSA contribution and thereby decreasing TPSA.",
+      "confidence": 2
+    },
+    {
+      "id": "R76",
+      "edit_op": "transform: CH(OH)CH3 → C(=O)CH3",
+      "smarts_trigger": [
+        "[CHX4]([OX2H1])[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Oxidizing CH(OH)CH3 to C(=O)CH3 removes the hydroxyl H-bond donor while retaining an oxygen H-bond acceptor; the ketone oxygen has a smaller standard TPSA contribution than the alcohol oxygen, decreasing TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R77",
+      "edit_op": "+C#N@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C#N at the meta position introduces a polar nitrile nitrogen that acts as a hydrogen-bond acceptor, increasing TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R78",
+      "edit_op": "+S(=O)(=O)CH3@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding S(=O)(=O)CH3 at the ortho position introduces two polar sulfone oxygens that act as hydrogen-bond acceptors, increasing TPSA. Ortho steric bulk can alter conformation but does not remove these topological polar contributions.",
+      "confidence": 4
+    },
+    {
+      "id": "R79",
+      "edit_op": "+P(=O)(OH)2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding P(=O)(OH)2 at the para position introduces a phosphoryl oxygen and two acidic hydroxyl groups, increasing hydrogen-bonding capacity and TPSA. Ionization of the phosphonic acid further increases its charge-associated polarity.",
+      "confidence": 3
+    },
+    {
+      "id": "R80",
+      "edit_op": "replace: pyrrole → imidazole",
+      "smarts_trigger": [
+        "[nH]1cccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing pyrrole with imidazole introduces an additional pyridine-like ring nitrogen while retaining the pyrrolic NH. This adds a hydrogen-bond acceptor and a basic site, increasing TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R81",
+      "edit_op": "replace: indole → benzimidazole",
+      "smarts_trigger": [
+        "c1ccc2[nH]ccc2c1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing indole with benzimidazole introduces a pyridine-like nitrogen into the five-membered ring while retaining an NH donor. The additional hydrogen-bond acceptor increases TPSA and introduces a more basic site.",
+      "confidence": 4
+    },
+    {
+      "id": "R82",
+      "edit_op": "transform: CH3 → CH2OH",
+      "smarts_trigger": [
+        "[CH3]-[CX4]",
+        "[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Transforming CH3 into CH2OH adds a hydroxyl oxygen with hydrogen-bond donor and acceptor capacity. This replaces a nonpolar methyl terminus with a polar alcohol and increases TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R83",
+      "edit_op": "transform: CHO → CH=NOH",
+      "smarts_trigger": [
+        "[CX3H1](=O)-[#6]",
+        "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C"
+      ],
+      "direction": "increase",
+      "rationale": "Transforming CHO into CH=NOH replaces an aldehyde carbonyl with an oxime containing both nitrogen and hydroxyl oxygen. The oxime adds hydrogen-bond donor capacity and has a larger combined polar-atom contribution, increasing TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R84",
+      "edit_op": "replace: tetrazole → 1,2,4-triazole",
+      "smarts_trigger": [
+        "c1nnn[nH]1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing tetrazole with 1,2,4-triazole removes one ring nitrogen and replaces it with carbon, decreasing the ring's polar-atom contribution to TPSA. The 1,2,4-triazole also has substantially weaker NH acidity than tetrazole.",
+      "confidence": 3
+    },
+    {
+      "id": "R85",
+      "edit_op": "replace: quinoxaline → quinoline",
+      "smarts_trigger": [
+        "c1ccc2nccnc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing quinoxaline with quinoline replaces one pyridine-like ring nitrogen with CH while retaining the fused aromatic framework. Loss of that hydrogen-bond acceptor decreases TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R86",
+      "edit_op": "replace: sulfolane → thiolane",
+      "smarts_trigger": [
+        "O=S1(=O)CCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing sulfolane with thiolane removes both sulfone oxygens and converts the ring sulfur into a thioether. Removing these strongly polar oxygen acceptors decreases TPSA despite the retained sulfur atom.",
+      "confidence": 2
+    },
+    {
+      "id": "R87",
+      "edit_op": "transform: OH → OCH3",
+      "smarts_trigger": [
+        "[CX4]-[OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming OH into OCH3 converts an alcohol into a methyl ether, eliminating hydrogen-bond donor capacity while retaining an oxygen acceptor. Ether oxygen has a smaller topological polar contribution than hydroxyl oxygen, so TPSA decreases.",
+      "confidence": 5
+    },
+    {
+      "id": "R88",
+      "edit_op": "transform: C#N → CH3",
+      "smarts_trigger": [
+        "[CX2]#[NX1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming C#N into CH3 removes the polar nitrile nitrogen and its hydrogen-bond acceptor capacity. The resulting nonpolar methyl group contributes no heteroatom polar surface, decreasing TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R89",
+      "edit_op": "transform: N(CH3)2 → CH(CH3)2",
+      "smarts_trigger": [
+        "[NX3H0]([CH3])[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming N(CH3)2 into CH(CH3)2 replaces the nitrogen center with a nonpolar carbon center, eliminating its polar surface contribution. For a neutral amine, this also removes hydrogen-bond acceptor capacity and a basic site, decreasing TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R90",
+      "edit_op": "transform: NHNH2 → NH2",
+      "smarts_trigger": [
+        "[NX3H1]-[NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming NHNH2 into NH2 removes one nitrogen from the hydrazine unit while retaining an amino group. The reduced number of polar nitrogen atoms and hydrogen-bonding sites decreases TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R91",
+      "edit_op": "transform: OOH → OH",
+      "smarts_trigger": [
+        "[OX2H0]-[OX2H1]",
+        "CCCCC(=O)C1=C(O)C2=C(O)C=C(O)C(O)=C2C(O)=C1O"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming OOH into OH removes one oxygen from a hydroperoxide while retaining a hydroxyl hydrogen-bond donor. The loss of an oxygen polar-surface contribution decreases TPSA.",
+      "confidence": 2
+    },
+    {
+      "id": "R92",
+      "edit_op": "+C(=O)OCH3@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C(=O)OCH3 at ortho introduces a methyl ester with two oxygen H-bond acceptors, increasing TPSA relative to the unsubstituted phenyl ring. Ortho steric crowding can change ester orientation but does not remove its polar oxygen contributions.",
+      "confidence": 5
+    },
+    {
+      "id": "R93",
+      "edit_op": "+S(=O)CH3@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding S(=O)CH3 at para introduces a methyl sulfoxide with a strongly polarized S–O bond and an oxygen H-bond acceptor, increasing TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 3
+    },
+    {
+      "id": "R94",
+      "edit_op": "replace: indene → indole",
+      "smarts_trigger": [
+        "c1ccc2c(c1)CC=C2"
+      ],
+      "direction": "increase",
+      "rationale": "The indene → indole replacement introduces a pyrrolic NH into the fused ring system, adding an H-bond donor and increasing TPSA relative to the nitrogen-free indene scaffold.",
+      "confidence": 4
+    },
+    {
+      "id": "R95",
+      "edit_op": "replace: cyclobutane → oxetane",
+      "smarts_trigger": [
+        "[CH2]1[CH2][CH2][CH2]1"
+      ],
+      "direction": "increase",
+      "rationale": "The cyclobutane → oxetane replacement exchanges a ring methylene for an ether oxygen while retaining a four-membered ring. The oxetane oxygen adds an H-bond acceptor and polar surface, increasing TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R96",
+      "edit_op": "transform: CHO → COOH",
+      "smarts_trigger": [
+        "[CH1](=[O])",
+        "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C"
+      ],
+      "direction": "increase",
+      "rationale": "The CHO → COOH transformation converts an aldehyde into a carboxylic acid, adding a hydroxyl oxygen and an H-bond donor in the neutral form. This additional polar oxygen increases TPSA, while COOH acidity also enables ionization at physiological pH.",
+      "confidence": 5
+    },
+    {
+      "id": "R97",
+      "edit_op": "ring_fusion: imidazole",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusing an imidazole ring onto phenyl introduces two polar nitrogen atoms, including a pyridine-like H-bond acceptor and, in the unsubstituted NH form, a pyrrolic H-bond donor. These nitrogen contributions increase TPSA despite the additional aromatic ring area and rigidity.",
+      "confidence": 4
+    },
+    {
+      "id": "R98",
+      "edit_op": "transform: CH(OH)CH3 → C(=O)CH3",
+      "smarts_trigger": [
+        "[CH1]([OX2H1])[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "The CH(OH)CH3 → C(=O)CH3 transformation oxidizes a secondary alcohol to a methyl ketone, removing an H-bond donor while retaining an oxygen acceptor. The carbonyl oxygen has a lower standard TPSA contribution than the alcohol oxygen, so TPSA decreases.",
+      "confidence": 5
+    },
+    {
+      "id": "R99",
+      "edit_op": "replace: 1,4-dioxane → tetrahydropyran",
+      "smarts_trigger": [
+        "O1CCOCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "The 1,4-dioxane → tetrahydropyran replacement exchanges one ring ether oxygen for a methylene while retaining a six-membered ring. Losing one H-bond acceptor lowers the ring's polar surface contribution and decreases TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R100",
+      "edit_op": "replace: hydantoin → succinimide",
+      "smarts_trigger": [
+        "O=C1[NH]C(=O)[NH]C1"
+      ],
+      "direction": "decrease",
+      "rationale": "The hydantoin → succinimide replacement exchanges one ring NH for a methylene while retaining both carbonyl groups. Removal of this polar nitrogen and H-bond donor decreases TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R101",
+      "edit_op": "replace: uracil → 2-pyridone",
+      "smarts_trigger": [
+        "O=c1cc[nH]c(=O)[nH]1"
+      ],
+      "direction": "decrease",
+      "rationale": "The uracil → 2-pyridone replacement removes one carbonyl oxygen and one ring NH, leaving a single lactam unit in 2-pyridone. The loss of an oxygen H-bond acceptor and a nitrogen H-bond donor decreases TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R102",
+      "edit_op": "+C#N@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C#N at the ortho position introduces a polar, electron-withdrawing nitrile with an H-bond-accepting nitrogen, increasing TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R103",
+      "edit_op": "+NO2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding NO2 at the para position introduces two polar oxygen atoms and a strongly electron-withdrawing nitro group, increasing TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 3
+    },
+    {
+      "id": "R104",
+      "edit_op": "+NH2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding NH2 at the meta position introduces an amino nitrogen with H-bond-donor and H-bond-acceptor capacity, increasing TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R105",
+      "edit_op": "+COOH@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding COOH at the ortho position introduces a carboxylic acid with two oxygen atoms and H-bond-donor and H-bond-acceptor functionality, increasing TPSA. Its acidity also favors carboxylate formation near physiological pH, further increasing ionic polarity.",
+      "confidence": 5
+    },
+    {
+      "id": "R106",
+      "edit_op": "transform: SCH3 → S(=O)CH3",
+      "smarts_trigger": [
+        "[SX2H0]-[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Oxidizing SCH3 to S(=O)CH3 introduces a strongly polar sulfoxide oxygen that acts as an H-bond acceptor, increasing TPSA relative to the thioether.",
+      "confidence": 4
+    },
+    {
+      "id": "R107",
+      "edit_op": "transform: N(CH3)2 → N(CH3)C(=O)CH3",
+      "smarts_trigger": [
+        "[NX3H0]([CH3])[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting N(CH3)2 to N(CH3)C(=O)CH3 adds a carbonyl oxygen and creates a tertiary amide, increasing TPSA despite loss of nitrogen H-bond-acceptor capacity. Amide resonance also substantially reduces nitrogen basicity.",
+      "confidence": 4
+    },
+    {
+      "id": "R108",
+      "edit_op": "ring_fusion: furan",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusing a furan ring onto the phenyl ring introduces an aromatic oxygen H-bond acceptor, increasing TPSA relative to the all-carbon starting ring. The fused furan also increases scaffold rigidity.",
+      "confidence": 3
+    },
+    {
+      "id": "R109",
+      "edit_op": "replace: hydantoin → pyrrolidin-2-one",
+      "smarts_trigger": [
+        "O=C1NCC(=O)N1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing hydantoin with pyrrolidin-2-one removes one carbonyl oxygen and one ring nitrogen while retaining a lactam, reducing polar heteroatom content and decreasing TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R110",
+      "edit_op": "replace: uracil → pyrimidin-2-one",
+      "smarts_trigger": [
+        "O=c1cc[nH]c(=O)[nH]1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing uracil with pyrimidin-2-one removes one carbonyl oxygen while retaining the two ring nitrogens, reducing oxygen-derived polar surface area and decreasing TPSA despite changes in nitrogen H-bonding associated with tautomerism.",
+      "confidence": 3
+    },
+    {
+      "id": "R111",
+      "edit_op": "transform: CHO → CH=NOH",
+      "smarts_trigger": [
+        "[CX3H1](=O)[#6]",
+        "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C"
+      ],
+      "direction": "increase",
+      "rationale": "Converting CHO to the oxime CH=NOH replaces a carbonyl oxygen with a nitrogen–oxygen unit and adds an OH hydrogen-bond donor. The additional polar nitrogen and hydroxyl functionality increase TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R112",
+      "edit_op": "transform: CH2OH → C(=O)NH2",
+      "smarts_trigger": [
+        "[CH2][OX2H1]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing CH2OH with the primary amide C(=O)NH2 introduces an amide nitrogen alongside the carbonyl oxygen. The combined polar surface contributions of the carbonyl acceptor and NH2 donor increase TPSA relative to the alcohol.",
+      "confidence": 4
+    },
+    {
+      "id": "R113",
+      "edit_op": "transform: OCH3 → OCH2CH2OH",
+      "smarts_trigger": [
+        "[OX2][CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing OCH3 with OCH2CH2OH retains the ether oxygen and adds a terminal hydroxyl oxygen that supplies hydrogen-bond donor and acceptor capacity. This additional polar functionality increases TPSA despite the longer carbon chain.",
+      "confidence": 5
+    },
+    {
+      "id": "R114",
+      "edit_op": "transform: N(CH3)2 → [N+](CH3)2[O-]",
+      "smarts_trigger": [
+        "[NX3;H0]([CH3])[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Oxidizing N(CH3)2 to [N+](CH3)2[O-] introduces an oxygen atom and a charge-separated amine N-oxide functionality. The strongly polar N–O unit increases TPSA relative to the tertiary amine.",
+      "confidence": 3
+    },
+    {
+      "id": "R115",
+      "edit_op": "ring_fusion: 1,3-dioxole",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusing a 1,3-dioxole ring onto the aromatic ring introduces two ether oxygen hydrogen-bond acceptors. These oxygens increase TPSA, while the fused ring constrains the conformation of the oxygen-containing substituent.",
+      "confidence": 4
+    },
+    {
+      "id": "R116",
+      "edit_op": "transform: NO2 → F",
+      "smarts_trigger": [
+        "[N+](=O)[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing NO2 with F removes the nitro group's polar nitrogen–oxygen functionality and its oxygen acceptors. Covalently bound F retains inductive electron withdrawal but contributes no conventional TPSA, so TPSA decreases.",
+      "confidence": 5
+    },
+    {
+      "id": "R117",
+      "edit_op": "transform: CH2OH → CH2F",
+      "smarts_trigger": [
+        "[CH2][OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CH2OH with CH2F removes the hydroxyl oxygen and eliminates its hydrogen-bond donor and acceptor contributions. Although CH2F has a polar C–F bond, covalently bound fluorine contributes no conventional TPSA, so TPSA decreases.",
+      "confidence": 4
+    },
+    {
+      "id": "R118",
+      "edit_op": "transform: OCH3 → CH3",
+      "smarts_trigger": [
+        "[OX2][CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing OCH3 with CH3 removes an ether oxygen hydrogen-bond acceptor and its polar surface contribution. The resulting CH3 group contains no polar heteroatom, decreasing TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R119",
+      "edit_op": "replace: 1,4-dioxane → tetrahydrofuran",
+      "smarts_trigger": [
+        "O1CCOCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing 1,4-dioxane with tetrahydrofuran contracts the six-membered ring to a five-membered ring and reduces the number of ether oxygens from two to one. Loss of one oxygen hydrogen-bond acceptor decreases TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R120",
+      "edit_op": "+OCH2CH2OH@alpha",
+      "smarts_trigger": [
+        "C1CCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OCH2CH2OH at the alpha position introduces an ether oxygen and a terminal hydroxyl group, increasing TPSA through two oxygen-derived polar contributions. The ether provides an H-bond acceptor, while the hydroxyl adds H-bond donor and acceptor functionality.",
+      "confidence": 4
+    },
+    {
+      "id": "R121",
+      "edit_op": "transform: CHO → CH=NOH",
+      "smarts_trigger": [
+        "[CX3H1](=[OX1])-[#6]",
+        "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C"
+      ],
+      "direction": "increase",
+      "rationale": "Converting CHO to CH=NOH replaces the aldehyde carbonyl with an oxime containing both nitrogen and oxygen, increasing TPSA. CH=NOH also introduces an OH H-bond donor while retaining H-bond acceptor functionality.",
+      "confidence": 4
+    },
+    {
+      "id": "R122",
+      "edit_op": "replace: benzofuran → indole",
+      "smarts_trigger": [
+        "c1ccc2occc2c1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing benzofuran with indole exchanges the ring ether oxygen for a pyrrolic NH, changing an H-bond acceptor into an H-bond donor. The pyrrolic NH has a larger TPSA fragment contribution than the benzofuran oxygen, giving a modest increase in TPSA despite preserving the fused-ring framework.",
+      "confidence": 4
+    },
+    {
+      "id": "R123",
+      "edit_op": "replace: morpholine → tetrahydropyran",
+      "smarts_trigger": [
+        "O1CC[NH]CC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing morpholine with tetrahydropyran exchanges the ring NH for CH2 while retaining the ether oxygen, removing a polar nitrogen contribution and decreasing TPSA. This also removes the amine H-bond donor and basic center.",
+      "confidence": 4
+    },
+    {
+      "id": "R124",
+      "edit_op": "replace: pyridazine → pyrrole",
+      "smarts_trigger": [
+        "n1ncccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing pyridazine with pyrrole changes two pyridine-like nitrogen H-bond acceptors into one pyrrolic NH H-bond donor. The single pyrrole nitrogen contributes less TPSA than the two pyridazine nitrogens combined, so this ring contraction decreases TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R125",
+      "edit_op": "transform: OOH → OH",
+      "smarts_trigger": [
+        "[#6]-[OX2]-[OX2H1]",
+        "CCCCC(=O)C1=C(O)C2=C(O)C=C(O)C(O)=C2C(O)=C1O"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting OOH to OH removes one oxygen atom from the hydroperoxide while retaining a hydroxyl H-bond donor. Removing that oxygen reduces the polar heteroatom contribution and therefore decreases TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R126",
+      "edit_op": "transform: NHNH2 → NHCH3",
+      "smarts_trigger": [
+        "[#6]-[NX3H1]-[NX3H2]",
+        "[*]NN"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting NHNH2 to NHCH3 replaces the terminal NH2 nitrogen with a nonpolar methyl carbon, eliminating one nitrogen-derived polar contribution and decreasing TPSA. The NHCH3 product retains one NH H-bond donor but has fewer nitrogen H-bonding sites than NHNH2.",
+      "confidence": 3
+    },
+    {
+      "id": "R127",
+      "edit_op": "replace: imidazolidin-2-one → pyrrolidin-2-one",
+      "smarts_trigger": [
+        "O=C1[NH]CC[NH]1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing imidazolidin-2-one with pyrrolidin-2-one exchanges one urea-like ring NH for CH2 while retaining the carbonyl and the other NH. Removing this H-bond donor nitrogen reduces the ring's polar heteroatom contribution and decreases TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R128",
+      "edit_op": "+C(=O)CH3@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C(=O)CH3 at the ortho position introduces a polar carbonyl oxygen that acts as an H-bond acceptor, increasing TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 4
+    },
+    {
+      "id": "R129",
+      "edit_op": "+OCF3@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OCF3 at the meta position introduces an ether oxygen with a polar surface contribution, increasing TPSA. The fluorinated carbon increases lipophilicity and withdraws electron density inductively, but the TPSA increase comes from the oxygen rather than the fluorine atoms.",
+      "confidence": 4
+    },
+    {
+      "id": "R130",
+      "edit_op": "transform: CHO → COOH",
+      "smarts_trigger": [
+        "[CX3;H1](=[OX1])",
+        "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C"
+      ],
+      "direction": "increase",
+      "rationale": "The CHO → COOH transformation adds a hydroxyl oxygen to the retained carbonyl, introducing an H-bond donor and increasing TPSA. The resulting COOH group also introduces acidity and is commonly ionized near physiological pH.",
+      "confidence": 5
+    },
+    {
+      "id": "R131",
+      "edit_op": "replace: naphthalene → quinoline",
+      "smarts_trigger": [
+        "c1ccc2ccccc2c1"
+      ],
+      "direction": "increase",
+      "rationale": "The naphthalene → quinoline replacement exchanges an aromatic CH for a ring nitrogen, adding an H-bond acceptor and increasing TPSA while retaining the fused aromatic framework.",
+      "confidence": 5
+    },
+    {
+      "id": "R132",
+      "edit_op": "replace: cyclopentane → tetrahydrofuran",
+      "smarts_trigger": [
+        "C1CCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "The cyclopentane → tetrahydrofuran replacement exchanges a ring CH2 for an ether oxygen, adding an H-bond acceptor and increasing TPSA without changing the five-membered ring size.",
+      "confidence": 5
+    },
+    {
+      "id": "R133",
+      "edit_op": "replace: pyrimidine → 1,3,5-triazine",
+      "smarts_trigger": [
+        "n1cnccc1"
+      ],
+      "direction": "increase",
+      "rationale": "The pyrimidine → 1,3,5-triazine replacement introduces an additional aromatic nitrogen in place of CH, adding an H-bond acceptor and increasing TPSA. The additional electron-withdrawing ring nitrogen also makes the aromatic system more electron-deficient.",
+      "confidence": 4
+    },
+    {
+      "id": "R134",
+      "edit_op": "transform: COOH → COOCH3",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[OX2;H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "The COOH → COOCH3 transformation forms a methyl ester, removing the acidic H-bond donor and converting the hydroxyl oxygen into an ester alkoxy oxygen with a lower TPSA contribution. This decreases TPSA despite retaining both oxygen atoms.",
+      "confidence": 5
+    },
+    {
+      "id": "R135",
+      "edit_op": "transform: OOH → OH",
+      "smarts_trigger": [
+        "[#6][OX2;H0][OX2;H1]",
+        "CCCCC(=O)C1=C(O)C2=C(O)C=C(O)C(O)=C2C(O)=C1O"
+      ],
+      "direction": "decrease",
+      "rationale": "The OOH → OH transformation removes one peroxide oxygen while retaining a hydroxyl H-bond donor. Removing that oxygen reduces the total polar surface contribution and decreases TPSA.",
+      "confidence": 2
+    },
+    {
+      "id": "R136",
+      "edit_op": "replace: benzofuran → indene",
+      "smarts_trigger": [
+        "c1ccc2occc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "The benzofuran → indene replacement exchanges the ring oxygen for CH2, removing an H-bond acceptor and its polar surface contribution. The resulting indene ring therefore has lower TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R137",
+      "edit_op": "replace: quinazoline → quinoline",
+      "smarts_trigger": [
+        "c1ccc2ncncc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "The quinazoline → quinoline replacement exchanges one aromatic nitrogen for CH, removing an H-bond acceptor and decreasing TPSA while preserving the fused bicyclic framework.",
+      "confidence": 4
+    },
+    {
+      "id": "R138",
+      "edit_op": "replace: pyridine N-oxide → pyridine",
+      "smarts_trigger": [
+        "[O-][n+]1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "The pyridine N-oxide → pyridine replacement removes the exocyclic oxygen and the charge-separated N–O functionality, leaving a neutral pyridine H-bond acceptor. Loss of the N-oxide oxygen decreases TPSA and reduces polarity.",
+      "confidence": 4
+    },
+    {
+      "id": "R139",
+      "edit_op": "replace: oxetane → cyclobutane",
+      "smarts_trigger": [
+        "O1CCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "The oxetane → cyclobutane replacement exchanges the ring ether oxygen for CH2, removing an H-bond acceptor and decreasing TPSA while retaining a four-membered ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R140",
+      "edit_op": "replace: azetidine → cyclobutane",
+      "smarts_trigger": [
+        "[NH]1CCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "The azetidine → cyclobutane replacement exchanges the ring NH for CH2, removing an H-bond donor and a basic nitrogen that acts as an acceptor in its neutral form. Loss of this nitrogen decreases TPSA while preserving the four-membered ring size.",
+      "confidence": 4
+    },
+    {
+      "id": "R141",
+      "edit_op": "+OCF3@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OCF3 at the para position introduces an ether oxygen that contributes H-bond-acceptor polar surface area, increasing TPSA relative to the unsubstituted phenyl ring. The CF3 portion is strongly inductively withdrawing but contributes no standard TPSA itself.",
+      "confidence": 4
+    },
+    {
+      "id": "R142",
+      "edit_op": "+NHOH@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding NHOH at the meta position introduces nitrogen and oxygen polar surface contributions and H-bond-donor functionality. These added heteroatoms increase TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 2
+    },
+    {
+      "id": "R143",
+      "edit_op": "transform: CH2F → CH2NHNH2",
+      "smarts_trigger": [
+        "[CH2]-[F]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing CH2F with CH2NHNH2 introduces two nitrogen atoms with H-bond-donor and acceptor functionality, whereas carbon-bound fluorine contributes no standard TPSA. The hydrazine functionality in CH2NHNH2 therefore increases TPSA.",
+      "confidence": 2
+    },
+    {
+      "id": "R144",
+      "edit_op": "transform: CH(OH)CH3 → C(=O)CH3",
+      "smarts_trigger": [
+        "[CH1]([OX2H1])-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Oxidizing CH(OH)CH3 to C(=O)CH3 replaces a hydroxyl oxygen with a carbonyl oxygen and removes H-bond-donor functionality. The carbonyl oxygen has a smaller standard TPSA contribution than the hydroxyl oxygen, decreasing TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R145",
+      "edit_op": "transform: CH2NH2 → CH2F",
+      "smarts_trigger": [
+        "[CH2]-[NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CH2NH2 with CH2F removes the primary amine nitrogen, its H-bond-donor/acceptor functionality, and its basicity. Carbon-bound fluorine in CH2F contributes no standard TPSA, so TPSA decreases.",
+      "confidence": 3
+    },
+    {
+      "id": "R146",
+      "edit_op": "transform: OOH → OH",
+      "smarts_trigger": [
+        "[#6]-[OX2H0]-[OX2H1]",
+        "CCCCC(=O)C1=C(O)C2=C(O)C=C(O)C(O)=C2C(O)=C1O"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting OOH to OH removes one oxygen atom while retaining the hydroxyl H-bond donor. Removing that oxygen's polar surface contribution decreases TPSA.",
+      "confidence": 2
+    },
+    {
+      "id": "R147",
+      "edit_op": "transform: CH2ONO2 → CH2OH",
+      "smarts_trigger": [
+        "[CH2]-[OX2]-[N+](=[OX1])-[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2ONO2 to CH2OH replaces the nitrate ester with a hydroxyl group, removing one nitrogen and two oxygen atoms while introducing an H-bond donor. The loss of the nitrate ester's substantial polar surface contribution decreases TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R148",
+      "edit_op": "+CN@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CN at para introduces a nitrile nitrogen H-bond acceptor and an electron-withdrawing dipole, increasing TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R149",
+      "edit_op": "+S(=O)2CH3@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding S(=O)2CH3 at ortho introduces two sulfone oxygen H-bond acceptors, increasing TPSA. The ortho methylsulfonyl group also adds steric bulk, but its polar sulfone functionality drives the TPSA increase.",
+      "confidence": 4
+    },
+    {
+      "id": "R150",
+      "edit_op": "+C(=O)NH2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C(=O)NH2 at para introduces a carbonyl H-bond acceptor and an amide NH2 donor, increasing TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R151",
+      "edit_op": "+P(=O)(OH)2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding P(=O)(OH)2 at meta introduces three polar oxygen atoms, including two acidic OH groups, increasing TPSA. Ionization of this phosphonic acid group further increases aqueous polarity without being required for the TPSA increase.",
+      "confidence": 3
+    },
+    {
+      "id": "R152",
+      "edit_op": "transform: C#N → C(=O)NH2",
+      "smarts_trigger": [
+        "[CX2]#[NX1]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting C#N to C(=O)NH2 replaces the nitrile acceptor with a carbonyl acceptor and an amide NH2 donor. The added oxygen and changed nitrogen environment increase TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R153",
+      "edit_op": "transform: SCH3 → S(=O)CH3",
+      "smarts_trigger": [
+        "[SX2][CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Oxidizing SCH3 to S(=O)CH3 adds a polar sulfoxide oxygen H-bond acceptor and strengthens the local dipole, increasing TPSA relative to the thioether.",
+      "confidence": 5
+    },
+    {
+      "id": "R154",
+      "edit_op": "transform: NO2 → F",
+      "smarts_trigger": [
+        "[N+;X3](=[OX1])[O-]",
+        "[N+](=O)[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing NO2 with F removes the nitro group's polar nitrogen–oxygen functionality and oxygen H-bond acceptors, decreasing TPSA. Although F remains inductively electron-withdrawing, covalently bound fluorine contributes no standard TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R155",
+      "edit_op": "transform: CH2OCH3 → CH2CH2CH3",
+      "smarts_trigger": [
+        "[CH2][OX2][CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CH2OCH3 with CH2CH2CH3 exchanges an ether oxygen for a methylene group, removing an H-bond acceptor and decreasing TPSA. The resulting propyl group adds nonpolar hydrocarbon surface instead of polar oxygen surface.",
+      "confidence": 4
+    },
+    {
+      "id": "R156",
+      "edit_op": "transform: CH2NHNH2 → CH2NH2",
+      "smarts_trigger": [
+        "[CH2][NX3;H1][NX3;H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2NHNH2 to CH2NH2 removes one polar nitrogen and reduces the number of nitrogen H-bonding sites, decreasing TPSA while retaining a primary amine.",
+      "confidence": 3
+    },
+    {
+      "id": "R157",
+      "edit_op": "+COOH@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding COOH at the meta position of the phenyl ring introduces two polar oxygen atoms and a hydrogen-bond donor, increasing TPSA relative to the unsubstituted ring. The acidic COOH also increases ionization-dependent aqueous polarity upon deprotonation.",
+      "confidence": 5
+    },
+    {
+      "id": "R158",
+      "edit_op": "transform: CHO → COOH",
+      "smarts_trigger": [
+        "[CX3H1](=O)",
+        "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C"
+      ],
+      "direction": "increase",
+      "rationale": "Converting CHO to COOH retains the carbonyl oxygen and adds a hydroxyl oxygen with hydrogen-bond-donor capacity, increasing TPSA. The resulting COOH is acidic and introduces ionization-dependent polarity absent from CHO.",
+      "confidence": 5
+    },
+    {
+      "id": "R159",
+      "edit_op": "transform: NHNH2 → NHCH3",
+      "smarts_trigger": [
+        "[NX3H1][NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing NHNH2 with NHCH3 removes the terminal polar nitrogen and substitutes a nonpolar methyl group, reducing the number of hydrogen-bonding sites and decreasing TPSA. The remaining NHCH3 retains one nitrogen-based hydrogen-bond donor.",
+      "confidence": 3
+    },
+    {
+      "id": "R160",
+      "edit_op": "transform: OOCH3 → OCH3",
+      "smarts_trigger": [
+        "[OX2][OX2][CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting OOCH3 to OCH3 removes one peroxide oxygen while retaining the ether oxygen of OCH3. This eliminates an oxygen contribution to polar surface area and decreases TPSA.",
+      "confidence": 2
+    },
+    {
+      "id": "R161",
+      "edit_op": "replace: tetrazole → cyclopentadiene",
+      "smarts_trigger": [
+        "c1nnn[nH]1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing tetrazole with cyclopentadiene removes four polar nitrogen atoms, including nitrogen-based hydrogen-bonding sites, and replaces them with an all-carbon ring. Cyclopentadiene therefore contributes no heteroatom-based polar surface area, decreasing TPSA and eliminating tetrazole acidity.",
+      "confidence": 1
+    },
+    {
+      "id": "R162",
+      "edit_op": "+C(=O)OCH3@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C(=O)OCH3 at the meta position introduces a methyl ester with two oxygen H-bond acceptors, increasing TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R163",
+      "edit_op": "transform: CH2Cl → CH2OC(=O)CH3",
+      "smarts_trigger": [
+        "[CH2X4][Cl]",
+        "[CH2]Cl"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing CH2Cl with CH2OC(=O)CH3 introduces an acetate ester containing two oxygen H-bond acceptors in place of chlorine, increasing TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R164",
+      "edit_op": "transform: COOH → C(=O)F",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting COOH to C(=O)F removes the acidic hydroxyl oxygen and its H-bond-donor contribution while retaining the carbonyl oxygen. The acyl fluoride fluorine does not replace the lost oxygen contribution to standard TPSA, so TPSA decreases.",
+      "confidence": 2
+    },
+    {
+      "id": "R165",
+      "edit_op": "transform: CH2OCH2CH3 → CH2CH2CH2CH3",
+      "smarts_trigger": [
+        "[CH2X4][OX2][CH2X4][CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CH2OCH2CH3 with CH2CH2CH2CH3 exchanges an ether oxygen for a methylene group, eliminating one H-bond acceptor and its TPSA contribution. The resulting hydrocarbon chain is less polar and more lipophilic.",
+      "confidence": 4
+    },
+    {
+      "id": "R166",
+      "edit_op": "transform: CH2OOH → CH2OH",
+      "smarts_trigger": [
+        "[CH2X4][OX2][OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2OOH to CH2OH removes one peroxide oxygen while retaining the hydroxyl H-bond donor. Loss of that oxygen's polar surface contribution decreases TPSA.",
+      "confidence": 2
+    },
+    {
+      "id": "R167",
+      "edit_op": "replace: imidazole → cyclopentadiene",
+      "smarts_trigger": [
+        "c1ncc[nH]1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing imidazole with cyclopentadiene removes both ring nitrogens, eliminating the imidazole H-bond acceptor and H-bond donor. The all-carbon cyclopentadiene ring contributes no standard TPSA, so this ring replacement decreases TPSA.",
+      "confidence": 1
+    },
+    {
+      "id": "R168",
+      "edit_op": "replace: 1,3,5-triazine → benzene",
+      "smarts_trigger": [
+        "n1cncnc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing 1,3,5-triazine with benzene exchanges three ring nitrogen H-bond acceptors for carbon atoms. Removing these polar nitrogen contributions while retaining a six-membered aromatic ring decreases TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R172",
+      "edit_op": "+*C(=O)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)O at the meta position introduces a carboxylic acid with a carbonyl H-bond acceptor and a hydroxyl H-bond donor. Both oxygens add polar surface contributions absent from the phenyl ring, increasing TPSA.",
+      "confidence": 5
+    },
+    {
+      "id": "R174",
+      "edit_op": "+*[C@H](C)C(=O)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *[C@H](C)C(=O)O at the ortho position introduces a carboxylic acid with a carbonyl acceptor and hydroxyl donor. Its two oxygens increase TPSA, whereas the methyl group and stereogenic carbon add bulk without adding polar surface.",
+      "confidence": 4
+    },
+    {
+      "id": "R177",
+      "edit_op": "+*[C@H]1CCCNC1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *[C@H]1CCCNC1 at the meta position introduces a piperidine ring containing a secondary amine H-bond donor and acceptor. The ring nitrogen adds a positive TPSA contribution, whereas the saturated ring carbons contribute no polar surface.",
+      "confidence": 4
+    },
+    {
+      "id": "R179",
+      "edit_op": "+*N1CCN(C)CC1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *N1CCN(C)CC1 at the meta position introduces an N-methylpiperazine ring with two tertiary amine nitrogens and H-bond-acceptor functionality. These nitrogens increase TPSA relative to phenyl alone, while the ring carbons and N-methyl group contribute no polar surface.",
+      "confidence": 5
+    },
+    {
+      "id": "R181",
+      "edit_op": "+*C1COC1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C1COC1 at the meta position introduces an oxetane ring with an ether oxygen H-bond acceptor. This oxygen increases TPSA relative to the unsubstituted phenyl ring, while the three ring carbons add compact steric bulk without polar surface.",
+      "confidence": 4
+    },
+    {
+      "id": "R182",
+      "edit_op": "+NO2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding NO2 at the ortho position introduces a strongly electron-withdrawing nitro group with two oxygen H-bond acceptors. Its polar nitrogen–oxygen functionality increases TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R184",
+      "edit_op": "+*n1cnc2c(N)ncnc21@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *n1cnc2c(N)ncnc21 at the para position introduces a rigid adenine ring system containing multiple polar ring nitrogens and an exocyclic amino H-bond donor. These nitrogen atoms add substantial polar surface, increasing TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 3
+    },
+    {
+      "id": "R186",
+      "edit_op": "+*S(C)(=O)=O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *S(C)(=O)=O at the para position introduces a methylsulfonyl group with two sulfone oxygen H-bond acceptors and strongly polar S–O bonds. The sulfone functionality increases TPSA, while the methyl group contributes no polar surface.",
+      "confidence": 5
+    },
+    {
+      "id": "R190",
+      "edit_op": "+*CCCC[C@H](N)C(=O)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CCCC[C@H](N)C(=O)O at ortho introduces an amino acid side chain with a primary amine and a carboxylic acid, increasing TPSA through its nitrogen and two oxygen atoms. The alkyl spacer adds nonpolar bulk but does not offset these H-bond donor and acceptor contributions.",
+      "confidence": 2
+    },
+    {
+      "id": "R191",
+      "edit_op": "+*NC(N)=[NH2+]@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the guanidinium group *NC(N)=[NH2+] at meta introduces three nitrogen atoms and multiple H-bond donors, increasing TPSA. Resonance stabilizes its positive charge, producing strong ionic polarity.",
+      "confidence": 4
+    },
+    {
+      "id": "R192",
+      "edit_op": "+*N1CCC(C)(C)CC1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the 4,4-dimethylpiperidin-1-yl ring *N1CCC(C)(C)CC1 at para introduces a tertiary amine nitrogen, giving a modest increase in TPSA. The ring carbons and methyl groups add nonpolar bulk without additional TPSA, while conjugation with phenyl reduces nitrogen basicity.",
+      "confidence": 4
+    },
+    {
+      "id": "R193",
+      "edit_op": "+*[C@@H](CCC(=O)O)C(=O)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *[C@@H](CCC(=O)O)C(=O)O at ortho introduces a dicarboxylic acid side chain with four oxygen atoms, increasing TPSA through carbonyl acceptors and acidic hydroxyl donors. The intervening alkyl carbons add nonpolar bulk but do not remove these polar contributions.",
+      "confidence": 2
+    },
+    {
+      "id": "R194",
+      "edit_op": "+*[C@@H]1CCCNC1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the piperidinyl ring *[C@@H]1CCCNC1 at meta introduces a secondary amine with H-bond donor and acceptor capacity, increasing TPSA. The saturated carbon framework adds bulk and conformational restriction but no additional polar surface.",
+      "confidence": 4
+    },
+    {
+      "id": "R195",
+      "edit_op": "+*[C@H]1CO[C@H]2OCC[C@H]21@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the bicyclic diether *[C@H]1CO[C@H]2OCC[C@H]21 at meta introduces two ether oxygen H-bond acceptors, increasing TPSA. Its rigid saturated ring framework constrains their spatial presentation without reducing their topological polar contributions.",
+      "confidence": 2
+    },
+    {
+      "id": "R199",
+      "edit_op": "+*CCCCN@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the 4-aminobutyl group *CCCCN at ortho introduces a primary amine with H-bond donor and acceptor capacity, increasing TPSA. The four-carbon spacer adds nonpolar bulk but no polar surface, so the TPSA increase comes from the terminal nitrogen.",
+      "confidence": 4
+    },
+    {
+      "id": "R200",
+      "edit_op": "+*C[C@H](O)CO@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the diol side chain *C[C@H](O)CO at meta introduces two hydroxyl oxygens with H-bond donor and acceptor capacity, increasing TPSA. Its carbon backbone adds nonpolar size without offsetting those oxygen contributions.",
+      "confidence": 3
+    },
+    {
+      "id": "R205",
+      "edit_op": "+*[C@H]1CCCNC1@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the piperidinyl ring *[C@H]1CCCNC1 at ortho introduces a secondary amine with H-bond donor and acceptor capacity, increasing TPSA. Ortho substitution adds steric crowding and the ring constrains conformation, but neither removes the nitrogen's polar surface contribution.",
+      "confidence": 4
+    },
+    {
+      "id": "R207",
+      "edit_op": "+*[C@H](C)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the 1-hydroxyethyl group *[C@H](C)O at para introduces a secondary alcohol with H-bond donor and acceptor capacity, increasing TPSA. Its methyl group adds nonpolar bulk without changing the hydroxyl oxygen's polar surface contribution.",
+      "confidence": 4
+    },
+    {
+      "id": "R208",
+      "edit_op": "+*C(=O)CCCCCCC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the octanoyl group *C(=O)CCCCCCC at para introduces a ketone oxygen H-bond acceptor, increasing TPSA. The long alkyl chain increases nonpolar bulk and lipophilicity, but contributes no TPSA and does not negate the added carbonyl contribution.",
+      "confidence": 2
+    },
+    {
+      "id": "R209",
+      "edit_op": "+*[C@H]1CC[C@H](N)CC1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the aminocyclohexyl group *[C@H]1CC[C@H](N)CC1 at meta introduces a primary amine with H-bond donor and acceptor capacity, increasing TPSA. The cyclohexyl ring adds steric bulk and conformational constraints but contributes no additional polar atoms.",
+      "confidence": 3
+    },
+    {
+      "id": "R210",
+      "edit_op": "transform: C#N → *CCC[C@H](N)C(=O)O",
+      "smarts_trigger": [
+        "C#N"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing C#N with the amino-acid-containing chain *CCC[C@H](N)C(=O)O introduces a primary amine and a carboxylic acid in place of one nitrile nitrogen. The additional oxygen atoms and amine provide greater H-bonding capacity and increase TPSA.",
+      "confidence": 2
+    },
+    {
+      "id": "R211",
+      "edit_op": "+*C(=O)C(F)(F)F@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the trifluoroacetyl group *C(=O)C(F)(F)F at meta introduces a carbonyl oxygen H-bond acceptor, increasing TPSA. The CF3 portion supplies strong inductive electron withdrawal but its fluorine atoms contribute no conventional TPSA.",
+      "confidence": 3
+    },
+    {
+      "id": "R212",
+      "edit_op": "+OMe@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OMe at para introduces an ether oxygen H-bond acceptor, increasing TPSA relative to the unsubstituted phenyl ring. OMe also donates electron density through resonance, while its methyl carbon adds no polar surface contribution.",
+      "confidence": 5
+    },
+    {
+      "id": "R215",
+      "edit_op": "+C=O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C=O as a formyl group at ortho introduces a carbonyl oxygen H-bond acceptor and an electron-withdrawing substituent, increasing TPSA. Ortho steric interactions can alter its orientation but do not remove the carbonyl oxygen's topological polar contribution.",
+      "confidence": 5
+    },
+    {
+      "id": "R218",
+      "edit_op": "+*O[P@@](=O)(O)OP(=O)(O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the diphosphate group *O[P@@](=O)(O)OP(=O)(O)O at para introduces multiple oxygen atoms with H-bond donor and acceptor functionality, substantially increasing TPSA. Its acidic phosphate hydroxyl groups also introduce ionizable sites and strong aqueous polarity.",
+      "confidence": 2
+    },
+    {
+      "id": "R221",
+      "edit_op": "+*CC#N@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the cyanomethyl group *CC#N at para introduces a nitrile nitrogen H-bond acceptor, increasing TPSA. The methylene spacer adds nonpolar bulk but no TPSA, so the increase comes specifically from the nitrile nitrogen.",
+      "confidence": 4
+    },
+    {
+      "id": "R222",
+      "edit_op": "+*N1CCC1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the azetidin-1-yl group *N1CCC1 at para introduces a tertiary amine nitrogen H-bond acceptor, increasing TPSA. The four-membered ring adds conformational constraint and carbon bulk, while resonance with the phenyl ring reduces nitrogen basicity without eliminating its polar-atom contribution.",
+      "confidence": 4
+    },
+    {
+      "id": "R223",
+      "edit_op": "transform: C#N → *[C@@H]1SC[C@@H]2NC(=O)N[C@@H]21",
+      "smarts_trigger": [
+        "C#N"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing C#N with the fused thioether–cyclic-urea group *[C@@H]1SC[C@@H]2NC(=O)N[C@@H]21 introduces a carbonyl acceptor, two NH donors, and a sulfur polar-atom contribution, increasing TPSA. The fused rings also add conformational rigidity relative to the nitrile substituent.",
+      "confidence": 1
+    },
+    {
+      "id": "R224",
+      "edit_op": "+*C1C[C@@H](O)C(=C)[C@H](O)C1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the methylenecyclohexanediol group *C1C[C@@H](O)C(=C)[C@H](O)C1 at meta introduces two alcohol oxygens with H-bond donor and acceptor capacity, increasing TPSA. The carbon ring and exocyclic methylene add steric bulk and conformational constraints but no additional polar surface contributions.",
+      "confidence": 1
+    },
+    {
+      "id": "R226",
+      "edit_op": "+*O[P@](=O)(O)O[P@@](=O)(O)OP(=O)(O)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the triphosphate group *O[P@](=O)(O)O[P@@](=O)(O)OP(=O)(O)O at meta introduces numerous oxygen atoms with H-bond donor and acceptor functionality, substantially increasing TPSA. The acidic phosphate groups also add multiple ionizable sites and strong aqueous polarity.",
+      "confidence": 1
+    },
+    {
+      "id": "R231",
+      "edit_op": "+*C(=O)CCCCCCCCC@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)CCCCCCCCC at the meta position introduces a ketone oxygen that acts as an H-bond acceptor and increases TPSA. The long alkyl chain adds bulk and nonpolar surface without adding further TPSA.",
+      "confidence": 2
+    },
+    {
+      "id": "R233",
+      "edit_op": "+*C(=O)C(C)C@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)C(C)C at the meta position introduces an isobutyryl carbonyl oxygen, adding an H-bond acceptor and increasing TPSA. The branched alkyl portion increases steric bulk but contributes no additional polar surface.",
+      "confidence": 3
+    },
+    {
+      "id": "R236",
+      "edit_op": "+*C(C)(C)C(=O)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(C)(C)C(=O)O at the meta position introduces a carboxylic acid containing a carbonyl acceptor and an acidic hydroxyl donor, increasing TPSA. The two methyl groups increase steric bulk and nonpolar surface but do not negate the two oxygen contributions.",
+      "confidence": 3
+    },
+    {
+      "id": "R239",
+      "edit_op": "transform: C#N → *[C@H]1CCC(=O)NC1=O",
+      "smarts_trigger": [
+        "C#N"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing C#N with the cyclic imide *[C@H]1CCC(=O)NC1=O introduces two carbonyl oxygen acceptors and an imide NH donor in place of one nitrile acceptor, increasing TPSA. The six-membered ring also constrains the arrangement of these polar groups.",
+      "confidence": 2
+    },
+    {
+      "id": "R249",
+      "edit_op": "+*CCCN@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CCCN at the meta position installs a 3-aminopropyl group whose primary amine provides H-bond donor and acceptor functionality, increasing TPSA. The three-carbon linker adds nonpolar bulk but does not negate the nitrogen's polar surface contribution.",
+      "confidence": 4
+    },
+    {
+      "id": "R251",
+      "edit_op": "+*[C@@H](C)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *[C@@H](C)O at the ortho position installs a chiral 1-hydroxyethyl group whose hydroxyl oxygen supplies H-bond donor and acceptor functionality, increasing TPSA. Its methyl group adds nonpolar bulk, while the specified stereochemistry does not change the oxygen's topological polar surface contribution.",
+      "confidence": 4
+    },
+    {
+      "id": "R253",
+      "edit_op": "+*[C@H](C)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *[C@H](C)O at the meta position introduces a chiral 1-hydroxyethyl group with a hydroxyl H-bond donor and acceptor, increasing TPSA. The methyl substituent adds nonpolar bulk but no polar surface, and the stereochemistry does not alter TPSA.",
+      "confidence": 4
+    },
+    {
+      "id": "R254",
+      "edit_op": "+*N1CCC(C)CC1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *N1CCC(C)CC1 at the meta position installs an N-linked 4-methylpiperidine ring whose tertiary amine nitrogen contributes H-bond acceptor capacity and increases TPSA. The saturated ring and methyl group add nonpolar bulk, whereas only the nitrogen adds topological polar surface.",
+      "confidence": 4
+    },
+    {
+      "id": "R255",
+      "edit_op": "+*CO@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CO at the meta position installs a hydroxymethyl group, not a methoxy group, introducing a hydroxyl H-bond donor and acceptor that increases TPSA. The methylene linker adds no polar surface.",
+      "confidence": 5
+    },
+    {
+      "id": "R256",
+      "edit_op": "+*CC(=O)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CC(=O)O at the ortho position installs a carboxymethyl group containing a carboxylic acid with two polar oxygen atoms and H-bond donor and acceptor functionality, increasing TPSA. The methylene linker contributes no polar surface, while carboxylic acid ionization increases ionic polarity.",
+      "confidence": 4
+    },
+    {
+      "id": "R257",
+      "edit_op": "+NMe2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding NMe2 at the ortho position introduces a dimethylamino nitrogen with H-bond acceptor capacity, increasing TPSA relative to the unsubstituted phenyl ring. Resonance donation into the aryl ring reduces nitrogen basicity relative to a trialkylamine but does not remove its polar surface contribution.",
+      "confidence": 5
+    },
+    {
+      "id": "R258",
+      "edit_op": "+*[C@H]1CCC(=O)NC1=O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *[C@H]1CCC(=O)NC1=O at the ortho position installs a chiral glutarimide ring with two carbonyl H-bond acceptors and an imide N–H donor, increasing TPSA. Ring constraint changes conformation, but the increased TPSA comes from the added oxygen and nitrogen functionalities rather than ring bulk.",
+      "confidence": 3
+    },
+    {
+      "id": "R261",
+      "edit_op": "+*[C@@H]1CCCNC1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *[C@@H]1CCCNC1 at the para position installs a carbon-linked chiral piperidine ring whose secondary amine supplies H-bond donor and acceptor functionality, increasing TPSA. The saturated ring adds conformational constraint and nonpolar bulk, while its nitrogen supplies the added polar surface.",
+      "confidence": 4
+    },
+    {
+      "id": "R264",
+      "edit_op": "+*CC(=O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CC(=O)O at the para position installs a carboxymethyl group whose carboxylic acid contributes two polar oxygen atoms and H-bond donor and acceptor functionality, increasing TPSA. The methylene spacer adds nonpolar bulk but no polar surface.",
+      "confidence": 4
+    },
+    {
+      "id": "R266",
+      "edit_op": "+*[C@H]1CCOC1@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *[C@H]1CCOC1 at the ortho position installs a chiral tetrahydrofuran ring whose ether oxygen introduces an H-bond acceptor and increases TPSA. The saturated ring adds conformational constraint and nonpolar carbon atoms, but its oxygen accounts for the added polar surface.",
+      "confidence": 4
+    },
+    {
+      "id": "R267",
+      "edit_op": "+*C(=O)CC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)CC at the para position installs a propionyl group with a ketone oxygen that acts as an H-bond acceptor, increasing TPSA. The ethyl portion adds nonpolar bulk, while the carbonyl supplies the new polar surface and withdraws electron density from the phenyl ring.",
+      "confidence": 4
+    },
+    {
+      "id": "R268",
+      "edit_op": "+*[C@H](C)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *[C@H](C)O at the ortho position installs a chiral 1-hydroxyethyl group whose hydroxyl supplies H-bond donor and acceptor functionality, increasing TPSA. The methyl group adds nonpolar steric bulk, while the specified stereochemistry does not change the hydroxyl oxygen's topological polar surface contribution.",
+      "confidence": 4
+    },
+    {
+      "id": "R270",
+      "edit_op": "+*C1C[C@@H](O)C(=C)[C@H](O)C1@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the dihydroxy methylenecyclohexyl group *C1C[C@@H](O)C(=C)[C@H](O)C1 at ortho introduces two alcohol oxygens with H-bond donor and acceptor functionality, increasing TPSA. The bulky carbocyclic framework adds no polar atoms itself; the increase comes from its two OH groups.",
+      "confidence": 1
+    },
+    {
+      "id": "R271",
+      "edit_op": "+*[C@@H]1CCCNC1@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the carbon-linked piperidine group *[C@@H]1CCCNC1 at ortho introduces a secondary amine with H-bond donor and acceptor functionality, increasing TPSA. The saturated carbon framework adds bulk but no additional polar-atom contribution.",
+      "confidence": 4
+    },
+    {
+      "id": "R273",
+      "edit_op": "+*CN@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CN at meta introduces an aminomethyl group, not a nitrile, with a primary amine nitrogen that provides H-bond donor and acceptor functionality. This new polar nitrogen increases TPSA relative to the unsubstituted phenyl ring.",
+      "confidence": 5
+    },
+    {
+      "id": "R274",
+      "edit_op": "+*N1CCC(C)CC1@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the 4-methylpiperidin-1-yl group *N1CCC(C)CC1 at ortho introduces a tertiary amine nitrogen with H-bond acceptor functionality, increasing TPSA. Its methyl group and saturated carbon framework add steric bulk but no direct polar surface contribution.",
+      "confidence": 4
+    },
+    {
+      "id": "R275",
+      "edit_op": "+*CCC(=O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the carboxyethyl group *CCC(=O)O at para introduces a carboxylic acid with a carbonyl acceptor and an OH donor, increasing TPSA. The two-carbon spacer adds nonpolar bulk, while the terminal acid supplies the added polar surface.",
+      "confidence": 4
+    },
+    {
+      "id": "R278",
+      "edit_op": "+*[C@H](O)[C@H](O)CO@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the trihydroxypropyl group *[C@H](O)[C@H](O)CO at meta introduces three alcohol oxygens with H-bond donor and acceptor functionality. These three OH groups increase TPSA substantially relative to the unsubstituted phenyl ring.",
+      "confidence": 2
+    },
+    {
+      "id": "R279",
+      "edit_op": "+*S(=O)(=O)C1CC1@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the cyclopropylsulfonyl group *S(=O)(=O)C1CC1 at ortho introduces two strongly polar sulfonyl oxygen acceptors, increasing TPSA. The cyclopropyl ring adds steric bulk without adding polar atoms; the sulfone supplies the increased polar surface.",
+      "confidence": 3
+    },
+    {
+      "id": "R281",
+      "edit_op": "+*[C@@H](C)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the 1-hydroxyethyl group *[C@@H](C)O at meta introduces an alcohol oxygen with H-bond donor and acceptor functionality, increasing TPSA. Its methyl group adds nonpolar bulk but does not offset the oxygen's topological polar surface contribution.",
+      "confidence": 4
+    },
+    {
+      "id": "R282",
+      "edit_op": "+*N1C(=O)c2ccccc2C1=O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the phthalimido group *N1C(=O)c2ccccc2C1=O at ortho introduces two carbonyl oxygen acceptors and a polar imide nitrogen, increasing TPSA. The fused aromatic ring adds rigidity and bulk, but the imide functionality supplies the added polar surface and has no NH donor.",
+      "confidence": 3
+    },
+    {
+      "id": "R284",
+      "edit_op": "+*C(=O)CCCCC@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the hexanoyl group *C(=O)CCCCC at meta introduces a ketone carbonyl oxygen with H-bond acceptor functionality, increasing TPSA. Its pentyl segment adds nonpolar bulk and lipophilicity without contributing additional polar surface.",
+      "confidence": 3
+    },
+    {
+      "id": "R289",
+      "edit_op": "+*[C@H]1CCOC1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the tetrahydrofuran fragment *[C@H]1CCOC1 at meta introduces a cyclic ether oxygen with H-bond-acceptor capacity, increasing TPSA relative to the unsubstituted phenyl ring. The saturated ring adds steric volume, but its oxygen supplies the added polar surface.",
+      "confidence": 4
+    },
+    {
+      "id": "R290",
+      "edit_op": "+*C(=O)CO@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the hydroxyacetyl group *C(=O)CO at meta introduces a ketone oxygen and an alcohol oxygen, increasing TPSA. The carbonyl provides an H-bond acceptor, while the hydroxyl adds H-bond-donor and acceptor capacity.",
+      "confidence": 3
+    },
+    {
+      "id": "R291",
+      "edit_op": "+*C1CCN(C)CC1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the N-methylpiperidin-4-yl group *C1CCN(C)CC1 at para introduces a tertiary amine nitrogen whose polar-atom contribution increases TPSA. Its basicity also supports protonation, increasing ionic polarity independently of the ring's added hydrocarbon bulk.",
+      "confidence": 5
+    },
+    {
+      "id": "R293",
+      "edit_op": "+*C(=O)CCCCC@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the hexanoyl group *C(=O)CCCCC at ortho introduces a ketone oxygen with H-bond-acceptor capacity, increasing TPSA. Its pentyl segment adds nonpolar bulk and lipophilicity but does not remove the carbonyl oxygen's polar surface contribution.",
+      "confidence": 3
+    },
+    {
+      "id": "R294",
+      "edit_op": "+*CCCC(=O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the carboxyalkyl fragment *CCCC(=O)O at para introduces a terminal carboxylic acid whose two oxygens increase TPSA through H-bond-donor and acceptor functionality. The three-methylene spacer adds nonpolar bulk without negating the acid's polar surface contribution.",
+      "confidence": 4
+    },
+    {
+      "id": "R296",
+      "edit_op": "+*CCCCN@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the 4-aminobutyl group *CCCCN at meta introduces a primary amine with H-bond-donor and acceptor capacity, increasing TPSA. The four-carbon spacer adds nonpolar bulk, while the terminal amine supplies the additional polar surface and a basic protonation site.",
+      "confidence": 4
+    },
+    {
+      "id": "R297",
+      "edit_op": "+*NC(=N)N@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the guanidino group *NC(=N)N at ortho introduces three nitrogen atoms with substantial polar surface and multiple hydrogen-bonding sites, increasing TPSA. Resonance stabilizes its protonated guanidinium form, supporting strong basicity and ionic polarity.",
+      "confidence": 4
+    },
+    {
+      "id": "R300",
+      "edit_op": "+*C(C)(C)C(=O)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the gem-dimethyl carboxylic acid fragment *C(C)(C)C(=O)O at ortho introduces two carboxyl oxygens with H-bond-donor and acceptor functionality, increasing TPSA. The two methyl groups increase steric bulk and nonpolar surface but do not eliminate the carboxylic acid's polar-atom contribution.",
+      "confidence": 3
+    },
+    {
+      "id": "R4",
+      "edit_op": "+SO2NH2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding SO2NH2 at the ortho position introduces two sulfonyl oxygen acceptors and an NH2 donor, increasing TPSA; ortho steric crowding changes local conformation without removing these polar fragments.",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R5",
+      "edit_op": "replace: benzene → pyridine",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing benzene with pyridine exchanges an aromatic CH for a hydrogen-bond-accepting ring nitrogen, increasing TPSA while retaining the six-membered aromatic framework.",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R17",
+      "edit_op": "transform: CONH2 → CH2NH2",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CONH2 to CH2NH2 removes the amide carbonyl oxygen, decreasing TPSA despite retaining a polar NH2 group. Loss of amide resonance makes the resulting amine nitrogen more basic and hydrogen-bond accepting.",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R18",
+      "edit_op": "transform: SO2NH2 → NH2",
+      "smarts_trigger": [
+        "[SX4](=[OX1])(=[OX1])[NX3H2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing SO2NH2 with NH2 removes the sulfonyl unit and its two oxygen acceptors, decreasing TPSA while retaining an amino hydrogen-bond donor.",
+      "confidence": 3,
+      "_verify": "pass(2/2)"
+    },
+    {
+      "id": "R26",
+      "edit_op": "replace: indole → 7-azaindole",
+      "smarts_trigger": [
+        "c1ccc2[nH]ccc2c1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing indole with 7-azaindole introduces a pyridine-like nitrogen at position 7 while retaining the pyrrolic NH, increasing TPSA through an additional H-bond acceptor.",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R28",
+      "edit_op": "replace: pyridazine → pyridine",
+      "smarts_trigger": [
+        "n1ncccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing pyridazine with pyridine substitutes one aromatic nitrogen with CH, removing an H-bond acceptor and decreasing TPSA while preserving a six-membered aromatic ring.",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R29",
+      "edit_op": "replace: benzoxazole → benzofuran",
+      "smarts_trigger": [
+        "c1ccc2ocnc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing benzoxazole with benzofuran substitutes the imine-like ring nitrogen with CH while retaining the ring oxygen, removing an H-bond acceptor and decreasing TPSA.",
+      "confidence": 4,
+      "_verify": "pass(1/1)"
+    },
+    {
+      "id": "R34",
+      "edit_op": "replace: indane → indole",
+      "smarts_trigger": [
+        "c1ccc2c(c1)CCC2"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing indane with indole introduces a pyrrolic NH into the fused ring system, adding an H-bond donor and increasing TPSA. The indole nitrogen contributes polar surface even though its aromatic lone pair does not act as an H-bond acceptor. ([peter-ertl.com](https://www.peter-ertl.com/reprints/Ertl-JMC-43-3714-2000.pdf?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(2/2)"
+    },
+    {
+      "id": "R35",
+      "edit_op": "replace: tetrahydrofuran → 1,3-dioxolane",
+      "smarts_trigger": [
+        "C1CCOC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing tetrahydrofuran with 1,3-dioxolane replaces a ring methylene with an additional ether oxygen. This adds an H-bond acceptor and its polar atom contribution, increasing TPSA. ([peter-ertl.com](https://www.peter-ertl.com/reprints/Ertl-JMC-43-3714-2000.pdf?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R49",
+      "edit_op": "transform: CH3 → CHO",
+      "smarts_trigger": [
+        "[#6]-[CH3]",
+        "[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing CH3 with CHO introduces an aldehyde carbonyl oxygen with H-bond acceptor functionality, increasing TPSA relative to the nonpolar methyl group. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/MolSurf.py?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R51",
+      "edit_op": "transform: OCH3 → OC(=O)CH3",
+      "smarts_trigger": [
+        "[#6]-[O;X2]-[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing OCH3 with OC(=O)CH3 converts an ether into an acetate ester and adds a carbonyl H-bond acceptor, increasing TPSA through the additional oxygen and changed oxygen fragment environments. ([github.com](https://github.com/rdkit/rdkit/blob/master/Code/GraphMol/Descriptors/MolSurf.h?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R53",
+      "edit_op": "ring_fusion: pyrrolidine",
+      "smarts_trigger": [
+        "C1CCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusing a pyrrolidine ring onto cyclopentane adds an amine nitrogen with H-bonding functionality, increasing TPSA relative to the hydrocarbon scaffold through the new nitrogen contribution. ([github.com](https://github.com/rdkit/rdkit/blob/master/Code/GraphMol/Descriptors/MolSurf.h?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R60",
+      "edit_op": "transform: CHO → COOH",
+      "smarts_trigger": [
+        "[#6]-[CX3H1]=[OX1]",
+        "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C"
+      ],
+      "direction": "increase",
+      "rationale": "Converting CHO to COOH retains the carbonyl oxygen and introduces an acidic hydroxyl oxygen, adding an H-bond donor in the neutral acid and increasing TPSA. ([rdkit.org](https://www.rdkit.org/docs/cppapi/namespaceRDKit_1_1Descriptors.html?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(2/2)"
+    },
+    {
+      "id": "R63",
+      "edit_op": "replace: 1,3-oxazolidin-2-one → pyrrolidin-2-one",
+      "smarts_trigger": [
+        "O=C1OCCN1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing 1,3-oxazolidin-2-one with pyrrolidin-2-one exchanges the ring oxygen for a nonpolar methylene while retaining the lactam carbonyl and nitrogen, reducing H-bond acceptor count and TPSA. ([rdkit.org](https://www.rdkit.org/docs/RDKit_Book.html?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "pass(1/1)"
+    },
+    {
+      "id": "R65",
+      "edit_op": "transform: C≡N → CH3",
+      "smarts_trigger": [
+        "[#6]-[CX2]#[NX1]",
+        "[*]C#N"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing C≡N with CH3 removes the polar nitrile nitrogen and its H-bond acceptor contribution; the resulting methyl group contributes no polar heteroatom surface, decreasing TPSA. ([rdkit.org](https://www.rdkit.org/docs/RDKit_Book.html?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R66",
+      "edit_op": "transform: NO2 → CH3",
+      "smarts_trigger": [
+        "[#6]-[N+X3](=[OX1])-[O-X1]",
+        "[N+](=O)[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing NO2 with CH3 removes the polar nitro nitrogen and oxygens, including the oxygen H-bond acceptor sites; the resulting nonpolar methyl group decreases TPSA. ([rdkit.org](https://www.rdkit.org/docs/RDKit_Book.html?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R69",
+      "edit_op": "transform: CHO → CH=NOH",
+      "smarts_trigger": [
+        "[#6]-[CX3H1]=[OX1]",
+        "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C"
+      ],
+      "direction": "increase",
+      "rationale": "Converting CHO to CH=NOH replaces the aldehyde carbonyl with an oxime containing both nitrogen and oxygen, including an OH H-bond donor. These polar atom contributions increase TPSA relative to CHO. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/MolSurf.cpp))",
+      "confidence": 3,
+      "_verify": "pass(2/2)"
+    },
+    {
+      "id": "R70",
+      "edit_op": "transform: C#N → C(=O)NH2",
+      "smarts_trigger": [
+        "[#6]-[CX2]#[NX1]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting C#N to C(=O)NH2 introduces a carbonyl oxygen and an NH2 H-bond donor in the primary amide. Their combined polar fragment contributions exceed that of the nitrile nitrogen, increasing TPSA. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/MolSurf.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R72",
+      "edit_op": "replace: cyclohexane → cyclohexanone",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cyclohexane with cyclohexanone introduces a polar carbonyl oxygen into the carbocyclic ring. This H-bond acceptor adds an oxygen fragment contribution absent from cyclohexane, increasing TPSA. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/MolSurf.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R73",
+      "edit_op": "transform: NO2 → NH2",
+      "smarts_trigger": [
+        "[#6]-[N+X3](=[OX1])-[O-]",
+        "[N+](=O)[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing NO2 with NH2 removes both nitro oxygens while introducing an amine H-bond donor. The NH2 polar fragment contribution is smaller than the combined NO2 contribution, decreasing TPSA. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/MolSurf.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R75",
+      "edit_op": "replace: isoxazole → furan",
+      "smarts_trigger": [
+        "o1nccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing isoxazole with furan exchanges the ring nitrogen for carbon while retaining the ring oxygen. Removing this nitrogen H-bond acceptor lowers the ring's polar atom contribution and decreases TPSA. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/MolSurf.cpp))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R76",
+      "edit_op": "replace: succinimide → pyrrolidine",
+      "smarts_trigger": [
+        "O=C1CCC(=O)N1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing succinimide with pyrrolidine removes two carbonyl oxygens and retains the ring nitrogen as an amine. Loss of the two oxygen H-bond acceptors decreases TPSA through reduced polar atom contributions. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/MolSurf.cpp))",
+      "confidence": 2,
+      "_verify": "pass(1/1)"
+    },
+    {
+      "id": "R78",
+      "edit_op": "+OP(=O)(OH)2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OP(=O)(OH)2 at the meta position introduces four oxygen atoms, including two acidic OH groups, increasing hydrogen-bonding capacity and TPSA through the added polar fragments. ([pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/11020286/?dopt=AbstractPlus&utm_source=openai))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R85",
+      "edit_op": "+OC(=O)CH3@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OC(=O)CH3 at meta introduces an acetoxy group with two oxygen H-bond acceptors, increasing TPSA through their polar atom contributions. ([peter-ertl.com](https://www.peter-ertl.com/reprints/Ertl-JMC-43-3714-2000.pdf?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R91",
+      "edit_op": "replace: 1,3,4-oxadiazole → oxazole",
+      "smarts_trigger": [
+        "c1nnco1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing 1,3,4-oxadiazole with oxazole reduces the ring nitrogen count from two to one while retaining the ring oxygen, decreasing H-bond acceptor count and TPSA. ([daylight.com](https://www.daylight.com/meetings/emug00/Ertl/index.html?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(2/2)"
+    },
+    {
+      "id": "R97",
+      "edit_op": "+*C(C)(C)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(C)(C)O at meta introduces a tertiary alcohol with an HBD/HBA oxygen, increasing TPSA; its two methyl groups add bulk without polar surface. ([peter-ertl.com](https://peter-ertl.com/reprints/Ertl-JMC-43-3714-2000.pdf))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R98",
+      "edit_op": "+*C(=O)CCCCCCCCCCCCCCCCC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)CCCCCCCCCCCCCCCCC at para introduces a ketone HBA, increasing TPSA through its carbonyl oxygen; the long alkyl chain contributes no additional TPSA. ([peter-ertl.com](https://peter-ertl.com/reprints/Ertl-JMC-43-3714-2000.pdf))",
+      "confidence": 1,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R99",
+      "edit_op": "+*C(=O)CCCCCCCCCCCCCCC@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)CCCCCCCCCCCCCCC at meta introduces a ketone HBA, increasing TPSA through its carbonyl oxygen; the long alkyl chain contributes no additional TPSA. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/MolSurf.cpp))",
+      "confidence": 1,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R100",
+      "edit_op": "+*N1CCC1@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *N1CCC1 at ortho introduces an N-linked azetidine with a tertiary amine HBA, increasing TPSA through nitrogen; its three carbons add no polar contribution. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/MolSurf.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R101",
+      "edit_op": "+*C1CCNCC1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C1CCNCC1 at meta introduces a piperidin-4-yl ring whose secondary amine supplies HBD/HBA functionality, increasing TPSA through nitrogen rather than the carbon framework. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/MolSurf.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R104",
+      "edit_op": "+*C(=O)C(=O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)C(=O)O at para introduces an alpha-keto acid with three oxygens, including carbonyl HBAs and an acidic hydroxyl HBD, increasing TPSA. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/MolSurf.cpp))",
+      "confidence": 2,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R105",
+      "edit_op": "+*[C@H](O)CO@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *[C@H](O)CO at ortho introduces a vicinal diol with two hydroxyl HBD/HBA sites, increasing TPSA through both oxygens; its carbons contribute no polar surface. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/MolSurf.cpp))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R109",
+      "edit_op": "+*CC#N@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CC#N at meta introduces a cyanomethyl group whose nitrile nitrogen supplies an HBA and increases TPSA; the methylene contributes no polar surface. ([rdkit.org](https://www.rdkit.org/docs/RDKit_Book.html))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R111",
+      "edit_op": "+*[C@H](O)[C@H](O)CO@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *[C@H](O)[C@H](O)CO at ortho introduces a triol with three hydroxyl HBD/HBA sites, increasing TPSA through three oxygens; the carbon chain adds no polar contribution. ([rdkit.org](https://www.rdkit.org/docs/RDKit_Book.html))",
+      "confidence": 2,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R112",
+      "edit_op": "+*CC=O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CC=O at meta introduces a CH2CHO side chain containing an aldehyde oxygen; this additional carbonyl H-bond acceptor increases TPSA through its polar oxygen contribution. ([peter-ertl.com](https://www.peter-ertl.com/reprints/Ertl-JMC-43-3714-2000.pdf))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R113",
+      "edit_op": "+*CCCC(=O)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CCCC(=O)O at ortho introduces a carboxylic acid with carbonyl and hydroxyl oxygens, increasing TPSA and adding H-bond donor functionality; the intervening alkyl carbons contribute no TPSA. ([peter-ertl.com](https://www.peter-ertl.com/reprints/Ertl-JMC-43-3714-2000.pdf))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R119",
+      "edit_op": "+*C(=O)CCCCCCCCCCCCC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)CCCCCCCCCCCCC at para introduces a ketone H-bond acceptor that increases TPSA through its carbonyl oxygen; the long alkyl chain adds nonpolar bulk without offsetting that topological contribution. ([mail.rdkit.org](https://mail.rdkit.org/docs/cppapi/namespaceRDKit_1_1Descriptors.html?utm_source=openai))",
+      "confidence": 2,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R120",
+      "edit_op": "+*NC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *NC at para introduces an NHCH3 group whose secondary amine nitrogen provides H-bond donor and acceptor functionality, increasing TPSA through the added polar nitrogen fragment. ([mail.rdkit.org](https://mail.rdkit.org/docs/cppapi/namespaceRDKit_1_1Descriptors.html?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R122",
+      "edit_op": "+*N1CCNCC1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *N1CCNCC1 at meta introduces a piperazine ring containing tertiary and secondary amine nitrogens, increasing TPSA through two polar nitrogen contributions and adding an NH H-bond donor. ([mail.rdkit.org](https://mail.rdkit.org/docs/cppapi/namespaceRDKit_1_1Descriptors.html?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R125",
+      "edit_op": "+COO@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Interpreting COO as a carbon-attached CH2OOH hydroperoxide, adding COO at para introduces two polar oxygens and an OOH H-bond donor, increasing TPSA through their oxygen fragment contributions. ([mail.rdkit.org](https://mail.rdkit.org/docs/cppapi/namespaceRDKit_1_1Descriptors.html?utm_source=openai))",
+      "confidence": 1,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R127",
+      "edit_op": "+*CCCCN@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CCCCN at para introduces an aminobutyl chain with a terminal NH2 H-bond donor and acceptor, increasing TPSA through its primary amine nitrogen; the alkyl spacer contributes no TPSA. ([rdkit.org](https://www.rdkit.org/docs/RDKit_Book.html))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R129",
+      "edit_op": "+*CCN@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CCN at meta introduces an aminoethyl group with a terminal primary amine donor and acceptor, increasing TPSA through its nitrogen; the two-carbon spacer contributes no TPSA. ([rdkit.org](https://www.rdkit.org/docs/RDKit_Book.html))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R131",
+      "edit_op": "+*O[P@](=O)(O)O[P@@](=O)(O)OP(=O)(O)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *O[P@](=O)(O)O[P@@](=O)(O)OP(=O)(O)O at ortho introduces a triphosphate ester with numerous polar oxygens and acidic OH groups, increasing TPSA even when phosphorus contributions are excluded. ([rdkit.org](https://www.rdkit.org/docs/RDKit_Book.html))",
+      "confidence": 1,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R132",
+      "edit_op": "+*OS(=O)(=O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the sulfate monoester *OS(=O)(=O)O at para introduces four oxygen atoms, including an acidic OH group, increasing TPSA through their polar fragment contributions. ([rdkit.org](https://www.rdkit.org/docs/RDKit_Book.html?utm_source=openai))",
+      "confidence": 2,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R135",
+      "edit_op": "+*C(=O)CCCCC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the hexanoyl group *C(=O)CCCCC at para introduces a ketone oxygen that accepts H-bonds, increasing TPSA; the alkyl chain contributes no additional polar atoms. ([rdkit.org](https://www.rdkit.org/docs/RDKit_Book.html?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R141",
+      "edit_op": "+*NC(N)=[NH2+]@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the guanidinium group *NC(N)=[NH2+] at para introduces three polar nitrogen atoms and multiple H-bond donor sites, increasing TPSA relative to the unsubstituted aromatic position. ([peter-ertl.com](https://www.peter-ertl.com/reprints/Ertl-JMC-43-3714-2000.pdf))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R143",
+      "edit_op": "+*CS(C)(=O)=O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the methylsulfonylmethyl group *CS(C)(=O)=O at para introduces two sulfonyl oxygen acceptors, increasing TPSA through their polar contributions. ([rdkit.org](https://www.rdkit.org/docs/RDKit_Book.html?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R144",
+      "edit_op": "+*C(=O)C1=C(O)CCCC1=O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)C1=C(O)CCCC1=O at para introduces an acyl-substituted hydroxycyclohexenone ring containing two carbonyl oxygens and an enolic OH, increasing TPSA through three oxygen contributions. ([daylight.com](https://www.daylight.com/meetings/emug00/Ertl/index.html))",
+      "confidence": 1,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R147",
+      "edit_op": "+*[C@H](C(=O)O)[C@@H](C)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *[C@H](C(=O)O)[C@@H](C)O at ortho introduces a carboxylic acid and a secondary alcohol, increasing TPSA through three oxygen atoms and adding two OH donor sites. ([daylight.com](https://www.daylight.com/meetings/emug00/Ertl/index.html))",
+      "confidence": 2,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R149",
+      "edit_op": "+*C(=O)CCC@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding the butanoyl group *C(=O)CCC at ortho introduces a ketone oxygen acceptor, increasing TPSA; its propyl segment adds bulk without adding polar atoms. ([rdkit.org](https://www.rdkit.org/docs/RDKit_Book.html?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R15",
+      "edit_op": "transform: COOH → CH2OH",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting COOH to CH2OH removes the carbonyl oxygen and replaces the carboxylic acid with an alcohol, decreasing TPSA while retaining an OH hydrogen-bond donor and acceptor.",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R30",
+      "edit_op": "transform: CH3SO2CH3 → CH3SCH3",
+      "smarts_trigger": [
+        "[CH3]-S(=O)(=O)-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming CH3SO2CH3 into CH3SCH3 removes both sulfonyl oxygen H-bond acceptors and converts the sulfone into a thioether, decreasing TPSA despite retaining a polarizable sulfur atom.",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R31",
+      "edit_op": "transform: CH3SO2NH2 → CH3NH2",
+      "smarts_trigger": [
+        "[CH3]-S(=O)(=O)-[NH2]"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming CH3SO2NH2 into CH3NH2 removes the sulfonyl group and its two oxygen atoms, decreasing TPSA despite converting the weakly basic sulfonamide nitrogen into a basic amine H-bond acceptor.",
+      "confidence": 2,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R32",
+      "edit_op": "transform: CH3C≡N → CH3CH3",
+      "smarts_trigger": [
+        "[CH3]-C#N"
+      ],
+      "direction": "decrease",
+      "rationale": "Transforming CH3C≡N into CH3CH3 removes the nitrile nitrogen H-bond acceptor and its associated dipole, decreasing TPSA to zero for the isolated CH3CH3 product.",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R40",
+      "edit_op": "replace: imidazole → pyrrole",
+      "smarts_trigger": [
+        "c1ncc[nH]1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing imidazole with pyrrole removes the pyridine-like ring nitrogen and its H-bond acceptor contribution while retaining the pyrrolic NH donor. The resulting pyrrole ring therefore has lower TPSA. ([rdkit.org](https://www.rdkit.org/docs/RDKit_Book.html?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R57",
+      "edit_op": "transform: NHNH2 → NH2",
+      "smarts_trigger": [
+        "[#6]-[NH;X3]-[NH2;X3]",
+        "[*]NN"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing NHNH2 with NH2 removes one polar nitrogen while retaining a primary amino group, decreasing TPSA through the net loss of a nitrogen fragment and its associated H-bonding functionality. ([rdkit.org](https://www.rdkit.org/docs/RDKit_Book.html?utm_source=openai))",
+      "confidence": 2,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R74",
+      "edit_op": "transform: N=[N+]=[N-] → NH2",
+      "smarts_trigger": [
+        "[#6]-[NX2]=[N+X2]=[N-X1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting N=[N+]=[N-] to NH2 removes two nitrogen atoms from the azide and produces an amine H-bond donor. The smaller combined polar fragment contribution decreases TPSA. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/MolSurf.cpp))",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R87",
+      "edit_op": "replace: indene → indan-1-one",
+      "smarts_trigger": [
+        "c1ccc2c(c1)CC=C2"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing indene with indan-1-one introduces a ketone carbonyl oxygen H-bond acceptor into the fused ring system, increasing TPSA relative to the oxygen-free indene ring. ([peter-ertl.com](https://www.peter-ertl.com/reprints/Ertl-JMC-43-3714-2000.pdf?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R128",
+      "edit_op": "transform: N=[N+]=[N-] → *N1CCC(C)(C)CC1",
+      "smarts_trigger": [
+        "N=[N+]=[N-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing N=[N+]=[N-] with *N1CCC(C)(C)CC1 exchanges an azide for an N-linked 4,4-dimethylpiperidine ring. Reducing three polar nitrogens to one tertiary amine decreases TPSA; the added carbon framework contributes none. ([rdkit.org](https://www.rdkit.org/docs/RDKit_Book.html))",
+      "confidence": 2,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R137",
+      "edit_op": "transform: N=[N+]=[N-] → *NC",
+      "smarts_trigger": [
+        "N=[N+]=[N-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing the azide N=[N+]=[N-] with the methylamino group *NC removes two nitrogen atoms; the resulting secondary amine has a smaller polar fragment contribution, decreasing TPSA. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/MolSurf.cpp))",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R145",
+      "edit_op": "transform: N=[N+]=[N-] → *N",
+      "smarts_trigger": [
+        "N=[N+]=[N-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing the azide N=[N+]=[N-] with the primary amino group *N removes two nitrogen atoms; the remaining NH2 donor and acceptor has a smaller combined polar contribution, decreasing TPSA. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/MolSurf.cpp))",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    }
+  ],
+  "provenance": {
+    "kind": "regenerated_not_author_original",
+    "merged_utc": "2026-11-08T16:20:15.330502+00:00",
+    "strategy": "old_233 (breadth) + verified_61 (quality), dedup",
+    "verification": {
+      "kind": "regenerated_not_author_original",
+      "model": "gpt-6.1-sol",
+      "verified_utc": "2026-11-08T16:20:15.330502+00:00",
+      "property": "tpsa",
+      "total_verified": 100,
+      "passed": 91,
+      "failed_rejected": 9,
+      "unverified_kept": 12,
+      "direction_effects_experimentally_validated": true
+    },
+    "backup": "/home/lyw/ellm_mom_20261106/upstream/ELLM-MOM/rules_regenerated_20261106/tpsa.json.bak_20261108"
+  }
+}

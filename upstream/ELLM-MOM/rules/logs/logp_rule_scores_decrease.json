@@ -1,0 +1,620 @@
+{
+  "CCCCn1nc(C(=O)Nc2ccc(N3CCOCC3)nc2)ccc1=O": {
+    "batch_0": [
+      {
+        "id": 9,
+        "relevance": true,
+        "score": 2.857142857142857,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), decreases steric bulk(+1)"
+      },
+      {
+        "id": 14,
+        "relevance": true,
+        "score": 2.857142857142857,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1)"
+      },
+      {
+        "id": 16,
+        "relevance": true,
+        "score": 2.857142857142857,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), decreases steric bulk(+1)"
+      },
+      {
+        "id": 25,
+        "relevance": true,
+        "score": 3.2142857142857144,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), decreases steric bulk(+1)"
+      },
+      {
+        "id": 30,
+        "relevance": true,
+        "score": 3.2142857142857144,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), decreases steric bulk(+1)"
+      },
+      {
+        "id": 37,
+        "relevance": true,
+        "score": 2.857142857142857,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1)"
+      },
+      {
+        "id": 47,
+        "relevance": true,
+        "score": 3.2142857142857144,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), decreases steric bulk(+1)"
+      },
+      {
+        "id": 64,
+        "relevance": true,
+        "score": 3.2142857142857144,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), decreases steric bulk(+1)"
+      },
+      {
+        "id": 70,
+        "relevance": true,
+        "score": 3.2142857142857144,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), decreases steric bulk(+1)"
+      },
+      {
+        "id": 74,
+        "relevance": true,
+        "score": 2.3214285714285716,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), decreases polarity(-1), adds hydrogen bond acceptor(+1), removes hydrogen bond acceptor(-1), increases steric bulk(-1)"
+      }
+    ]
+  },
+  "O=C(NC[C@H]1CCCO1)c1ccccc1N1CCCC1=O": {
+    "batch_0": [
+      {
+        "id": 0,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 1,
+        "relevance": true,
+        "score": 2.3214285714285716,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 2,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 3,
+        "relevance": true,
+        "score": 2.857142857142857,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond acceptor(+1)"
+      },
+      {
+        "id": 4,
+        "relevance": true,
+        "score": 2.857142857142857,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond acceptor(+1)"
+      },
+      {
+        "id": 9,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), decreases steric bulk(+1), increases rigidity(-1)"
+      },
+      {
+        "id": 10,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: decreases conjugation(+1), increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 11,
+        "relevance": true,
+        "score": 3.571428571428571,
+        "enhanced_rationale": "Trend-based score: decreases aromaticity(+1), decreases conjugation(+1), increases polarity(+1), adds hydrogen bond acceptor(+1), decreases steric bulk(+1), decreases rigidity(+1)"
+      },
+      {
+        "id": 16,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), decreases steric bulk(+1), increases rigidity(-1)"
+      },
+      {
+        "id": 17,
+        "relevance": true,
+        "score": 2.857142857142857,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1)"
+      },
+      {
+        "id": 20,
+        "relevance": true,
+        "score": 2.857142857142857,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1)"
+      },
+      {
+        "id": 30,
+        "relevance": true,
+        "score": 3.2142857142857144,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), decreases steric bulk(+1)"
+      },
+      {
+        "id": 32,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), decreases conjugation(+1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 37,
+        "relevance": true,
+        "score": 2.857142857142857,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1)"
+      },
+      {
+        "id": 39,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 40,
+        "relevance": true,
+        "score": 2.857142857142857,
+        "enhanced_rationale": "Trend-based score: decreases conjugation(+1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 41,
+        "relevance": true,
+        "score": 2.3214285714285716,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 44,
+        "relevance": true,
+        "score": 2.857142857142857,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1)"
+      },
+      {
+        "id": 49,
+        "relevance": true,
+        "score": 2.3214285714285716,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      }
+    ],
+    "batch_1": [
+      {
+        "id": 50,
+        "relevance": true,
+        "score": 3.0357142857142856,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 51,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 55,
+        "relevance": true,
+        "score": 3.0357142857142856,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 56,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 59,
+        "relevance": true,
+        "score": 2.857142857142857,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond acceptor(+1)"
+      },
+      {
+        "id": 65,
+        "relevance": true,
+        "score": 2.3214285714285716,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 66,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 71,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 74,
+        "relevance": true,
+        "score": 2.3214285714285716,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), decreases polarity(-1), adds hydrogen bond acceptor(+1), removes hydrogen bond acceptor(-1), increases steric bulk(-1)"
+      },
+      {
+        "id": 75,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 76,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 77,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 78,
+        "relevance": true,
+        "score": 2.3214285714285716,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 79,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 80,
+        "relevance": true,
+        "score": 2.857142857142857,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 81,
+        "relevance": true,
+        "score": 3.0357142857142856,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 82,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 83,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 84,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      }
+    ],
+    "batch_2": [
+      {
+        "id": 85,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 86,
+        "relevance": true,
+        "score": 3.0357142857142856,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 87,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 88,
+        "relevance": true,
+        "score": 3.0357142857142856,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 89,
+        "relevance": true,
+        "score": 2.3214285714285716,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 90,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 91,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 92,
+        "relevance": true,
+        "score": 2.3214285714285716,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 93,
+        "relevance": true,
+        "score": 3.0357142857142856,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 95,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 96,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 97,
+        "relevance": true,
+        "score": 3.0357142857142856,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 98,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 99,
+        "relevance": true,
+        "score": 3.0357142857142856,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 100,
+        "relevance": true,
+        "score": 3.0357142857142856,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 101,
+        "relevance": true,
+        "score": 2.3214285714285716,
+        "enhanced_rationale": "Trend-based score: increases aromaticity(-1), increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 102,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 103,
+        "relevance": true,
+        "score": 2.857142857142857,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 104,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      }
+    ],
+    "batch_3": [
+      {
+        "id": 106,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 108,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 109,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 110,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 111,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 112,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 113,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 114,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 115,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 117,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 118,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases aromaticity(-1), increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 120,
+        "relevance": true,
+        "score": 3.0357142857142856,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 121,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), increases steric bulk(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 122,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 123,
+        "relevance": true,
+        "score": 3.0357142857142856,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 124,
+        "relevance": true,
+        "score": 2.857142857142857,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 125,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 126,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 127,
+        "relevance": true,
+        "score": 2.857142857142857,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), decreases rigidity(+1)"
+      }
+    ]
+  },
+  "Cn1ccc(C(=O)Nc2sc3c(c2C#N)CCC3)cc1=O": {
+    "batch_0": [
+      {
+        "id": 9,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), decreases steric bulk(+1), increases rigidity(-1)"
+      },
+      {
+        "id": 16,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), decreases steric bulk(+1), increases rigidity(-1)"
+      },
+      {
+        "id": 26,
+        "relevance": true,
+        "score": 2.3214285714285716,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 30,
+        "relevance": true,
+        "score": 3.2142857142857144,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), decreases steric bulk(+1)"
+      },
+      {
+        "id": 37,
+        "relevance": true,
+        "score": 3.0357142857142856,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 42,
+        "relevance": true,
+        "score": 3.0357142857142856,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond acceptor(+1), decreases steric bulk(+1)"
+      },
+      {
+        "id": 58,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 61,
+        "relevance": true,
+        "score": 3.0357142857142856,
+        "enhanced_rationale": "Trend-based score: increases polarity(+1), adds hydrogen bond acceptor(+1), decreases steric bulk(+1)"
+      },
+      {
+        "id": 63,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 94,
+        "relevance": true,
+        "score": 2.3214285714285716,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1)"
+      },
+      {
+        "id": 105,
+        "relevance": true,
+        "score": 3.2142857142857144,
+        "enhanced_rationale": "Trend-based score: decreases conjugation(+1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 107,
+        "relevance": true,
+        "score": 2.857142857142857,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), decreases conjugation(+1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 116,
+        "relevance": true,
+        "score": 2.6785714285714284,
+        "enhanced_rationale": "Trend-based score: increases conjugation(-1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), increases rigidity(-1), decreases rigidity(+1)"
+      },
+      {
+        "id": 119,
+        "relevance": true,
+        "score": 3.2142857142857144,
+        "enhanced_rationale": "Trend-based score: decreases conjugation(+1), increases polarity(+1), adds hydrogen bond donor(+1), adds hydrogen bond acceptor(+1), increases steric bulk(-1), decreases rigidity(+1)"
+      }
+    ]
+  }
+}

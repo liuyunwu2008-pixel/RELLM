@@ -1,0 +1,18 @@
+{
+ "loose": {
+  "n": 200,
+  "success": 200,
+  "rate": 100.0,
+  "xr_fallback": 63
+ },
+ "strict": {
+  "n": 200,
+  "success": 158,
+  "rate": 79.0,
+  "xr_fallback": 126
+ },
+ "inputs": {
+  "source": "250k ZINC, exclude rulebank molecules, Tanimoto<=0.5 vs original 103 inputs, seed 42",
+  "n": 200
+ }
+}

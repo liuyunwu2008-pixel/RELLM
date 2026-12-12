@@ -1,0 +1,198 @@
+{
+ "101_loose": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 1.0,
+  "median_sim": 0.435
+ },
+ "101_strict": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 3.0,
+  "median_sim": 0.406
+ },
+ "102_loose": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 2.0,
+  "median_sim": 0.432
+ },
+ "102_strict": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 3.0,
+  "median_sim": 0.407
+ },
+ "103_loose": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 2.0,
+  "median_sim": 0.432
+ },
+ "103_strict": {
+  "total": 200,
+  "hits": 153,
+  "hit_rate": 76.5,
+  "median_rank": 4.0,
+  "median_sim": 0.391
+ },
+ "104_loose": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 1.0,
+  "median_sim": 0.43
+ },
+ "104_strict": {
+  "total": 200,
+  "hits": 0,
+  "hit_rate": 0.0,
+  "median_rank": null,
+  "median_sim": null
+ },
+ "105_loose": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 2.0,
+  "median_sim": 0.434
+ },
+ "105_strict": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 3.0,
+  "median_sim": 0.407
+ },
+ "106_loose": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 2.0,
+  "median_sim": 0.435
+ },
+ "106_strict": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 3.0,
+  "median_sim": 0.408
+ },
+ "107_loose": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 3.0,
+  "median_sim": 0.409
+ },
+ "107_strict": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 9.0,
+  "median_sim": 0.364
+ },
+ "108_loose": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 3.0,
+  "median_sim": 0.407
+ },
+ "108_strict": {
+  "total": 200,
+  "hits": 199,
+  "hit_rate": 99.5,
+  "median_rank": 20.0,
+  "median_sim": 0.336
+ },
+ "201_loose": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 5.0,
+  "median_sim": 0.382
+ },
+ "201_strict": {
+  "total": 200,
+  "hits": 199,
+  "hit_rate": 99.5,
+  "median_rank": 17.0,
+  "median_sim": 0.337
+ },
+ "202_loose": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 8.5,
+  "median_sim": 0.376
+ },
+ "202_strict": {
+  "total": 200,
+  "hits": 198,
+  "hit_rate": 99.0,
+  "median_rank": 46.0,
+  "median_sim": 0.313
+ },
+ "203_loose": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 5.0,
+  "median_sim": 0.385
+ },
+ "203_strict": {
+  "total": 200,
+  "hits": 199,
+  "hit_rate": 99.5,
+  "median_rank": 30.0,
+  "median_sim": 0.329
+ },
+ "204_loose": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 9.0,
+  "median_sim": 0.363
+ },
+ "204_strict": {
+  "total": 200,
+  "hits": 175,
+  "hit_rate": 87.5,
+  "median_rank": 109.0,
+  "median_sim": 0.284
+ },
+ "205_loose": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 5.0,
+  "median_sim": 0.385
+ },
+ "205_strict": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 18.0,
+  "median_sim": 0.339
+ },
+ "206_loose": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 3.0,
+  "median_sim": 0.409
+ },
+ "206_strict": {
+  "total": 200,
+  "hits": 200,
+  "hit_rate": 100.0,
+  "median_rank": 6.0,
+  "median_sim": 0.381
+ }
+}

@@ -1,0 +1,1432 @@
+{
+  "rules": [
+    {
+      "id": "R1",
+      "edit_op": "+OMe@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para OMe introduces an ether oxygen with an available lone pair for H-bond acceptance, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R2",
+      "edit_op": "+OH@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta OH introduces a phenolic oxygen counted as one H-bond acceptor in RDKit, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R3",
+      "edit_op": "+CN@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding ortho CN introduces a nitrile nitrogen whose lone pair accepts H-bonds, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R4",
+      "edit_op": "+NO2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para NO2 introduces two oxygen H-bond acceptors; the nitro nitrogen is nonaccepting, so NumHAcceptors increases by two. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R5",
+      "edit_op": "replace: benzene → pyridine",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing benzene with neutral pyridine introduces a ring nitrogen with an H-bond-accepting lone pair, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R6",
+      "edit_op": "replace: cyclohexane → oxane",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cyclohexane with oxane introduces an ether oxygen whose lone pairs support H-bond acceptance, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R7",
+      "edit_op": "replace: cyclopentane → oxolane",
+      "smarts_trigger": [
+        "C1CCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cyclopentane with oxolane introduces one ether oxygen H-bond acceptor into the ring, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R9",
+      "edit_op": "replace: pyridine → pyrimidine",
+      "smarts_trigger": [
+        "n1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing neutral pyridine with neutral pyrimidine adds a second ring nitrogen H-bond acceptor, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R10",
+      "edit_op": "replace: furan → oxazole",
+      "smarts_trigger": [
+        "o1cccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing furan with oxazole adds a pyridine-like nitrogen H-bond acceptor while retaining the oxygen acceptor, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R11",
+      "edit_op": "replace: pyridine → benzene",
+      "smarts_trigger": [
+        "n1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing neutral pyridine with benzene removes the ring nitrogen H-bond acceptor; its replacement CH contributes none, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R12",
+      "edit_op": "replace: oxane → cyclohexane",
+      "smarts_trigger": [
+        "O1CCCCC1",
+        "C1COCCO1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing oxane with cyclohexane removes an ether oxygen H-bond acceptor and introduces nonaccepting CH2, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(2/2)"
+    },
+    {
+      "id": "R13",
+      "edit_op": "replace: oxolane → cyclopentane",
+      "smarts_trigger": [
+        "O1CCCC1",
+        "C1COCO1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing oxolane with cyclopentane removes the ring oxygen H-bond acceptor; the replacement CH2 is nonaccepting, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R14",
+      "edit_op": "replace: morpholine → piperidine",
+      "smarts_trigger": [
+        "O1CCNCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing neutral morpholine with neutral piperidine removes the ether oxygen H-bond acceptor while retaining the amine acceptor, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R15",
+      "edit_op": "replace: pyrimidine → pyridine",
+      "smarts_trigger": [
+        "n1cnccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing neutral pyrimidine with neutral pyridine removes one ring nitrogen H-bond acceptor while retaining the other, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R16",
+      "edit_op": "replace: oxazole → furan",
+      "smarts_trigger": [
+        "o1cncc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing oxazole with furan removes the nitrogen H-bond acceptor while retaining the ring oxygen acceptor, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R17",
+      "edit_op": "transform: OCH3 → CH3",
+      "smarts_trigger": [
+        "[#6]-[O;X2]-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing OCH3 with CH3 removes the ether oxygen H-bond acceptor; the product methyl group is nonaccepting, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R18",
+      "edit_op": "transform: OH → H",
+      "smarts_trigger": [
+        "[C;X4]-[O;X2;H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing OH with H removes the alcohol oxygen H-bond acceptor and produces a nonaccepting C–H bond, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R20",
+      "edit_op": "transform: NO2 → H",
+      "smarts_trigger": [
+        "[N+;X3](=[O;X1])-[O-;X1]",
+        "[N+](=O)[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing NO2 with H removes both nitro oxygen H-bond acceptors and produces a nonaccepting C–H bond, decreasing NumHAcceptors by two. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R21",
+      "edit_op": "+CN@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CN at meta introduces a nitrile nitrogen with an available lone pair, adding one H-bond acceptor and increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R22",
+      "edit_op": "+OH@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OH at ortho introduces a phenolic oxygen counted as one H-bond acceptor, increasing NumHAcceptors by one despite its resonance interaction with the ring. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R23",
+      "edit_op": "+NH2@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding neutral NH2 at alpha introduces an amine nitrogen whose lone pair accepts hydrogen bonds, increasing NumHAcceptors by one; protonation makes this effect context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R24",
+      "edit_op": "+SO2CH3@beta",
+      "smarts_trigger": [
+        "C1CCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding SO2CH3 at beta introduces two sulfone oxygen H-bond acceptors, increasing NumHAcceptors by two; the oxidized sulfur contributes no additional acceptor. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R25",
+      "edit_op": "transform: CH3 → CH2OCH3",
+      "smarts_trigger": [
+        "[#6]-[CH3]",
+        "[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing CH3 with CH2OCH3 introduces an ether oxygen with available lone pairs, adding one H-bond acceptor and increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R26",
+      "edit_op": "transform: CH2CH3 → CH2CN",
+      "smarts_trigger": [
+        "[CH2]-[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing CH2CH3 with CH2CN introduces a nitrile nitrogen in place of a nonaccepting terminal carbon, increasing NumHAcceptors by one through added H-bond acceptance. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R27",
+      "edit_op": "transform: CHO → CO2CH3",
+      "smarts_trigger": [
+        "[CH;X3](=[O;X1])",
+        "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing CHO with CO2CH3 retains the carbonyl oxygen acceptor and adds an ester alkoxy oxygen acceptor, increasing NumHAcceptors from one to two locally. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 3,
+      "_verify": "pass(2/2)"
+    },
+    {
+      "id": "R28",
+      "edit_op": "transform: SCH3 → SO2CH3",
+      "smarts_trigger": [
+        "[S;X2;+0]-[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Oxidizing SCH3 to SO2CH3 replaces one thioether sulfur acceptor with two sulfone oxygen acceptors, increasing NumHAcceptors by one through the changed sulfur oxidation state. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(2/2)"
+    },
+    {
+      "id": "R29",
+      "edit_op": "replace: morpholine → piperidine",
+      "smarts_trigger": [
+        "[O;X2]1CC[N;X3;+0]CC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing morpholine with piperidine replaces the ring ether oxygen with CH2, removing one H-bond acceptor while retaining the neutral amine acceptor and decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R30",
+      "edit_op": "replace: tetrahydrofuran → cyclopentane",
+      "smarts_trigger": [
+        "[O;X2]1CCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing tetrahydrofuran with cyclopentane substitutes CH2 for the ring ether oxygen, eliminating its H-bond acceptance and decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R31",
+      "edit_op": "transform: OCH3 → CH3",
+      "smarts_trigger": [
+        "[O;X2;H0]-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing OCH3 with CH3 removes the ether oxygen and its H-bond acceptor lone pairs, leaving a nonaccepting methyl group and decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R32",
+      "edit_op": "transform: CH2OH → CH3",
+      "smarts_trigger": [
+        "[CH2]-[O;X2;H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CH2OH with CH3 removes the alcohol oxygen, eliminating one H-bond acceptor and one donor; NumHAcceptors decreases by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R33",
+      "edit_op": "transform: COCH3 → CH2CH3",
+      "smarts_trigger": [
+        "[C;X3](=[O;X1])-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing COCH3 with CH2CH3 removes the ketone carbonyl oxygen, eliminating its H-bond acceptance and decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R34",
+      "edit_op": "transform: CO2CH3 → COCH3",
+      "smarts_trigger": [
+        "[C;X3](=[O;X1])-[O;X2]-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CO2CH3 with COCH3 removes the ester alkoxy oxygen while retaining the carbonyl oxygen acceptor, decreasing NumHAcceptors from two to one locally. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R35",
+      "edit_op": "transform: CONH2 → CH3",
+      "smarts_trigger": [
+        "[C;X3](=[O;X1])-[N;X3;H2;+0]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CONH2 with CH3 removes the amide carbonyl oxygen acceptor; the resonance-delocalized amide nitrogen was nonaccepting, so NumHAcceptors decreases by one. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R38",
+      "edit_op": "+OH@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OH at para introduces a phenolic oxygen counted as one H-bond acceptor, increasing NumHAcceptors by one despite resonance reducing its basicity. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R39",
+      "edit_op": "+OCH3@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OCH3 at meta introduces an ether oxygen with an available lone pair for H-bond acceptance, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R40",
+      "edit_op": "+NH2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding neutral NH2 at ortho introduces one nitrogen H-bond acceptor; resonance donation into the phenyl ring reduces basicity but preserves the NumHAcceptors increase of one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R41",
+      "edit_op": "+N(CH3)2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding neutral N(CH3)2 at para introduces one amine H-bond acceptor, increasing NumHAcceptors by one despite lone-pair delocalization into the phenyl ring. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R42",
+      "edit_op": "+C(=O)NH2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C(=O)NH2 at meta increases NumHAcceptors by one through its carbonyl oxygen; amide resonance prevents the NH2 nitrogen from contributing another acceptor. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R43",
+      "edit_op": "+S(=O)2NH2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding S(=O)2NH2 at para introduces two sulfonyl oxygen H-bond acceptors, increasing NumHAcceptors by two; the sulfonamide nitrogen contributes no acceptor. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R44",
+      "edit_op": "replace: thiophene → thiazole",
+      "smarts_trigger": [
+        "s1cccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing thiophene with thiazole adds a pyridine-like nitrogen H-bond acceptor while retaining the sulfur acceptor, increasing NumHAcceptors from one to two. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R46",
+      "edit_op": "replace: pyridazine → pyridine",
+      "smarts_trigger": [
+        "n1ncccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing pyridazine with pyridine removes one ring nitrogen with an H-bond-accepting lone pair, decreasing NumHAcceptors from two to one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R47",
+      "edit_op": "replace: isoxazole → thiophene",
+      "smarts_trigger": [
+        "o1nccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing isoxazole with thiophene exchanges oxygen and nitrogen H-bond acceptors for one sulfur acceptor, decreasing NumHAcceptors from two to one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R48",
+      "edit_op": "replace: 1,3,4-oxadiazole → oxazole",
+      "smarts_trigger": [
+        "o1cnnc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing 1,3,4-oxadiazole with oxazole removes one nitrogen H-bond acceptor while retaining oxygen and nitrogen acceptors, decreasing NumHAcceptors from three to two. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(2/2)"
+    },
+    {
+      "id": "R49",
+      "edit_op": "transform: NO2 → H",
+      "smarts_trigger": [
+        "[N+X3](=[OX1])[O-]",
+        "[N+](=O)[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing NO2 with H removes both nitro oxygen H-bond acceptors; the resulting C–H site contributes none, decreasing NumHAcceptors by two. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R53",
+      "edit_op": "+C#N@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C#N at meta introduces a nitrile nitrogen with an available lone pair, increasing NumHAcceptors by one through added H-bond acceptor functionality. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R54",
+      "edit_op": "+S(=O)(=O)NH2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding S(=O)(=O)NH2 at ortho increases NumHAcceptors by two through its sulfonyl oxygens; the sulfonamide nitrogen is excluded because of lone-pair delocalization. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R55",
+      "edit_op": "+C(=O)NH2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C(=O)NH2 at para increases NumHAcceptors by one through its carbonyl oxygen; resonance delocalization excludes the amide nitrogen from accepting. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R56",
+      "edit_op": "+N(CH3)2@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding neutral N(CH3)2 at alpha introduces a tertiary-amine lone pair, increasing NumHAcceptors by one; protonation removes this nitrogen's H-bond acceptor functionality. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R60",
+      "edit_op": "transform: CH2CH3 → CH2COOH",
+      "smarts_trigger": [
+        "[CH2]-[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "CH2CH3 → CH2COOH introduces a carboxylic-acid carbonyl oxygen, increasing NumHAcceptors by one in the neutral form; acidic OH is excluded from accepting. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R61",
+      "edit_op": "transform: CH2CH2OH → CH=CH2",
+      "smarts_trigger": [
+        "[CH2]-[CH2]-[O;H1;+0]"
+      ],
+      "direction": "decrease",
+      "rationale": "CH2CH2OH → CH=CH2 removes the alcohol oxygen and produces an alkene without a conventional H-bond acceptor, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R62",
+      "edit_op": "transform: C#N → C#CH",
+      "smarts_trigger": [
+        "[C;X2]#[N;X1;+0]"
+      ],
+      "direction": "decrease",
+      "rationale": "C#N → C#CH replaces the nitrile nitrogen with terminal alkyne carbon, eliminating its accepting lone pair and decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R65",
+      "edit_op": "replace: piperazine → piperidine",
+      "smarts_trigger": [
+        "N1CCNCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Piperazine → piperidine replaces one ring nitrogen with CH2, removing one accepting lone pair and decreasing NumHAcceptors by one for the neutral parent rings. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R67",
+      "edit_op": "+OCH3@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding OCH3 at para introduces an ether oxygen with an available lone pair, increasing NumHAcceptors by one despite resonance donation into the aromatic ring. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R68",
+      "edit_op": "+C(=O)CH3@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C(=O)CH3 at ortho introduces a polar carbonyl oxygen that accepts hydrogen bonds, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R69",
+      "edit_op": "+P(=O)(CH3)2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding P(=O)(CH3)2 at meta introduces a strongly polarized phosphoryl oxygen that accepts hydrogen bonds, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R70",
+      "edit_op": "replace: pyrrole → imidazole",
+      "smarts_trigger": [
+        "[nH]1cccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing pyrrole with imidazole adds a pyridine-like nitrogen whose lone pair lies outside the aromatic sextet, increasing neutral-ring NumHAcceptors from zero to one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R72",
+      "edit_op": "transform: CH3 → CH2OH",
+      "smarts_trigger": [
+        "[CH3]-[CX4]",
+        "[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Transforming CH3 into CH2OH introduces an alcohol oxygen that accepts hydrogen bonds, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R73",
+      "edit_op": "ring_fusion: 1,3-dioxole",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusing a 1,3-dioxole ring onto benzene adds two ether oxygens with hydrogen-bond-accepting lone pairs, increasing NumHAcceptors by two. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R74",
+      "edit_op": "transform: OCH3 → CH3",
+      "smarts_trigger": [
+        "[OX2H0;!$([O]-[C,S,P]=[O,S,N])]-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing OCH3 with CH3 removes the ether oxygen and its hydrogen-bond-accepting lone pairs; the resulting CH3 contributes no acceptor, decreasing NumHAcceptors by one. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R76",
+      "edit_op": "transform: NO2 → F",
+      "smarts_trigger": [
+        "[N+X3](=[OX1])-[O-]",
+        "[N+](=O)[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing NO2 with F removes two oxygen acceptors; covalently bound F contributes no conventional hydrogen-bond acceptor despite its inductive electron withdrawal, decreasing NumHAcceptors by two. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R79",
+      "edit_op": "+CN@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para CN introduces a nitrile nitrogen with an available lone pair, increasing NumHAcceptors by one despite the group's electron-withdrawing character. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R80",
+      "edit_op": "+S(=O)(=O)CH3@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding ortho S(=O)(=O)CH3 introduces two sulfone oxygen HBAs, increasing NumHAcceptors by two through the added polar S=O bonds. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R81",
+      "edit_op": "+P(=O)(OCH3)2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para P(=O)(OCH3)2 introduces three oxygen HBAs through its phosphoryl and two methoxy oxygens, increasing NumHAcceptors by three. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 2,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R82",
+      "edit_op": "+N1CCOCC1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta N1CCOCC1 introduces a morpholine ether oxygen and tertiary amine nitrogen, increasing NumHAcceptors by two in the neutral product. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R85",
+      "edit_op": "ring_fusion: 1,2,5-oxadiazole",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusing 1,2,5-oxadiazole onto benzene adds two aromatic nitrogen HBAs and one oxygen HBA, increasing NumHAcceptors by three in the fused ring system. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 2,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R86",
+      "edit_op": "transform: C#N → CH2F",
+      "smarts_trigger": [
+        "[C;X2]#[N;X1;+0]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing C#N with CH2F removes the nitrile nitrogen HBA; covalently bound fluorine is not counted as an HBA despite C–F bond polarity, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 2,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R90",
+      "edit_op": "+CH2NH2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CH2NH2 at ortho introduces a basic amine whose neutral nitrogen lone pair supplies one HBA, increasing NumHAcceptors by one; protonation makes this context-dependent. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R91",
+      "edit_op": "+C(=O)OCH3@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding C(=O)OCH3 at para introduces an electron-withdrawing ester with carbonyl and alkoxy oxygen HBAs, increasing NumHAcceptors by two. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R95",
+      "edit_op": "replace: 1,3-dioxolane → 1,3,5-trioxane",
+      "smarts_trigger": [
+        "O1COCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing 1,3-dioxolane with 1,3,5-trioxane expands the ring and adds one ether oxygen with accepting lone pairs, increasing NumHAcceptors from two to three. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py?utm_source=openai))",
+      "confidence": 1,
+      "_verify": "pass(1/1)"
+    },
+    {
+      "id": "R96",
+      "edit_op": "ring_fusion: pyrimidine",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusing pyrimidine onto the phenyl ring adds two aromatic nitrogen HBAs whose lone pairs lie outside the aromatic π system, increasing NumHAcceptors by two. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R103",
+      "edit_op": "+NO2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding NO2 at ortho introduces two oxygen H-bond acceptors, increasing NumHAcceptors by 2; the nitro nitrogen contributes no acceptor. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R104",
+      "edit_op": "+S(=O)(=O)CH3@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding S(=O)(=O)CH3 at meta introduces two sulfone oxygen H-bond acceptors, increasing NumHAcceptors by 2; neither sulfur nor CH3 adds an acceptor. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R105",
+      "edit_op": "+P(=O)(CH3)2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding P(=O)(CH3)2 at para introduces one phosphine oxide oxygen H-bond acceptor, increasing NumHAcceptors by 1; phosphorus and the CH3 groups contribute none. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R106",
+      "edit_op": "+N(CH3)2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding neutral N(CH3)2 at ortho introduces one nitrogen H-bond acceptor, increasing NumHAcceptors by 1. Acceptor availability is context-dependent on protonation, which removes that nitrogen's acceptor capacity. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R107",
+      "edit_op": "replace: naphthalene → quinoxaline",
+      "smarts_trigger": [
+        "c1ccc2ccccc2c1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing naphthalene with quinoxaline introduces two pyridine-like ring nitrogens with lone pairs available for H-bond acceptance, increasing NumHAcceptors from 0 to 2. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R108",
+      "edit_op": "replace: cyclopentane → imidazolidin-2-one",
+      "smarts_trigger": [
+        "C1CCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing cyclopentane with imidazolidin-2-one adds one carbonyl oxygen H-bond acceptor, increasing NumHAcceptors from 0 to 1; both urea nitrogens remain nonacceptors. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 2,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R112",
+      "edit_op": "replace: 1H-1,2,4-triazole → 1H-imidazole",
+      "smarts_trigger": [
+        "[nH]1ncnc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing neutral 1H-1,2,4-triazole with neutral 1H-imidazole removes one pyridine-like nitrogen acceptor, decreasing NumHAcceptors from 2 to 1; each ring's [nH] remains nonaccepting. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(1/1)"
+    },
+    {
+      "id": "R114",
+      "edit_op": "+*CC#N@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding ortho *CC#N (cyanomethyl) introduces a nitrile nitrogen with an H-bond-accepting lone pair, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R115",
+      "edit_op": "+*CC#N@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta *CC#N (cyanomethyl) introduces a nitrile nitrogen with an H-bond-accepting lone pair, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R116",
+      "edit_op": "+*CC=O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta *CC=O (a CH2CHO side chain) introduces an aldehyde carbonyl oxygen whose lone pairs accept H-bonds, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 2,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R117",
+      "edit_op": "+*[C@H](C)CCCC(C)(C)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta *[C@H](C)CCCC(C)(C)O introduces a tertiary alcohol whose oxygen accepts H-bonds, increasing NumHAcceptors by one despite surrounding alkyl bulk. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 1,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R118",
+      "edit_op": "+*CCN@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para *CCN (2-aminoethyl) introduces a neutral primary amine with an accepting lone pair, increasing NumHAcceptors by one; protonation makes this context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R119",
+      "edit_op": "+*C1C[C@@H](O)C(=C)[C@H](O)C1@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding ortho *C1C[C@@H](O)C(=C)[C@H](O)C1 introduces a methylenecyclohexane diol with two alcohol oxygen acceptors, increasing NumHAcceptors by two. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 1,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R120",
+      "edit_op": "+*C(=O)CCC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para *C(=O)CCC (butanoyl) introduces a ketone carbonyl oxygen with H-bond-accepting lone pairs, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R121",
+      "edit_op": "+*C(O)C(=O)O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding ortho *C(O)C(=O)O introduces an alpha-hydroxycarboxylic acid with alcohol and carbonyl oxygen acceptors, increasing neutral-form NumHAcceptors by two. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R123",
+      "edit_op": "+*CCCCN@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding alpha *CCCCN (4-aminobutyl) introduces a neutral primary amine with an accepting lone pair, increasing NumHAcceptors by one; protonation makes this context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R124",
+      "edit_op": "+*n1cnc2c(N)ncnc21@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para *n1cnc2c(N)ncnc21 (N9-linked adenine) introduces three pyridine-like ring nitrogen acceptors and an amino nitrogen acceptor, increasing neutral-form NumHAcceptors by four. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 2,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R125",
+      "edit_op": "+*CO@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para *CO (hydroxymethyl) introduces an alcohol oxygen whose lone pairs accept H-bonds, increasing NumHAcceptors by one. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R126",
+      "edit_op": "+*NC(=N)N@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding alpha *NC(=N)N (guanidino) introduces one neutral imine nitrogen acceptor, increasing NumHAcceptors by one; protonation to resonance-stabilized guanidinium makes this context-dependent. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R127",
+      "edit_op": "+*O[P@@](=O)(O)O[P@](=O)(O)OP(=O)(O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para *O[P@@](=O)(O)O[P@](=O)(O)OP(=O)(O)O introduces an O-linked triphosphate with phosphoryl and bridging oxygen acceptors, increasing NumHAcceptors; acidic hydroxyl ionization makes the magnitude context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 1,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R128",
+      "edit_op": "+*C(=O)C(=O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para *C(=O)C(=O)O introduces an alpha-keto acid with two carbonyl oxygen acceptors, increasing neutral-form NumHAcceptors by two. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 2,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R129",
+      "edit_op": "+NMe2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding ortho NMe2 introduces a neutral dimethylamino nitrogen acceptor, increasing NumHAcceptors by one despite lone-pair resonance donation into the phenyl ring. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R130",
+      "edit_op": "+*CC#N@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding alpha *CC#N (cyanomethyl) introduces a nitrile nitrogen with an H-bond-accepting lone pair, increasing NumHAcceptors by one. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R131",
+      "edit_op": "+*N1CCCCCC1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para *N1CCCCCC1 (azepan-1-yl) introduces a neutral cyclic amine nitrogen acceptor, increasing NumHAcceptors by one despite lone-pair conjugation with phenyl. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R132",
+      "edit_op": "+*N1CCC1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta *N1CCC1 (azetidin-1-yl) introduces a neutral cyclic amine nitrogen acceptor, increasing NumHAcceptors by one despite lone-pair conjugation with phenyl. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R133",
+      "edit_op": "+*CP(=O)(O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para *CP(=O)(O)O (phosphonomethyl) introduces a phosphoryl oxygen acceptor, increasing neutral-form NumHAcceptors by one; acidic hydroxyl ionization makes the magnitude context-dependent. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R134",
+      "edit_op": "+*OS(=O)(=O)O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta OS(=O)(=O)O introduces a polar sulfate monoester with three acceptor oxygens in its neutral representation, increasing NumHAcceptors by three; ionization makes the magnitude context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 2,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R135",
+      "edit_op": "+*N1CCCCC1@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding alpha N1CCCCC1 introduces a piperidin-1-yl ring whose neutral tertiary amine lone pair increases NumHAcceptors by one; protonation makes this effect context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R136",
+      "edit_op": "+*CC=O@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding ortho CC=O introduces a CH2CHO aldehyde side chain whose polar carbonyl oxygen accepts hydrogen bonds, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R137",
+      "edit_op": "+*CN@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding ortho CN introduces an aminomethyl group, CH2NH2, whose neutral amine lone pair increases NumHAcceptors by one; protonation makes this effect context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R138",
+      "edit_op": "+*C(C)=O@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta C(C)=O introduces an acetyl group whose electron-withdrawing carbonyl contains one hydrogen-bond acceptor oxygen, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Code/GraphMol/Descriptors/Lipinski.cpp))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R140",
+      "edit_op": "+*N(C)C@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para N(C)C introduces a dimethylamino group whose neutral nitrogen remains one hydrogen-bond acceptor despite lone-pair resonance donation into the phenyl ring, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R141",
+      "edit_op": "+*[C@H]1CCCNC1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta [C@H]1CCCNC1 introduces a carbon-linked piperidine ring whose neutral secondary amine accepts hydrogen bonds, increasing NumHAcceptors by one; protonation makes this effect context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R142",
+      "edit_op": "+*[C@H]1CC[C@H](O)CC1@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding ortho [C@H]1CC[C@H](O)CC1 introduces a hydroxycyclohexyl ring whose alcohol oxygen adds hydrogen-bond acceptance, increasing NumHAcceptors by one; its carbocyclic atoms contribute no acceptors. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R143",
+      "edit_op": "+*C(=O)CCCCCCCCCCC@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta C(=O)CCCCCCCCCCC introduces a ketone whose polar carbonyl oxygen increases NumHAcceptors by one; the attached hydrocarbon chain contributes no hydrogen-bond acceptors. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 2,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R144",
+      "edit_op": "+*C(=O)CC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para C(=O)CC introduces a propionyl group whose electron-withdrawing carbonyl supplies one hydrogen-bond acceptor oxygen, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R145",
+      "edit_op": "+*N1CCCC1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para N1CCCC1 introduces a pyrrolidin-1-yl ring whose neutral nitrogen remains a hydrogen-bond acceptor despite resonance donation into the phenyl ring, increasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R146",
+      "edit_op": "+*N1CCCC1@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding alpha N1CCCC1 introduces a pyrrolidin-1-yl ring whose neutral tertiary amine lone pair increases NumHAcceptors by one; protonation makes this effect context-dependent. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R147",
+      "edit_op": "+NMe2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta NMe2 introduces a dimethylamino group whose neutral nitrogen accepts hydrogen bonds despite resonance donation into the phenyl ring, increasing NumHAcceptors by one. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R148",
+      "edit_op": "+*N1CCC1@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding alpha N1CCC1 introduces an azetidin-1-yl ring whose neutral tertiary amine accepts hydrogen bonds, increasing NumHAcceptors by one; protonation makes this effect context-dependent. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R149",
+      "edit_op": "+*OC(F)F@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding para OC(F)F introduces a difluoromethoxy group whose ether oxygen increases NumHAcceptors by one; fluorine induction weakens oxygen basicity, while the fluorines contribute no acceptors. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R150",
+      "edit_op": "+*CN@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding meta CN introduces an aminomethyl group, CH2NH2, whose neutral amine lone pair increases NumHAcceptors by one; protonation makes this effect context-dependent. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R37",
+      "edit_op": "transform: OCH2CH2OCH3 → CH2CH2CH2CH3",
+      "smarts_trigger": [
+        "[O;X2;H0]-[CH2]-[CH2]-[O;X2;H0]-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing OCH2CH2OCH3 with CH2CH2CH2CH3 eliminates both ether oxygen H-bond acceptors, leaving a nonaccepting hydrocarbon chain and decreasing NumHAcceptors by two. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html))",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R45",
+      "edit_op": "replace: quinazoline → quinoline",
+      "smarts_trigger": [
+        "c1ccc2ncncc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing quinazoline with quinoline substitutes CH for one pyridine-like nitrogen, removing an H-bond acceptor and decreasing NumHAcceptors from two to one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R58",
+      "edit_op": "transform: CH2Br → CH2NH2",
+      "smarts_trigger": [
+        "[CH2]-Br"
+      ],
+      "direction": "increase",
+      "rationale": "CH2Br → CH2NH2 replaces nonaccepting covalent bromine with a neutral primary-amine lone pair, increasing NumHAcceptors by one through added nitrogen H-bond acceptance. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R64",
+      "edit_op": "transform: CH2N3 → CH3",
+      "smarts_trigger": [
+        "[CH2]-[N;X2;+0]=[N+;X2]=[N-;X1]"
+      ],
+      "direction": "decrease",
+      "rationale": "CH2N3 → CH3 removes azide nitrogen H-bond acceptor functionality and leaves a nonaccepting methyl group, decreasing NumHAcceptors. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 2,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R66",
+      "edit_op": "replace: purine → benzimidazole",
+      "smarts_trigger": [
+        "c1ncnc2[nH]cnc12"
+      ],
+      "direction": "decrease",
+      "rationale": "Purine → benzimidazole replaces two pyridine-like ring nitrogens with carbons, decreasing neutral-ring NumHAcceptors from three to one; the aromatic [nH] lone pair remains nonaccepting. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R75",
+      "edit_op": "transform: CH(OCH3)2 → CHO",
+      "smarts_trigger": [
+        "[CH](-[OX2]-[CH3])-[OX2]-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH(OCH3)2 into CHO replaces two ether acceptors with one polar aldehyde carbonyl acceptor, decreasing NumHAcceptors by one. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R77",
+      "edit_op": "transform: CH2OOH → CH2OH",
+      "smarts_trigger": [
+        "[CH2]-[OX2H0]-[OX2H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2OOH into CH2OH replaces two peroxide oxygen acceptors with one alcohol oxygen acceptor under standard descriptor rules, decreasing NumHAcceptors by one. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 1,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R78",
+      "edit_op": "transform: CH2ONO2 → CH2OH",
+      "smarts_trigger": [
+        "[CH2]-[OX2]-[N+X3](=[OX1])-[O-]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2ONO2 into CH2OH replaces three nitrate-ester oxygen acceptors with one alcohol oxygen acceptor, decreasing NumHAcceptors by two under standard descriptor rules. ([pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov/compound/11724?utm_source=openai))",
+      "confidence": 2,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R84",
+      "edit_op": "transform: CH2Cl → CH2NHCH3",
+      "smarts_trigger": [
+        "[C;H2;X4]-[Cl]",
+        "[CH2]Cl"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing CH2Cl with CH2NHCH3 introduces a basic secondary amine nitrogen HBA in place of nonaccepting chlorine, increasing NumHAcceptors by one for the neutral product. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R87",
+      "edit_op": "transform: CH(OCH3)2 → CHO",
+      "smarts_trigger": [
+        "[C;H1;X4](-[O;X2]-[C;H3;X4])-[O;X2]-[C;H3;X4]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH(OCH3)2 to CHO replaces two ether oxygen HBAs with one aldehyde carbonyl oxygen HBA, decreasing NumHAcceptors by one. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R88",
+      "edit_op": "transform: CH2OOH → CH2OH",
+      "smarts_trigger": [
+        "[C;H2;X4]-[O;X2;H0]-[O;X2;H1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting CH2OOH to CH2OH removes one peroxide oxygen while retaining an alcohol oxygen HBA, decreasing NumHAcceptors from two to one for these neutral groups. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 1,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R94",
+      "edit_op": "replace: azepane → 1,4-diazepane",
+      "smarts_trigger": [
+        "[NH;X3]1CCCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing azepane with 1,4-diazepane introduces another basic ring nitrogen, increasing neutral-form NumHAcceptors from one to two; protonation makes the effect context-dependent. ([github.com](https://github.com/rdkit/rdkit/blob/master/rdkit/Chem/Lipinski.py?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R100",
+      "edit_op": "replace: piperazine → pyrrolidine",
+      "smarts_trigger": [
+        "[NH;X3]1CC[NH;X3]CC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing piperazine with pyrrolidine contracts the ring and reduces basic amine nitrogens from two to one, decreasing neutral-form NumHAcceptors by one. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html?highlight=logp&utm_source=openai))",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R101",
+      "edit_op": "replace: 1,2,4,5-tetrazine → 1,3,5-triazine",
+      "smarts_trigger": [
+        "n1ncnnc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing 1,2,4,5-tetrazine with 1,3,5-triazine reduces aromatic nitrogen HBAs from four to three; their accepting lone pairs remain outside the aromatic π system, decreasing NumHAcceptors by one. ([rdkit.org](https://www.rdkit.org/docs/GettingStartedInPython.html?highlight=logp&utm_source=openai))",
+      "confidence": 1,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R110",
+      "edit_op": "replace: acridine → anthracene",
+      "smarts_trigger": [
+        "c1ccc2nc3ccccc3cc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing acridine with anthracene exchanges its pyridine-like nitrogen for CH, removing one H-bond acceptor and decreasing NumHAcceptors from 1 to 0. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 2,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R113",
+      "edit_op": "replace: 1H-tetrazole → 1H-pyrazole",
+      "smarts_trigger": [
+        "[nH]1nnnc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing neutral 1H-tetrazole with neutral 1H-pyrazole removes two pyridine-like nitrogen acceptors, decreasing NumHAcceptors from 3 to 1; each ring retains one nonaccepting [nH]. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/rdkit/Chem/Lipinski.py))",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    }
+  ],
+  "provenance": {
+    "kind": "regenerated_not_author_original",
+    "model": "gpt-6.1-sol",
+    "verified_utc": "2026-11-08T16:23:00.657641+00:00",
+    "property": "NumHAcceptors",
+    "total_verified": 119,
+    "passed": 112,
+    "failed_rejected": 7,
+    "unverified_kept": 16,
+    "direction_effects_experimentally_validated": true
+  }
+}

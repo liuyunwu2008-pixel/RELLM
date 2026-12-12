@@ -1,0 +1,432 @@
+[
+  {
+    "id": "R195",
+    "edit_op": "transform: OOH → *O[P@](=O)(O)OP(=O)(O)O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with the diphosphate group *O[P@](=O)(O)OP(=O)(O)O introduces multiple acidic OH groups and phosphoryl oxygens, substantially increasing TPSA, ionization, and molecular weight. These increases push physicochemical properties away from the QED-preferred range and decrease QED despite removal of the peroxide linkage.",
+    "confidence": 1
+  },
+  {
+    "id": "R197",
+    "edit_op": "transform: OOH → *CC(C)(C)O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with the tertiary-alcohol-containing group *CC(C)(C)O removes the peroxide linkage while retaining an OH H-bond donor and acceptor and adding compact hydrophobic bulk. The QED increase is context-dependent, reflecting peroxide-alert removal and a better lipophilicity balance when the added carbon atoms do not cause excessive molecular weight or AlogP.",
+    "confidence": 2
+  },
+  {
+    "id": "R198",
+    "edit_op": "transform: SH → *C(=O)CCC",
+    "smarts_trigger": [
+      "SH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing SH with the butanoyl group *C(=O)CCC removes the thiol functionality and introduces a ketone H-bond acceptor plus a short hydrophobic chain. The QED increase is context-dependent, resulting when removal of thiol-associated alert burden and improved polarity balance outweigh the added mass and flexibility.",
+    "confidence": 2
+  },
+  {
+    "id": "R199",
+    "edit_op": "transform: COOH → *N1C(=O)CCC1=O",
+    "smarts_trigger": [
+      "COOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOH with the N-linked glutarimide ring *N1C(=O)CCC1=O removes the acidic donor and adds a larger cyclic imide containing two carbonyl H-bond acceptors. The QED decrease is context-dependent, reflecting increased molecular weight, bulk, and altered lipophilicity when these changes outweigh the benefit of conformational restriction.",
+    "confidence": 2
+  },
+  {
+    "id": "R201",
+    "edit_op": "transform: SH → *C(=O)CCCCCCCCCCCCC",
+    "smarts_trigger": [
+      "SH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing SH with the long-chain acyl group *C(=O)CCCCCCCCCCCCC introduces one ketone acceptor but adds a large hydrophobic chain with many rotatable bonds. The resulting increases in AlogP, molecular weight, and flexibility decrease QED despite removal of the thiol functionality.",
+    "confidence": 1
+  },
+  {
+    "id": "R203",
+    "edit_op": "transform: NO2 → *NC(=N)N",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing NO2 with the guanidino group *NC(=N)N removes a nitro alert and introduces H-bond donors and a resonance-stabilized basic center that is commonly protonated at physiological pH. The QED increase is context-dependent, occurring when nitro-alert removal and improved lipophilicity balance outweigh the guanidino group's high polarity and donor count.",
+    "confidence": 2
+  },
+  {
+    "id": "R204",
+    "edit_op": "transform: SH → *CCCO",
+    "smarts_trigger": [
+      "SH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing SH with the 3-hydroxypropyl group *CCCO removes the thiol functionality and introduces a terminal alcohol with stronger hydrogen bonding to water while adding a three-carbon linker. The QED increase is context-dependent, reflecting thiol-alert removal and improved polarity balance when the added flexibility and mass remain acceptable.",
+    "confidence": 2
+  },
+  {
+    "id": "R207",
+    "edit_op": "transform: OOH → *CC(=O)[O-]",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with the carboxylate-containing group *CC(=O)[O-] removes the peroxide linkage and introduces a resonance-stabilized anion with strong H-bond acceptance and increased hydration. The QED increase is context-dependent, reflecting peroxide-alert removal and improved polarity balance despite the permanent negative charge in the specified product.",
+    "confidence": 2
+  },
+  {
+    "id": "R211",
+    "edit_op": "transform: OOH → *CS(C)(=O)=O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with the methylsulfonylmethyl group *CS(C)(=O)=O removes the peroxide linkage and introduces a chemically stable sulfone with two H-bond acceptor oxygens and no H-bond donor. The QED increase is context-dependent, reflecting peroxide-alert removal and a more favorable polarity balance despite the added molecular weight.",
+    "confidence": 2
+  },
+  {
+    "id": "R214",
+    "edit_op": "transform: OOH → *C[C@@H](O)CO",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with the *C[C@@H](O)CO diol removes the reactive peroxide linkage while retaining two oxygen atoms as alcohol H-bond donors and acceptors. The context-dependent QED increase reflects removal of the peroxide structural alert despite increased molecular size and flexibility.",
+    "confidence": 2
+  },
+  {
+    "id": "R215",
+    "edit_op": "transform: SH → *CCP(=O)(O)O",
+    "smarts_trigger": [
+      "SH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing SH with the *CCP(=O)(O)O phosphonic acid introduces three oxygen atoms, acidic P–OH groups, and additional rotatable bonds. The increased TPSA, H-bonding burden, and molecular weight support decreased QED, with the overall effect being context-dependent.",
+    "confidence": 2
+  },
+  {
+    "id": "R220",
+    "edit_op": "transform: NHNH2 → *NC(N)=[NH2+]",
+    "smarts_trigger": [
+      "NHNH2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing NHNH2 with the *NC(N)=[NH2+] guanidinium group removes the hydrazine N–N linkage and introduces a resonance-stabilized, strongly basic cation with multiple H-bond donors. The context-dependent QED increase reflects removal of the hydrazine structural alert when that benefit outweighs the increased polarity and donor burden.",
+    "confidence": 3
+  },
+  {
+    "id": "R221",
+    "edit_op": "transform: NO2 → NMe2",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing NO2 with NMe2 removes a nitro structural alert, lowers TPSA, and introduces a tertiary amine without adding an H-bond donor. For an aryl-bound substituent, NMe2 also replaces strong electron withdrawal with resonance donation; the context-dependent QED increase reflects alert removal and a more favorable polarity balance.",
+    "confidence": 4
+  },
+  {
+    "id": "R225",
+    "edit_op": "transform: COOCH3 → *C(=O)CCC[C@H](N)C(=O)O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with *C(=O)CCC[C@H](N)C(=O)O introduces a ketone-linked amino acid containing a primary amine and carboxylic acid. Increased TPSA, H-bond-donor count, molecular weight, and linker flexibility support decreased QED.",
+    "confidence": 2
+  },
+  {
+    "id": "R232",
+    "edit_op": "transform: COOCH3 → *CCCC[C@H](N)C(=O)O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with *CCCC[C@H](N)C(=O)O introduces an amino acid bearing a primary amine and carboxylic acid on a flexible alkyl chain. Increased TPSA, H-bond-donor count, molecular weight, and rotatable-bond count support a context-dependent decrease in QED.",
+    "confidence": 2
+  },
+  {
+    "id": "R237",
+    "edit_op": "transform: OOH → *[C@H]1CC[C@H](O)CC1",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with the hydroxycyclohexyl ring *[C@H]1CC[C@H](O)CC1 eliminates the peroxide linkage while retaining an alcohol HBD/HBA and adding conformationally constrained hydrophobic volume. The QED increase is context-dependent, reflecting peroxide-alert removal and a better polarity–lipophilicity balance despite increased molecular weight.",
+    "confidence": 1
+  },
+  {
+    "id": "R239",
+    "edit_op": "transform: NO2 → *NC(N)=[NH2+]",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NO2 with the guanidinium group *NC(N)=[NH2+] introduces a strongly basic, positively charged group with multiple H-bond donors and substantial polar surface area. The QED decrease is context-dependent, occurring when the increased HBD burden and altered polarity outweigh removal of the NO2 structural alert.",
+    "confidence": 2
+  },
+  {
+    "id": "R241",
+    "edit_op": "transform: SH → *[C@@H](CCC(=O)O)C(=O)O",
+    "smarts_trigger": [
+      "SH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing SH with the dicarboxylic-acid side chain *[C@@H](CCC(=O)O)C(=O)O introduces two acidic carboxyl groups and increases TPSA, molecular weight, and conformational flexibility. The QED decrease is context-dependent, occurring when these descriptor penalties outweigh removal of the thiol group.",
+    "confidence": 1
+  },
+  {
+    "id": "R245",
+    "edit_op": "transform: OOH → *[C@@H](C)O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with the secondary-alcohol group *[C@@H](C)O removes the peroxide linkage and reduces the oxygen count while retaining an alcohol HBD/HBA. The QED increase is context-dependent, reflecting peroxide-alert removal and reduced TPSA together with added hydrophobic carbon.",
+    "confidence": 2
+  },
+  {
+    "id": "R246",
+    "edit_op": "transform: OOH → *C(=O)CC",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with the propanoyl group *C(=O)CC removes the peroxide linkage and HBD while retaining a carbonyl HBA and adding an ethyl hydrophobic segment. The QED increase is context-dependent, reflecting peroxide-alert removal and lower polar surface area when these changes improve the parent's descriptor balance.",
+    "confidence": 2
+  },
+  {
+    "id": "R250",
+    "edit_op": "transform: OOH → *[C@H](O)CO",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with the vicinal-diol group *[C@H](O)CO removes the peroxide linkage while retaining two oxygens as alcohol groups and increasing HBD capacity. The QED increase is context-dependent, occurring when peroxide-alert removal outweighs the additional HBD and flexibility penalties.",
+    "confidence": 2
+  },
+  {
+    "id": "R251",
+    "edit_op": "transform: OOH → *[C@H](C)O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with the secondary-alcohol group *[C@H](C)O removes the peroxide linkage and reduces the oxygen count while retaining an alcohol HBD/HBA. The QED increase is context-dependent, reflecting peroxide-alert removal and reduced TPSA together with added hydrophobic carbon.",
+    "confidence": 2
+  },
+  {
+    "id": "R252",
+    "edit_op": "transform: COOCH3 → *C[C@H](N)C(=O)O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with the amino-acid side chain *C[C@H](N)C(=O)O introduces an acidic carboxyl group and a basic amino group, increasing TPSA and HBD capacity relative to the methyl ester. The QED decrease is context-dependent, occurring when the greater polarity, HBD count, and molecular weight worsen the parent's descriptor balance.",
+    "confidence": 2
+  },
+  {
+    "id": "R254",
+    "edit_op": "transform: NHNH2 → *CC#N",
+    "smarts_trigger": [
+      "NHNH2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing NHNH2 with the cyanomethyl group *CC#N removes hydrazine-associated structural alerts and H-bond donors while retaining a nitrile H-bond acceptor. The reduced alert burden and lower donor count support increased QED when the parent is excessively polar; the net effect is context-dependent.",
+    "confidence": 3
+  },
+  {
+    "id": "R255",
+    "edit_op": "transform: COOCH3 → C(=O)O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with the carboxylic acid C(=O)O adds an H-bond donor, increases TPSA, and introduces an acidic site that is predominantly ionized near physiological pH. The QED decrease is context-dependent and follows when the increased polarity and lower neutral-form AlogP move the molecule away from the preferred property balance.",
+    "confidence": 5
+  },
+  {
+    "id": "R256",
+    "edit_op": "transform: COOCH3 → *CC(=O)NO",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with the hydroxamate-containing group *CC(=O)NO introduces N–OH and amide NH H-bond donors and raises TPSA relative to the methyl ester. This increased polarity and donor count support decreased QED when they exceed the preferred property range; the effect is context-dependent.",
+    "confidence": 4
+  },
+  {
+    "id": "R257",
+    "edit_op": "transform: SH → *[C@H](CCC(=O)O)C(=O)O",
+    "smarts_trigger": [
+      "SH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing SH with the dicarboxylic-acid side chain *[C@H](CCC(=O)O)C(=O)O adds two acidic groups, substantially increasing TPSA, H-bonding capacity, molecular weight, and conformational flexibility. These property increases support decreased QED despite removal of the thiol; the effect is context-dependent.",
+    "confidence": 2
+  },
+  {
+    "id": "R260",
+    "edit_op": "transform: SH → *C(=O)CCCCCCCCC",
+    "smarts_trigger": [
+      "SH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing SH with the long-chain acyl group *C(=O)CCCCCCCCC introduces a carbonyl H-bond acceptor but adds a large hydrophobic alkyl segment, increasing AlogP, molecular weight, and rotatable-bond count. These increases support decreased QED despite thiol removal; the effect is context-dependent.",
+    "confidence": 2
+  },
+  {
+    "id": "R261",
+    "edit_op": "transform: COOCH3 → *N1C(=O)c2ccccc2C1=O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with the phthalimide group *N1C(=O)c2ccccc2C1=O adds a fused aromatic imide system, increasing molecular weight, aromatic-ring count, and steric bulk while retaining carbonyl H-bond acceptors. This added size and aromatic burden support decreased QED when they outweigh the benefit of greater rigidity; the effect is context-dependent.",
+    "confidence": 3
+  },
+  {
+    "id": "R268",
+    "edit_op": "transform: SH → *CCO",
+    "smarts_trigger": [
+      "SH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing SH with the hydroxyethyl group *CCO removes the thiol functionality and introduces an alcohol that forms stronger hydrogen bonds with water, increasing TPSA and retaining H-bond donation. Thiol-alert removal and the added oxygen-based polarity support increased QED when they outweigh the extra size and flexibility; the effect is context-dependent.",
+    "confidence": 3
+  },
+  {
+    "id": "R272",
+    "edit_op": "transform: SH → *C(=O)CCCCCCCCCCCCCCCCC",
+    "smarts_trigger": [
+      "SH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing SH with the long-chain acyl group *C(=O)CCCCCCCCCCCCCCCCC removes the thiol but introduces a very large hydrophobic chain and numerous rotatable bonds alongside one carbonyl H-bond acceptor. The substantial increases in AlogP, molecular weight, and flexibility support decreased QED despite thiol removal.",
+    "confidence": 1
+  },
+  {
+    "id": "R273",
+    "edit_op": "transform: SH → OMe",
+    "smarts_trigger": [
+      "SH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing SH with OMe removes the thiol functionality and H-bond donor while introducing a smaller, less polarizable oxygen H-bond acceptor within the methoxy group. Reduced thiol-alert burden and a lower donor count support increased QED when the added methyl group preserves a favorable AlogP balance; the effect is context-dependent.",
+    "confidence": 4
+  },
+  {
+    "id": "R276",
+    "edit_op": "transform: COOCH3 → *C[C@@H](N)C(=O)O",
+    "smarts_trigger": [
+      "COOCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOCH3 with the amino-acid fragment *C[C@@H](N)C(=O)O introduces a primary amine and carboxylic acid, increasing TPSA and H-bond donation while enabling zwitterionic speciation. The QED decrease is context-dependent and reflects excessive polarity and additional molecular weight relative to the starting ester.",
+    "confidence": 2
+  },
+  {
+    "id": "R277",
+    "edit_op": "transform: SH → *C(=O)[O-]",
+    "smarts_trigger": [
+      "SH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing SH with carboxylate (*C(=O)[O-]) removes the thiol functionality and introduces a resonance-stabilized anion with greater polar surface area and strong hydrogen-bond acceptance. The QED increase is context-dependent, arising when removal of the thiol alert and correction of excessive lipophilicity outweigh the added polarity.",
+    "confidence": 2
+  },
+  {
+    "id": "R278",
+    "edit_op": "transform: SH → *CCS(=O)(=O)O",
+    "smarts_trigger": [
+      "SH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing SH with the sulfonic-acid-containing fragment *CCS(=O)(=O)O adds multiple polar oxygens and a strongly acidic group that is predominantly ionized near physiological pH. The increased TPSA, molecular weight, and linker flexibility support decreased QED when they move the scaffold beyond a balanced polarity range.",
+    "confidence": 2
+  },
+  {
+    "id": "R282",
+    "edit_op": "transform: NO2 → *N1CCCCCC1",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing NO2 with azepan-1-yl (*N1CCCCCC1) removes the nitro group and introduces a nitrogen H-bond acceptor together with a larger, more lipophilic saturated ring. The QED increase is context-dependent and occurs when nitro-alert removal and reduced TPSA outweigh the added molecular weight and nonpolar surface.",
+    "confidence": 2
+  },
+  {
+    "id": "R283",
+    "edit_op": "transform: SH → *C(=O)C=C",
+    "smarts_trigger": [
+      "SH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing SH with the vinyl ketone *C(=O)C=C introduces a conjugated carbonyl H-bond acceptor and an electrophilic Michael-acceptor motif. The resulting reactive structural-alert burden supports decreased QED despite removal of the thiol functionality.",
+    "confidence": 2
+  },
+  {
+    "id": "R287",
+    "edit_op": "transform: OOH → *C(=O)C1=C(O)CCCC1=O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with *C(=O)C1=C(O)CCCC1=O removes the peroxide bond and introduces a cyclic enol-diketone-containing fragment with carbonyl H-bond acceptors and an enolic OH donor. The QED increase is context-dependent and occurs when peroxide-alert removal and a more balanced lipophilicity profile outweigh the added molecular weight, polarity, and any new alerts.",
+    "confidence": 1
+  },
+  {
+    "id": "R291",
+    "edit_op": "transform: OOH → *C(=O)CCCCCCCCCCCCC",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with the long-chain ketone *C(=O)CCCCCCCCCCCCC removes the peroxide but introduces a large hydrophobic alkyl chain with many rotatable bonds and only one carbonyl H-bond acceptor. The substantial increases in AlogP, molecular weight, and flexibility support decreased QED despite peroxide-alert removal.",
+    "confidence": 1
+  },
+  {
+    "id": "R295",
+    "edit_op": "transform: NO2 → *CCCCN",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing NO2 with the 4-aminobutyl group *CCCCN removes a nitro structural alert and introduces a basic terminal amine with H-bond donor and acceptor capacity, while adding four carbons and several rotatable bonds. The QED increase is context-dependent, occurring when alert removal and a more favorable polarity/lipophilicity balance outweigh the added size and flexibility.",
+    "confidence": 2
+  },
+  {
+    "id": "R298",
+    "edit_op": "transform: SH → *C[C@H](O)CO",
+    "smarts_trigger": [
+      "SH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing SH with the 2,3-dihydroxypropyl group *C[C@H](O)CO removes the thiol and introduces two alcohol groups, increasing HBD/HBA counts and TPSA while adding carbon-chain flexibility. The QED increase is context-dependent, reflecting improved polarity balance in a lipophilic parent when these benefits outweigh the added size and rotatable bonds.",
+    "confidence": 2
+  },
+  {
+    "id": "R299",
+    "edit_op": "transform: COOH → *C(=O)NN",
+    "smarts_trigger": [
+      "COOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOH with the acyl hydrazide group *C(=O)NN removes carboxylic-acid ionization but adds nitrogen-rich H-bonding functionality and a hydrazine-related structural-alert liability. The QED decrease is context-dependent and reflects the alert penalty and increased HBD/TPSA burden when the parent already has sufficient polarity.",
+    "confidence": 3
+  },
+  {
+    "id": "R300",
+    "edit_op": "transform: COOH → *[C@@H]1SC[C@@H]2NC(=O)N[C@@H]21",
+    "smarts_trigger": [
+      "COOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing COOH with the fused sulfur-containing cyclic urea group *[C@@H]1SC[C@@H]2NC(=O)N[C@@H]21 removes carboxylic-acid ionization while adding substantial molecular weight, ring bulk, and two urea NH donors. The QED decrease is context-dependent, reflecting excessive size and H-bond-donor burden despite the conformational rigidity of the bicyclic product.",
+    "confidence": 1
+  }
+]

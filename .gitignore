@@ -1,0 +1,10 @@
+# 密钥文件（仅提交 runtime.env.example 模板）
+runtime.env
+
+# Python 缓存与日志
+__pycache__/
+*.pyc
+*.log
+
+# 模型检查点（大文件，服务器持有）
+*.pt

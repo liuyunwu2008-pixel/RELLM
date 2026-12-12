@@ -1,0 +1,2914 @@
+{
+ "101_loose": {
+  "n_molecules": 200,
+  "n_accepted": 195,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 3.49,
+    "median": 3.563,
+    "n": 195
+   },
+   "qed": {
+    "mean": 0.748,
+    "median": 0.782,
+    "n": 195
+   },
+   "pains": {
+    "rate": 1.0,
+    "n": 195
+   },
+   "brenk": {
+    "rate": 34.9,
+    "n": 195
+   },
+   "mw": {
+    "mean": 319.007,
+    "median": 319.4,
+    "n": 195
+   },
+   "logp": {
+    "mean": 1.323,
+    "median": 1.37,
+    "n": 195
+   },
+   "tpsa": {
+    "mean": 75.104,
+    "median": 73.6,
+    "n": 195
+   },
+   "lipinski_violations": {
+    "mean": 0.01,
+    "median": 0.0,
+    "n": 195
+   },
+   "n_rings": {
+    "mean": 2.708,
+    "median": 3.0,
+    "n": 195
+   },
+   "n_rotb": {
+    "mean": 4.728,
+    "median": 5.0,
+    "n": 195
+   }
+  }
+ },
+ "101_strict": {
+  "n_molecules": 200,
+  "n_accepted": 191,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 3.507,
+    "median": 3.567,
+    "n": 191
+   },
+   "qed": {
+    "mean": 0.739,
+    "median": 0.774,
+    "n": 191
+   },
+   "pains": {
+    "rate": 0.5,
+    "n": 191
+   },
+   "brenk": {
+    "rate": 35.1,
+    "n": 191
+   },
+   "mw": {
+    "mean": 319.642,
+    "median": 320.3,
+    "n": 191
+   },
+   "logp": {
+    "mean": 1.215,
+    "median": 1.34,
+    "n": 191
+   },
+   "tpsa": {
+    "mean": 77.485,
+    "median": 75.7,
+    "n": 191
+   },
+   "lipinski_violations": {
+    "mean": 0.016,
+    "median": 0.0,
+    "n": 191
+   },
+   "n_rings": {
+    "mean": 2.696,
+    "median": 3.0,
+    "n": 191
+   },
+   "n_rotb": {
+    "mean": 4.775,
+    "median": 5.0,
+    "n": 191
+   }
+  }
+ },
+ "102_loose": {
+  "n_molecules": 200,
+  "n_accepted": 199,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 3.001,
+    "median": 2.787,
+    "n": 199
+   },
+   "qed": {
+    "mean": 0.638,
+    "median": 0.655,
+    "n": 199
+   },
+   "pains": {
+    "rate": 1.5,
+    "n": 199
+   },
+   "brenk": {
+    "rate": 26.6,
+    "n": 199
+   },
+   "mw": {
+    "mean": 389.874,
+    "median": 386.5,
+    "n": 199
+   },
+   "logp": {
+    "mean": 3.942,
+    "median": 4.16,
+    "n": 199
+   },
+   "tpsa": {
+    "mean": 65.514,
+    "median": 63.2,
+    "n": 199
+   },
+   "lipinski_violations": {
+    "mean": 0.246,
+    "median": 0.0,
+    "n": 199
+   },
+   "n_rings": {
+    "mean": 3.704,
+    "median": 4.0,
+    "n": 199
+   },
+   "n_rotb": {
+    "mean": 4.849,
+    "median": 5.0,
+    "n": 199
+   }
+  }
+ },
+ "102_strict": {
+  "n_molecules": 200,
+  "n_accepted": 198,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 3.006,
+    "median": 2.788,
+    "n": 198
+   },
+   "qed": {
+    "mean": 0.635,
+    "median": 0.652,
+    "n": 198
+   },
+   "pains": {
+    "rate": 1.5,
+    "n": 198
+   },
+   "brenk": {
+    "rate": 27.8,
+    "n": 198
+   },
+   "mw": {
+    "mean": 390.807,
+    "median": 387.6,
+    "n": 198
+   },
+   "logp": {
+    "mean": 3.955,
+    "median": 4.18,
+    "n": 198
+   },
+   "tpsa": {
+    "mean": 65.527,
+    "median": 63.45,
+    "n": 198
+   },
+   "lipinski_violations": {
+    "mean": 0.247,
+    "median": 0.0,
+    "n": 198
+   },
+   "n_rings": {
+    "mean": 3.702,
+    "median": 4.0,
+    "n": 198
+   },
+   "n_rotb": {
+    "mean": 4.894,
+    "median": 5.0,
+    "n": 198
+   }
+  }
+ },
+ "103_loose": {
+  "n_molecules": 200,
+  "n_accepted": 157,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 2.591,
+    "median": 2.525,
+    "n": 157
+   },
+   "qed": {
+    "mean": 0.805,
+    "median": 0.834,
+    "n": 157
+   },
+   "pains": {
+    "rate": 3.2,
+    "n": 157
+   },
+   "brenk": {
+    "rate": 19.7,
+    "n": 157
+   },
+   "mw": {
+    "mean": 321.301,
+    "median": 318.4,
+    "n": 157
+   },
+   "logp": {
+    "mean": 2.68,
+    "median": 2.8,
+    "n": 157
+   },
+   "tpsa": {
+    "mean": 67.315,
+    "median": 64.1,
+    "n": 157
+   },
+   "lipinski_violations": {
+    "mean": 0.006,
+    "median": 0.0,
+    "n": 157
+   },
+   "n_rings": {
+    "mean": 2.682,
+    "median": 3.0,
+    "n": 157
+   },
+   "n_rotb": {
+    "mean": 4.357,
+    "median": 4.0,
+    "n": 157
+   }
+  }
+ },
+ "103_strict": {
+  "n_molecules": 200,
+  "n_accepted": 77,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 2.587,
+    "median": 2.468,
+    "n": 77
+   },
+   "qed": {
+    "mean": 0.859,
+    "median": 0.882,
+    "n": 77
+   },
+   "pains": {
+    "rate": 3.9,
+    "n": 77
+   },
+   "brenk": {
+    "rate": 13.0,
+    "n": 77
+   },
+   "mw": {
+    "mean": 305.882,
+    "median": 310.3,
+    "n": 77
+   },
+   "logp": {
+    "mean": 2.532,
+    "median": 2.55,
+    "n": 77
+   },
+   "tpsa": {
+    "mean": 67.19,
+    "median": 64.1,
+    "n": 77
+   },
+   "lipinski_violations": {
+    "mean": 0.0,
+    "median": 0.0,
+    "n": 77
+   },
+   "n_rings": {
+    "mean": 2.584,
+    "median": 3.0,
+    "n": 77
+   },
+   "n_rotb": {
+    "mean": 4.208,
+    "median": 4.0,
+    "n": 77
+   }
+  }
+ },
+ "104_loose": {
+  "n_molecules": 200,
+  "n_accepted": 199,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.438,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 2.981,
+    "median": 2.794,
+    "n": 199
+   },
+   "qed": {
+    "mean": 0.505,
+    "median": 0.55,
+    "n": 199
+   },
+   "pains": {
+    "rate": 5.5,
+    "n": 199
+   },
+   "brenk": {
+    "rate": 61.8,
+    "n": 199
+   },
+   "mw": {
+    "mean": 444.44,
+    "median": 404.6,
+    "n": 199
+   },
+   "logp": {
+    "mean": 3.597,
+    "median": 3.9,
+    "n": 199
+   },
+   "tpsa": {
+    "mean": 91.731,
+    "median": 66.7,
+    "n": 199
+   },
+   "lipinski_violations": {
+    "mean": 0.568,
+    "median": 0.0,
+    "n": 199
+   },
+   "n_rings": {
+    "mean": 2.98,
+    "median": 3.0,
+    "n": 199
+   },
+   "n_rotb": {
+    "mean": 6.874,
+    "median": 5.0,
+    "n": 199
+   }
+  }
+ },
+ "104_strict": {
+  "n_molecules": 200,
+  "n_accepted": 199,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.438,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 3.048,
+    "median": 2.865,
+    "n": 199
+   },
+   "qed": {
+    "mean": 0.468,
+    "median": 0.505,
+    "n": 199
+   },
+   "pains": {
+    "rate": 5.5,
+    "n": 199
+   },
+   "brenk": {
+    "rate": 65.3,
+    "n": 199
+   },
+   "mw": {
+    "mean": 451.417,
+    "median": 411.3,
+    "n": 199
+   },
+   "logp": {
+    "mean": 3.597,
+    "median": 3.92,
+    "n": 199
+   },
+   "tpsa": {
+    "mean": 95.276,
+    "median": 72.7,
+    "n": 199
+   },
+   "lipinski_violations": {
+    "mean": 0.583,
+    "median": 0.0,
+    "n": 199
+   },
+   "n_rings": {
+    "mean": 3.025,
+    "median": 3.0,
+    "n": 199
+   },
+   "n_rotb": {
+    "mean": 7.02,
+    "median": 6.0,
+    "n": 199
+   }
+  }
+ },
+ "105_loose": {
+  "n_molecules": 200,
+  "n_accepted": 187,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 2.422,
+    "median": 2.371,
+    "n": 187
+   },
+   "qed": {
+    "mean": 0.73,
+    "median": 0.753,
+    "n": 187
+   },
+   "pains": {
+    "rate": 3.2,
+    "n": 187
+   },
+   "brenk": {
+    "rate": 24.6,
+    "n": 187
+   },
+   "mw": {
+    "mean": 298.802,
+    "median": 300.4,
+    "n": 187
+   },
+   "logp": {
+    "mean": 3.067,
+    "median": 2.99,
+    "n": 187
+   },
+   "tpsa": {
+    "mean": 47.046,
+    "median": 47.3,
+    "n": 187
+   },
+   "lipinski_violations": {
+    "mean": 0.086,
+    "median": 0.0,
+    "n": 187
+   },
+   "n_rings": {
+    "mean": 2.267,
+    "median": 2.0,
+    "n": 187
+   },
+   "n_rotb": {
+    "mean": 4.225,
+    "median": 4.0,
+    "n": 187
+   }
+  }
+ },
+ "105_strict": {
+  "n_molecules": 200,
+  "n_accepted": 160,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 2.411,
+    "median": 2.374,
+    "n": 160
+   },
+   "qed": {
+    "mean": 0.728,
+    "median": 0.762,
+    "n": 160
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 160
+   },
+   "brenk": {
+    "rate": 25.0,
+    "n": 160
+   },
+   "mw": {
+    "mean": 284.992,
+    "median": 283.85,
+    "n": 160
+   },
+   "logp": {
+    "mean": 3.017,
+    "median": 2.925,
+    "n": 160
+   },
+   "tpsa": {
+    "mean": 41.782,
+    "median": 40.6,
+    "n": 160
+   },
+   "lipinski_violations": {
+    "mean": 0.087,
+    "median": 0.0,
+    "n": 160
+   },
+   "n_rings": {
+    "mean": 2.188,
+    "median": 2.0,
+    "n": 160
+   },
+   "n_rotb": {
+    "mean": 4.1,
+    "median": 4.0,
+    "n": 160
+   }
+  }
+ },
+ "106_loose": {
+  "n_molecules": 200,
+  "n_accepted": 200,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 2.761,
+    "median": 2.62,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.672,
+    "median": 0.703,
+    "n": 200
+   },
+   "pains": {
+    "rate": 4.0,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 38.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 374.705,
+    "median": 358.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.201,
+    "median": 2.28,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 99.8,
+    "median": 91.3,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.12,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.68,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 5.695,
+    "median": 5.0,
+    "n": 200
+   }
+  }
+ },
+ "106_strict": {
+  "n_molecules": 200,
+  "n_accepted": 200,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 2.757,
+    "median": 2.62,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.677,
+    "median": 0.705,
+    "n": 200
+   },
+   "pains": {
+    "rate": 4.0,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 37.0,
+    "n": 200
+   },
+   "mw": {
+    "mean": 373.948,
+    "median": 357.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.165,
+    "median": 2.275,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 100.182,
+    "median": 91.3,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.11,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.685,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 5.645,
+    "median": 5.0,
+    "n": 200
+   }
+  }
+ },
+ "107_loose": {
+  "n_molecules": 200,
+  "n_accepted": 200,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 2.774,
+    "median": 2.725,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.739,
+    "median": 0.77,
+    "n": 200
+   },
+   "pains": {
+    "rate": 1.0,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 36.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 340.262,
+    "median": 338.65,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.255,
+    "median": 2.375,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 79.711,
+    "median": 77.4,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.015,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.745,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.78,
+    "median": 5.0,
+    "n": 200
+   }
+  }
+ },
+ "107_strict": {
+  "n_molecules": 200,
+  "n_accepted": 200,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 3.006,
+    "median": 2.933,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.671,
+    "median": 0.703,
+    "n": 200
+   },
+   "pains": {
+    "rate": 1.0,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 37.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 360.083,
+    "median": 354.6,
+    "n": 200
+   },
+   "logp": {
+    "mean": 1.752,
+    "median": 1.805,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 96.89,
+    "median": 93.25,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.045,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.78,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 5.495,
+    "median": 6.0,
+    "n": 200
+   }
+  }
+ },
+ "108_loose": {
+  "n_molecules": 200,
+  "n_accepted": 199,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 3.184,
+    "median": 3.147,
+    "n": 199
+   },
+   "qed": {
+    "mean": 0.684,
+    "median": 0.706,
+    "n": 199
+   },
+   "pains": {
+    "rate": 2.0,
+    "n": 199
+   },
+   "brenk": {
+    "rate": 41.7,
+    "n": 199
+   },
+   "mw": {
+    "mean": 326.287,
+    "median": 326.4,
+    "n": 199
+   },
+   "logp": {
+    "mean": 1.188,
+    "median": 1.16,
+    "n": 199
+   },
+   "tpsa": {
+    "mean": 97.174,
+    "median": 96.0,
+    "n": 199
+   },
+   "lipinski_violations": {
+    "mean": 0.015,
+    "median": 0.0,
+    "n": 199
+   },
+   "n_rings": {
+    "mean": 2.688,
+    "median": 3.0,
+    "n": 199
+   },
+   "n_rotb": {
+    "mean": 5.116,
+    "median": 5.0,
+    "n": 199
+   }
+  }
+ },
+ "108_strict": {
+  "n_molecules": 200,
+  "n_accepted": 184,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 3.43,
+    "median": 3.405,
+    "n": 184
+   },
+   "qed": {
+    "mean": 0.572,
+    "median": 0.577,
+    "n": 184
+   },
+   "pains": {
+    "rate": 2.7,
+    "n": 184
+   },
+   "brenk": {
+    "rate": 63.6,
+    "n": 184
+   },
+   "mw": {
+    "mean": 338.441,
+    "median": 336.85,
+    "n": 184
+   },
+   "logp": {
+    "mean": 0.722,
+    "median": 0.67,
+    "n": 184
+   },
+   "tpsa": {
+    "mean": 113.867,
+    "median": 112.0,
+    "n": 184
+   },
+   "lipinski_violations": {
+    "mean": 0.049,
+    "median": 0.0,
+    "n": 184
+   },
+   "n_rings": {
+    "mean": 2.679,
+    "median": 3.0,
+    "n": 184
+   },
+   "n_rotb": {
+    "mean": 5.701,
+    "median": 6.0,
+    "n": 184
+   }
+  }
+ },
+ "201_loose": {
+  "n_molecules": 200,
+  "n_accepted": 199,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 3.174,
+    "median": 3.065,
+    "n": 199
+   },
+   "qed": {
+    "mean": 0.665,
+    "median": 0.724,
+    "n": 199
+   },
+   "pains": {
+    "rate": 0.5,
+    "n": 199
+   },
+   "brenk": {
+    "rate": 39.2,
+    "n": 199
+   },
+   "mw": {
+    "mean": 374.226,
+    "median": 340.3,
+    "n": 199
+   },
+   "logp": {
+    "mean": 1.421,
+    "median": 1.66,
+    "n": 199
+   },
+   "tpsa": {
+    "mean": 103.559,
+    "median": 85.5,
+    "n": 199
+   },
+   "lipinski_violations": {
+    "mean": 0.231,
+    "median": 0.0,
+    "n": 199
+   },
+   "n_rings": {
+    "mean": 2.749,
+    "median": 3.0,
+    "n": 199
+   },
+   "n_rotb": {
+    "mean": 6.131,
+    "median": 5.0,
+    "n": 199
+   }
+  }
+ },
+ "201_strict": {
+  "n_molecules": 200,
+  "n_accepted": 199,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 3.436,
+    "median": 3.247,
+    "n": 199
+   },
+   "qed": {
+    "mean": 0.589,
+    "median": 0.655,
+    "n": 199
+   },
+   "pains": {
+    "rate": 2.0,
+    "n": 199
+   },
+   "brenk": {
+    "rate": 45.2,
+    "n": 199
+   },
+   "mw": {
+    "mean": 392.523,
+    "median": 352.4,
+    "n": 199
+   },
+   "logp": {
+    "mean": 0.855,
+    "median": 1.03,
+    "n": 199
+   },
+   "tpsa": {
+    "mean": 121.436,
+    "median": 99.6,
+    "n": 199
+   },
+   "lipinski_violations": {
+    "mean": 0.337,
+    "median": 0.0,
+    "n": 199
+   },
+   "n_rings": {
+    "mean": 2.673,
+    "median": 3.0,
+    "n": 199
+   },
+   "n_rotb": {
+    "mean": 6.905,
+    "median": 6.0,
+    "n": 199
+   }
+  }
+ },
+ "202_loose": {
+  "n_molecules": 200,
+  "n_accepted": 200,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 3.116,
+    "median": 2.859,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.519,
+    "median": 0.546,
+    "n": 200
+   },
+   "pains": {
+    "rate": 3.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 36.0,
+    "n": 200
+   },
+   "mw": {
+    "mean": 481.988,
+    "median": 420.9,
+    "n": 200
+   },
+   "logp": {
+    "mean": 3.752,
+    "median": 3.87,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 100.909,
+    "median": 83.7,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.48,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 3.7,
+    "median": 4.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 7.37,
+    "median": 6.5,
+    "n": 200
+   }
+  }
+ },
+ "202_strict": {
+  "n_molecules": 200,
+  "n_accepted": 199,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 3.307,
+    "median": 3.059,
+    "n": 199
+   },
+   "qed": {
+    "mean": 0.421,
+    "median": 0.444,
+    "n": 199
+   },
+   "pains": {
+    "rate": 4.0,
+    "n": 199
+   },
+   "brenk": {
+    "rate": 45.2,
+    "n": 199
+   },
+   "mw": {
+    "mean": 555.615,
+    "median": 458.5,
+    "n": 199
+   },
+   "logp": {
+    "mean": 3.924,
+    "median": 3.99,
+    "n": 199
+   },
+   "tpsa": {
+    "mean": 122.902,
+    "median": 97.1,
+    "n": 199
+   },
+   "lipinski_violations": {
+    "mean": 0.618,
+    "median": 0.0,
+    "n": 199
+   },
+   "n_rings": {
+    "mean": 3.739,
+    "median": 4.0,
+    "n": 199
+   },
+   "n_rotb": {
+    "mean": 8.518,
+    "median": 7.0,
+    "n": 199
+   }
+  }
+ },
+ "203_loose": {
+  "n_molecules": 200,
+  "n_accepted": 200,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 3.417,
+    "median": 3.375,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.613,
+    "median": 0.674,
+    "n": 200
+   },
+   "pains": {
+    "rate": 3.0,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 38.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 369.284,
+    "median": 333.35,
+    "n": 200
+   },
+   "logp": {
+    "mean": 0.62,
+    "median": 0.76,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 116.01,
+    "median": 96.6,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.29,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.595,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 6.255,
+    "median": 5.0,
+    "n": 200
+   }
+  }
+ },
+ "203_strict": {
+  "n_molecules": 200,
+  "n_accepted": 198,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 3.702,
+    "median": 3.735,
+    "n": 198
+   },
+   "qed": {
+    "mean": 0.487,
+    "median": 0.534,
+    "n": 198
+   },
+   "pains": {
+    "rate": 6.6,
+    "n": 198
+   },
+   "brenk": {
+    "rate": 50.5,
+    "n": 198
+   },
+   "mw": {
+    "mean": 396.573,
+    "median": 353.35,
+    "n": 198
+   },
+   "logp": {
+    "mean": 0.069,
+    "median": 0.195,
+    "n": 198
+   },
+   "tpsa": {
+    "mean": 134.276,
+    "median": 114.25,
+    "n": 198
+   },
+   "lipinski_violations": {
+    "mean": 0.434,
+    "median": 0.0,
+    "n": 198
+   },
+   "n_rings": {
+    "mean": 2.545,
+    "median": 2.0,
+    "n": 198
+   },
+   "n_rotb": {
+    "mean": 7.025,
+    "median": 5.0,
+    "n": 198
+   }
+  }
+ },
+ "204_loose": {
+  "n_molecules": 200,
+  "n_accepted": 199,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 3.137,
+    "median": 3.023,
+    "n": 199
+   },
+   "qed": {
+    "mean": 0.582,
+    "median": 0.633,
+    "n": 199
+   },
+   "pains": {
+    "rate": 4.0,
+    "n": 199
+   },
+   "brenk": {
+    "rate": 47.7,
+    "n": 199
+   },
+   "mw": {
+    "mean": 433.084,
+    "median": 388.5,
+    "n": 199
+   },
+   "logp": {
+    "mean": 3.56,
+    "median": 3.45,
+    "n": 199
+   },
+   "tpsa": {
+    "mean": 90.92,
+    "median": 78.4,
+    "n": 199
+   },
+   "lipinski_violations": {
+    "mean": 0.317,
+    "median": 0.0,
+    "n": 199
+   },
+   "n_rings": {
+    "mean": 3.176,
+    "median": 3.0,
+    "n": 199
+   },
+   "n_rotb": {
+    "mean": 6.739,
+    "median": 6.0,
+    "n": 199
+   }
+  }
+ },
+ "204_strict": {
+  "n_molecules": 200,
+  "n_accepted": 192,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 2.992,
+    "median": 2.755,
+    "n": 192
+   },
+   "qed": {
+    "mean": 0.515,
+    "median": 0.56,
+    "n": 192
+   },
+   "pains": {
+    "rate": 12.0,
+    "n": 192
+   },
+   "brenk": {
+    "rate": 42.7,
+    "n": 192
+   },
+   "mw": {
+    "mean": 477.296,
+    "median": 389.5,
+    "n": 192
+   },
+   "logp": {
+    "mean": 3.897,
+    "median": 3.82,
+    "n": 192
+   },
+   "tpsa": {
+    "mean": 105.944,
+    "median": 84.7,
+    "n": 192
+   },
+   "lipinski_violations": {
+    "mean": 0.432,
+    "median": 0.0,
+    "n": 192
+   },
+   "n_rings": {
+    "mean": 3.073,
+    "median": 3.0,
+    "n": 192
+   },
+   "n_rotb": {
+    "mean": 7.286,
+    "median": 6.0,
+    "n": 192
+   }
+  }
+ },
+ "205_loose": {
+  "n_molecules": 200,
+  "n_accepted": 61,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 2.812,
+    "median": 2.826,
+    "n": 61
+   },
+   "qed": {
+    "mean": 0.722,
+    "median": 0.73,
+    "n": 61
+   },
+   "pains": {
+    "rate": 1.6,
+    "n": 61
+   },
+   "brenk": {
+    "rate": 24.6,
+    "n": 61
+   },
+   "mw": {
+    "mean": 239.764,
+    "median": 235.3,
+    "n": 61
+   },
+   "logp": {
+    "mean": 1.575,
+    "median": 1.58,
+    "n": 61
+   },
+   "tpsa": {
+    "mean": 46.631,
+    "median": 46.6,
+    "n": 61
+   },
+   "lipinski_violations": {
+    "mean": 0.0,
+    "median": 0.0,
+    "n": 61
+   },
+   "n_rings": {
+    "mean": 1.689,
+    "median": 2.0,
+    "n": 61
+   },
+   "n_rotb": {
+    "mean": 3.41,
+    "median": 3.0,
+    "n": 61
+   }
+  }
+ },
+ "205_strict": {
+  "n_molecules": 200,
+  "n_accepted": 30,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 2.556,
+    "median": 2.5,
+    "n": 30
+   },
+   "qed": {
+    "mean": 0.681,
+    "median": 0.671,
+    "n": 30
+   },
+   "pains": {
+    "rate": 3.3,
+    "n": 30
+   },
+   "brenk": {
+    "rate": 30.0,
+    "n": 30
+   },
+   "mw": {
+    "mean": 205.133,
+    "median": 205.1,
+    "n": 30
+   },
+   "logp": {
+    "mean": 1.653,
+    "median": 1.655,
+    "n": 30
+   },
+   "tpsa": {
+    "mean": 35.18,
+    "median": 32.75,
+    "n": 30
+   },
+   "lipinski_violations": {
+    "mean": 0.0,
+    "median": 0.0,
+    "n": 30
+   },
+   "n_rings": {
+    "mean": 1.3,
+    "median": 1.0,
+    "n": 30
+   },
+   "n_rotb": {
+    "mean": 2.5,
+    "median": 3.0,
+    "n": 30
+   }
+  }
+ },
+ "206_loose": {
+  "n_molecules": 200,
+  "n_accepted": 199,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 3.531,
+    "median": 3.19,
+    "n": 199
+   },
+   "qed": {
+    "mean": 0.492,
+    "median": 0.584,
+    "n": 199
+   },
+   "pains": {
+    "rate": 3.0,
+    "n": 199
+   },
+   "brenk": {
+    "rate": 49.2,
+    "n": 199
+   },
+   "mw": {
+    "mean": 491.538,
+    "median": 389.4,
+    "n": 199
+   },
+   "logp": {
+    "mean": 0.694,
+    "median": 1.0,
+    "n": 199
+   },
+   "tpsa": {
+    "mean": 170.78,
+    "median": 115.4,
+    "n": 199
+   },
+   "lipinski_violations": {
+    "mean": 0.774,
+    "median": 0.0,
+    "n": 199
+   },
+   "n_rings": {
+    "mean": 2.658,
+    "median": 3.0,
+    "n": 199
+   },
+   "n_rotb": {
+    "mean": 9.92,
+    "median": 6.0,
+    "n": 199
+   }
+  }
+ },
+ "206_strict": {
+  "n_molecules": 200,
+  "n_accepted": 199,
+  "input": {
+   "sa": {
+    "mean": 2.441,
+    "median": 2.397,
+    "n": 200
+   },
+   "qed": {
+    "mean": 0.761,
+    "median": 0.784,
+    "n": 200
+   },
+   "pains": {
+    "rate": 2.5,
+    "n": 200
+   },
+   "brenk": {
+    "rate": 24.5,
+    "n": 200
+   },
+   "mw": {
+    "mean": 335.767,
+    "median": 336.4,
+    "n": 200
+   },
+   "logp": {
+    "mean": 2.973,
+    "median": 3.09,
+    "n": 200
+   },
+   "tpsa": {
+    "mean": 64.439,
+    "median": 63.8,
+    "n": 200
+   },
+   "lipinski_violations": {
+    "mean": 0.02,
+    "median": 0.0,
+    "n": 200
+   },
+   "n_rings": {
+    "mean": 2.735,
+    "median": 3.0,
+    "n": 200
+   },
+   "n_rotb": {
+    "mean": 4.635,
+    "median": 5.0,
+    "n": 200
+   }
+  },
+  "accepted": {
+   "sa": {
+    "mean": 3.73,
+    "median": 3.549,
+    "n": 199
+   },
+   "qed": {
+    "mean": 0.445,
+    "median": 0.503,
+    "n": 199
+   },
+   "pains": {
+    "rate": 5.0,
+    "n": 199
+   },
+   "brenk": {
+    "rate": 52.8,
+    "n": 199
+   },
+   "mw": {
+    "mean": 503.047,
+    "median": 391.4,
+    "n": 199
+   },
+   "logp": {
+    "mean": 0.237,
+    "median": 0.45,
+    "n": 199
+   },
+   "tpsa": {
+    "mean": 184.95,
+    "median": 130.5,
+    "n": 199
+   },
+   "lipinski_violations": {
+    "mean": 0.925,
+    "median": 0.0,
+    "n": 199
+   },
+   "n_rings": {
+    "mean": 2.618,
+    "median": 3.0,
+    "n": 199
+   },
+   "n_rotb": {
+    "mean": 10.302,
+    "median": 6.0,
+    "n": 199
+   }
+  }
+ }
+}

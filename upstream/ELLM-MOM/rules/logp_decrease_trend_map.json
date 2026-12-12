@@ -1,0 +1,16 @@
+{
+  "increases aromaticity": -1,
+  "decreases aromaticity": 1,
+  "increases conjugation": -1,
+  "decreases conjugation": 1,
+  "increases polarity": 1,
+  "decreases polarity": -1,
+  "adds hydrogen bond donor": 1,
+  "removes hydrogen bond donor": -1,
+  "adds hydrogen bond acceptor": 1,
+  "removes hydrogen bond acceptor": -1,
+  "increases steric bulk": -1,
+  "decreases steric bulk": 1,
+  "increases rigidity": -1,
+  "decreases rigidity": 1
+}

@@ -1,0 +1,30 @@
+{
+ "loose": {
+  "n": 200,
+  "n_ro_hit": 200,
+  "n_pipe": 61,
+  "n_fail": 139,
+  "fail_with_xr": 139,
+  "fail_with_satisfying_xr_A": 139,
+  "fail_with_satisfying_prequery_A": 0,
+  "fail_prequery_sat_but_scaffold_diff": 0,
+  "ro_rank_median": 4.0,
+  "ro_rank_max": 297,
+  "ro_sim_median": 0.375,
+  "xr_sim_median_vs_query": 0.3125
+ },
+ "strict": {
+  "n": 200,
+  "n_ro_hit": 200,
+  "n_pipe": 30,
+  "n_fail": 170,
+  "fail_with_xr": 170,
+  "fail_with_satisfying_xr_A": 170,
+  "fail_with_satisfying_prequery_A": 0,
+  "fail_prequery_sat_but_scaffold_diff": 0,
+  "ro_rank_median": 18.0,
+  "ro_rank_max": 4256,
+  "ro_sim_median": 0.336524500907441,
+  "xr_sim_median_vs_query": 0.27906976744186046
+ }
+}

@@ -1,0 +1,139 @@
++----------------------------------------------------------------------+
+| PART A. Base generation prompt (original framework;                  |
+| target_direction = "increase")                                       |
+|                                                                      |
+| Generate [batch_size] diverse molecular editing operations (edit_op) |
+| for property "qed". Output a JSON array of objects. Each object      |
+| must contain:                                                        |
+|                                                                      |
+| - "edit_op": the operation string, e.g. "+OMe@para" or               |
+|   "replace: phenyl -> pyridine".                                     |
+|                                                                      |
+| - "smarts_trigger": up to 3 RDKit-valid SMARTS for the EXACT         |
+|   scaffold/local motif BEING MODIFIED.                               |
+|                                                                      |
+| - "direction": "increase" or "decrease".                             |
+|                                                                      |
+| For EVERY operation, set the "direction" field to exactly            |
+| "increase" for property "qed". Only choose a different direction if  |
+| it is chemically impossible for this edit_op to have that trend.     |
+|                                                                      |
+| Allowed edit_op formats ONLY: 1) +Substituent@pos, 2) replace: X ->  |
+| Y (X, Y are named rings/scaffolds), 3) transform: W -> N (W, N are   |
+| functional-group formulas), 4) ring_fusion: RingName, 5)             |
+| ring_expansion, 6) ring_contraction, 7) chain_length:                |
+| (target=sidechain/backbone) +-nC (smarts_trigger must be []).        |
+| Position rules (ortho/meta/para require aromatic-ring SMARTS;        |
+| alpha/beta/... require non-aromatic ring SMARTS), trigger-operation  |
+| consistency rules (e.g. for "replace: X -> Y" the trigger must be    |
+| X; the substituent itself must not appear in the trigger), and       |
+| chemistry validity constraints (no overly general names such as      |
+| "amine"; no single-atom SMARTS; no meta/ortho/para on non-aromatic   |
+| rings; no alpha/beta on aromatic rings) follow the original          |
+| framework's specification.                                           |
+|                                                                      |
+| Example output (formatting reference only; the content does not      |
+| necessarily conform to chemical knowledge):                          |
+| [                                                                    |
+|  {"edit_op":"+Cl@ortho","smarts_trigger":["c1ccccc1"],"direction":   |
+|   "increase"},                                                       |
+|  {"edit_op":"+CF3@alpha","smarts_trigger":["C1CCCCC1"],"direction":  |
+|   "increase"},                                                       |
+|  {"edit_op":"replace: phenyl -> pyridine","smarts_trigger":          |
+|   ["c1ccccc1"],"direction":"increase"},                              |
+|  {"edit_op":"chain_length: (target=backbone) +C*2","smarts_trigger": |
+|   [],"direction":"decrease"},                                        |
+|  {"edit_op":"ring_fusion: c1ccccc1","smarts_trigger":["C1CCCCC1"],   |
+|   "direction":"decrease"},                                           |
+|  {"edit_op":"ring_expansion","smarts_trigger":["C1CCCCC1"],          |
+|   "direction":"decrease"}                                            |
+| ]                                                                    |
+|                                                                      |
+| Incorrect examples (never output forms like these):                  |
+|  {"edit_op":"replace: C -> N","smarts_trigger":["C"],...} -          |
+|   single-atom replacement structure not allowed;                     |
+|  {"edit_op":"+F@meta","smarts_trigger":["C1CCCCC1"],...} - meta on   |
+|   a non-aromatic ring;                                               |
+|  {"edit_op":"transform: ketone -> alcohol","smarts_trigger":         |
+|   ["C(=O)=O"],...} - trigger inconsistent with the operation;        |
+|  {"edit_op":"transform: amine -> amide","smarts_trigger":["N"],...}  |
+|   - "amine" is too general;                                          |
+|  {"edit_op":"ring_fusion: c1ccccc1","smarts_trigger":["N"],...} -    |
+|   trigger must be a full ring, not an atom.                          |
+| Each smarts_trigger must correspond exactly to the structure being   |
+| modified, and must be chemically meaningful.                         |
+|                                                                      |
+| De-duplication (appended when previously generated rules exist;      |
+| batches of 20 are generated iteratively):                            |
+| The following edit_ops are representative examples of previously     |
+| generated categories. Avoid generating any operations that are       |
+| semantically similar to these (same chemical transformation          |
+| pattern, same substitution type or same structural motif).           |
+| Representative edit_ops (avoid similar ones): [cluster-centroid      |
+| representatives of the previously generated rules, k =               |
+| len(existing_ops)/10 clusters over all-MiniLM-L6-v2 embeddings]      |
+|                                                                      |
+| Return ONLY a JSON array.                                            |
++----------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------+
+| PART B. QED-specific bottleneck guidance (appended after Part A;     |
+| bottleneck statistics measured on the failing set of task 103,       |
+| N = 100)                                                             |
+|                                                                      |
+| [CRITICAL QED-SPECIFIC GUIDANCE - READ BEFORE GENERATING]            |
+| These rules will be used to optimize molecules whose QED is limited  |
+| by the following bottlenecks:                                        |
+|  - PSA > 40: 87% of molecules (DOMINANT bottleneck; QED penalty is   |
+|    steep)                                                            |
+|  - HBA > 2.75: majority; HBD > 0.5: majority                         |
+|  - ROTB > 2: majority                                                |
+|  - AlogP > 3.5: only 35% (SECONDARY bottleneck)                      |
+|                                                                      |
+| Therefore, to genuinely INCREASE QED, each edit_op must move the     |
+| molecule toward:                                                     |
+|  1. LOWER PSA (highest priority): remove/replace polar surface       |
+|     contributors. Examples: sulfonamide -> amine, sulfone ->         |
+|     thioether, morpholine -> piperidine, ester -> ether, N-oxide ->  |
+|     tertiary amine, phosphate ester -> hydroxyl, nitro -> amino,     |
+|     carbamate -> amine, amide -> amine (when logP allows),           |
+|     pyridine N-oxide -> pyridine.                                    |
+|  2. LOWER HBA/HBD counts: N-H -> N-CH3, secondary amide ->           |
+|     tertiary amide, remove hydroxyl, thioamide -> thioether.         |
+|  3. LOWER ROTB: shorten side chains (chain_length -nC), cyclize      |
+|     flexible linkers, gem-dimethyl clamp of rotatable chains.        |
+|  4. LOWER AlogP (only when PSA/HBA/ROTB are not worsened): remove    |
+|     long alkyl chains, CF3 -> Cl, t-Bu -> Me, fused ring -> single   |
+|     ring.                                                            |
+|                                                                      |
+| HARD DIRECTION RULES - DO NOT VIOLATE:                               |
+|  - "piperidine -> morpholine", "phenyl -> pyridine", "naphthalene -> |
+|    quinoline" and similar polarity-ADDING transforms INCREASE        |
+|    HBA/PSA and therefore DECREASE QED for PSA-limited molecules.     |
+|    Do NOT output them as increase rules.                             |
+|  - Any edit_op that ADDS an oxygen/nitrogen atom increases HBA and   |
+|    usually PSA: it must be marked "decrease" unless it               |
+|    simultaneously removes a larger polar group.                      |
+|  - For every operation, set "direction" to exactly "increase" ONLY   |
+|    IF the net effect on QED is positive for molecules with the       |
+|    bottleneck profile above.                                         |
++----------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------+
+| You are a medicinal chemistry consistency checker. For each rule      |
+| below, the edit_op describes a structural modification and the        |
+| direction field claims it increases QED.                              |
+|                                                                      |
+| Consider the effect of the described modification on QED through      |
+| its components (PSA, HBA, HBD, ROTB, logP). If the modification       |
+| increases PSA or HBA while not reducing other penalty terms, the      |
+| claimed "increase" direction is inconsistent; mark consistent=false. |
+|                                                                      |
+| Return strictly a JSON array:                                         |
+| [{"id": "...", "consistent": true/false,                              |
+|   "fixed_direction": "increase"/"decrease"}]                          |
+|                                                                      |
+| Return JSON only.                                                    |
++----------------------------------------------------------------------+

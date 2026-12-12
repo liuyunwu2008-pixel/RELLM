@@ -1,0 +1,1473 @@
+{
+  "audit_date": "2026-11-29",
+  "rdkit_version": "2026.03.3",
+  "script_sha256": "371006a6542b4ceae74d10828ac35e93fd33fe5fe9002787d8470c9797995a99",
+  "scope": "Saved first-success endpoints only; no LLM calls, no authentication of historical execution or failed trajectories.",
+  "cells": {
+    "main/101_loose": {
+      "n": 200,
+      "success": 195,
+      "rate": 97.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_101_loose_s1.json",
+        "paper/figures/data/task_101_loose_s2.json",
+        "paper/figures/data/task_101_loose_s3.json",
+        "paper/figures/data/task_101_loose_s4.json"
+      ]
+    },
+    "main/101_strict": {
+      "n": 200,
+      "success": 191,
+      "rate": 95.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_101_strict_s1.json",
+        "paper/figures/data/task_101_strict_s2.json",
+        "paper/figures/data/task_101_strict_s3.json",
+        "paper/figures/data/task_101_strict_s4.json"
+      ]
+    },
+    "main/102_loose": {
+      "n": 200,
+      "success": 199,
+      "rate": 99.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_102_loose_s1.json",
+        "paper/figures/data/task_102_loose_s2.json",
+        "paper/figures/data/task_102_loose_s3.json",
+        "paper/figures/data/task_102_loose_s4.json"
+      ]
+    },
+    "main/102_strict": {
+      "n": 200,
+      "success": 198,
+      "rate": 99.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_102_strict_s1.json",
+        "paper/figures/data/task_102_strict_s2.json",
+        "paper/figures/data/task_102_strict_s3.json",
+        "paper/figures/data/task_102_strict_s4.json"
+      ]
+    },
+    "main/103_loose": {
+      "n": 200,
+      "success": 157,
+      "rate": 78.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_103_loose_s1.json",
+        "paper/figures/data/task_103_loose_s2.json",
+        "paper/figures/data/task_103_loose_s3.json",
+        "paper/figures/data/task_103_loose_s4.json"
+      ]
+    },
+    "main/103_strict": {
+      "n": 200,
+      "success": 77,
+      "rate": 38.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_103_strict_s1.json",
+        "paper/figures/data/task_103_strict_s2.json",
+        "paper/figures/data/task_103_strict_s3.json",
+        "paper/figures/data/task_103_strict_s4.json"
+      ]
+    },
+    "main/104_loose": {
+      "n": 200,
+      "success": 199,
+      "rate": 99.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_104_loose_s1.json",
+        "paper/figures/data/task_104_loose_s2.json",
+        "paper/figures/data/task_104_loose_s3.json",
+        "paper/figures/data/task_104_loose_s4.json"
+      ]
+    },
+    "main/104_strict": {
+      "n": 200,
+      "success": 199,
+      "rate": 99.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_104_strict_s1.json",
+        "paper/figures/data/task_104_strict_s2.json",
+        "paper/figures/data/task_104_strict_s3.json",
+        "paper/figures/data/task_104_strict_s4.json"
+      ]
+    },
+    "main/105_loose": {
+      "n": 200,
+      "success": 187,
+      "rate": 93.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_105_loose_s1.json",
+        "paper/figures/data/task_105_loose_s2.json",
+        "paper/figures/data/task_105_loose_s3.json",
+        "paper/figures/data/task_105_loose_s4.json"
+      ]
+    },
+    "main/105_strict": {
+      "n": 200,
+      "success": 160,
+      "rate": 80.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_105_strict_s1.json",
+        "paper/figures/data/task_105_strict_s2.json",
+        "paper/figures/data/task_105_strict_s3.json",
+        "paper/figures/data/task_105_strict_s4.json"
+      ]
+    },
+    "main/106_loose": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_106_loose_s1.json",
+        "paper/figures/data/task_106_loose_s2.json",
+        "paper/figures/data/task_106_loose_s3.json",
+        "paper/figures/data/task_106_loose_s4.json"
+      ]
+    },
+    "main/106_strict": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_106_strict_s1.json",
+        "paper/figures/data/task_106_strict_s2.json",
+        "paper/figures/data/task_106_strict_s3.json",
+        "paper/figures/data/task_106_strict_s4.json"
+      ]
+    },
+    "main/107_loose": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_107_loose_s1.json",
+        "paper/figures/data/task_107_loose_s2.json",
+        "paper/figures/data/task_107_loose_s3.json",
+        "paper/figures/data/task_107_loose_s4.json"
+      ]
+    },
+    "main/107_strict": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_107_strict_s1.json",
+        "paper/figures/data/task_107_strict_s2.json",
+        "paper/figures/data/task_107_strict_s3.json",
+        "paper/figures/data/task_107_strict_s4.json"
+      ]
+    },
+    "main/108_loose": {
+      "n": 200,
+      "success": 199,
+      "rate": 99.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_108_loose_s1.json",
+        "paper/figures/data/task_108_loose_s2.json",
+        "paper/figures/data/task_108_loose_s3.json",
+        "paper/figures/data/task_108_loose_s4.json"
+      ]
+    },
+    "main/108_strict": {
+      "n": 200,
+      "success": 184,
+      "rate": 92.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_108_strict_s1.json",
+        "paper/figures/data/task_108_strict_s2.json",
+        "paper/figures/data/task_108_strict_s3.json",
+        "paper/figures/data/task_108_strict_s4.json"
+      ]
+    },
+    "main/201_loose": {
+      "n": 200,
+      "success": 199,
+      "rate": 99.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_201_loose_s1.json",
+        "paper/figures/data/task_201_loose_s2.json",
+        "paper/figures/data/task_201_loose_s3.json",
+        "paper/figures/data/task_201_loose_s4.json"
+      ]
+    },
+    "main/201_strict": {
+      "n": 200,
+      "success": 199,
+      "rate": 99.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_201_strict_s1.json",
+        "paper/figures/data/task_201_strict_s2.json",
+        "paper/figures/data/task_201_strict_s3.json",
+        "paper/figures/data/task_201_strict_s4.json"
+      ]
+    },
+    "main/202_loose": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_202_loose_s1.json",
+        "paper/figures/data/task_202_loose_s2.json",
+        "paper/figures/data/task_202_loose_s3.json",
+        "paper/figures/data/task_202_loose_s4.json"
+      ]
+    },
+    "main/202_strict": {
+      "n": 200,
+      "success": 199,
+      "rate": 99.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_202_strict_s1.json",
+        "paper/figures/data/task_202_strict_s2.json",
+        "paper/figures/data/task_202_strict_s3.json",
+        "paper/figures/data/task_202_strict_s4.json"
+      ]
+    },
+    "main/203_loose": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_203_loose_s1.json",
+        "paper/figures/data/task_203_loose_s2.json",
+        "paper/figures/data/task_203_loose_s3.json",
+        "paper/figures/data/task_203_loose_s4.json"
+      ]
+    },
+    "main/203_strict": {
+      "n": 200,
+      "success": 198,
+      "rate": 99.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_203_strict_s1.json",
+        "paper/figures/data/task_203_strict_s2.json",
+        "paper/figures/data/task_203_strict_s3.json",
+        "paper/figures/data/task_203_strict_s4.json"
+      ]
+    },
+    "main/204_loose": {
+      "n": 200,
+      "success": 199,
+      "rate": 99.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_204_loose_s1.json",
+        "paper/figures/data/task_204_loose_s2.json",
+        "paper/figures/data/task_204_loose_s3.json",
+        "paper/figures/data/task_204_loose_s4.json"
+      ]
+    },
+    "main/204_strict": {
+      "n": 200,
+      "success": 192,
+      "rate": 96.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_204_strict_s1.json",
+        "paper/figures/data/task_204_strict_s2.json",
+        "paper/figures/data/task_204_strict_s3.json",
+        "paper/figures/data/task_204_strict_s4.json"
+      ]
+    },
+    "main/205_loose": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_205_D_rep1_loose_s1.json",
+        "paper/figures/data/task_205_D_rep1_loose_s2.json",
+        "paper/figures/data/task_205_D_rep1_loose_s3.json",
+        "paper/figures/data/task_205_D_rep1_loose_s4.json"
+      ]
+    },
+    "main/205_strict": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_205_D_rep1_strict_s1.json",
+        "paper/figures/data/task_205_D_rep1_strict_s2.json",
+        "paper/figures/data/task_205_D_rep1_strict_s3.json",
+        "paper/figures/data/task_205_D_rep1_strict_s4.json"
+      ]
+    },
+    "main/206_loose": {
+      "n": 200,
+      "success": 199,
+      "rate": 99.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_206_loose_s1.json",
+        "paper/figures/data/task_206_loose_s2.json",
+        "paper/figures/data/task_206_loose_s3.json",
+        "paper/figures/data/task_206_loose_s4.json"
+      ]
+    },
+    "main/206_strict": {
+      "n": 200,
+      "success": 199,
+      "rate": 99.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/figures/data/task_206_strict_s1.json",
+        "paper/figures/data/task_206_strict_s2.json",
+        "paper/figures/data/task_206_strict_s3.json",
+        "paper/figures/data/task_206_strict_s4.json"
+      ]
+    },
+    "rep2/202_loose/armA_rep2": {
+      "n": 200,
+      "success": 112,
+      "rate": 56.00000000000001,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_202_armA_rep2_loose_shard1.json",
+        "paper/v2/data/rep2_records/task_202_armA_rep2_loose_shard2.json",
+        "paper/v2/data/rep2_records/task_202_armA_rep2_loose_shard3.json",
+        "paper/v2/data/rep2_records/task_202_armA_rep2_loose_shard4.json"
+      ]
+    },
+    "rep2/202_loose/noxr_rep2": {
+      "n": 200,
+      "success": 177,
+      "rate": 88.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_202_noxr_rep2_loose_shard1.json",
+        "paper/v2/data/rep2_records/task_202_noxr_rep2_loose_shard2.json",
+        "paper/v2/data/rep2_records/task_202_noxr_rep2_loose_shard3.json",
+        "paper/v2/data/rep2_records/task_202_noxr_rep2_loose_shard4.json"
+      ]
+    },
+    "rep2/202_loose/armC_rep2": {
+      "n": 200,
+      "success": 146,
+      "rate": 73.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_202_armC_rep2_loose_shard1.json",
+        "paper/v2/data/rep2_records/task_202_armC_rep2_loose_shard2.json",
+        "paper/v2/data/rep2_records/task_202_armC_rep2_loose_shard3.json",
+        "paper/v2/data/rep2_records/task_202_armC_rep2_loose_shard4.json"
+      ]
+    },
+    "rep2/202_loose/D_rep2": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_202_D_rep2_loose_shard1.json",
+        "paper/v2/data/rep2_records/task_202_D_rep2_loose_shard2.json",
+        "paper/v2/data/rep2_records/task_202_D_rep2_loose_shard3.json",
+        "paper/v2/data/rep2_records/task_202_D_rep2_loose_shard4.json"
+      ]
+    },
+    "rep2/202_strict/armA_rep2": {
+      "n": 200,
+      "success": 49,
+      "rate": 24.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_202_armA_rep2_strict_shard1.json",
+        "paper/v2/data/rep2_records/task_202_armA_rep2_strict_shard2.json",
+        "paper/v2/data/rep2_records/task_202_armA_rep2_strict_shard3.json",
+        "paper/v2/data/rep2_records/task_202_armA_rep2_strict_shard4.json"
+      ]
+    },
+    "rep2/202_strict/noxr_rep2": {
+      "n": 200,
+      "success": 132,
+      "rate": 66.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_202_noxr_rep2_strict_shard1.json",
+        "paper/v2/data/rep2_records/task_202_noxr_rep2_strict_shard2.json",
+        "paper/v2/data/rep2_records/task_202_noxr_rep2_strict_shard3.json",
+        "paper/v2/data/rep2_records/task_202_noxr_rep2_strict_shard4.json"
+      ]
+    },
+    "rep2/202_strict/armC_rep2": {
+      "n": 200,
+      "success": 78,
+      "rate": 39.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_202_armC_rep2_strict_shard1.json",
+        "paper/v2/data/rep2_records/task_202_armC_rep2_strict_shard2.json",
+        "paper/v2/data/rep2_records/task_202_armC_rep2_strict_shard3.json",
+        "paper/v2/data/rep2_records/task_202_armC_rep2_strict_shard4.json"
+      ]
+    },
+    "rep2/202_strict/D_rep2": {
+      "n": 200,
+      "success": 199,
+      "rate": 99.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_202_D_rep2_strict_shard1.json",
+        "paper/v2/data/rep2_records/task_202_D_rep2_strict_shard2.json",
+        "paper/v2/data/rep2_records/task_202_D_rep2_strict_shard3.json",
+        "paper/v2/data/rep2_records/task_202_D_rep2_strict_shard4.json"
+      ]
+    },
+    "rep2/203_loose/armA_rep2": {
+      "n": 200,
+      "success": 142,
+      "rate": 71.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_203_armA_rep2_loose_shard1.json",
+        "paper/v2/data/rep2_records/task_203_armA_rep2_loose_shard2.json",
+        "paper/v2/data/rep2_records/task_203_armA_rep2_loose_shard3.json",
+        "paper/v2/data/rep2_records/task_203_armA_rep2_loose_shard4.json"
+      ]
+    },
+    "rep2/203_loose/noxr_rep2": {
+      "n": 200,
+      "success": 184,
+      "rate": 92.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_203_noxr_rep2_loose_shard1.json",
+        "paper/v2/data/rep2_records/task_203_noxr_rep2_loose_shard2.json",
+        "paper/v2/data/rep2_records/task_203_noxr_rep2_loose_shard3.json",
+        "paper/v2/data/rep2_records/task_203_noxr_rep2_loose_shard4.json"
+      ]
+    },
+    "rep2/203_loose/armC_rep2": {
+      "n": 200,
+      "success": 169,
+      "rate": 84.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_203_armC_rep2_loose_shard1.json",
+        "paper/v2/data/rep2_records/task_203_armC_rep2_loose_shard2.json",
+        "paper/v2/data/rep2_records/task_203_armC_rep2_loose_shard3.json",
+        "paper/v2/data/rep2_records/task_203_armC_rep2_loose_shard4.json"
+      ]
+    },
+    "rep2/203_loose/D_rep2": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_203_D_rep2_loose_shard1.json",
+        "paper/v2/data/rep2_records/task_203_D_rep2_loose_shard2.json",
+        "paper/v2/data/rep2_records/task_203_D_rep2_loose_shard3.json",
+        "paper/v2/data/rep2_records/task_203_D_rep2_loose_shard4.json"
+      ]
+    },
+    "rep2/203_strict/armA_rep2": {
+      "n": 200,
+      "success": 78,
+      "rate": 39.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_203_armA_rep2_strict_shard1.json",
+        "paper/v2/data/rep2_records/task_203_armA_rep2_strict_shard2.json",
+        "paper/v2/data/rep2_records/task_203_armA_rep2_strict_shard3.json",
+        "paper/v2/data/rep2_records/task_203_armA_rep2_strict_shard4.json"
+      ]
+    },
+    "rep2/203_strict/noxr_rep2": {
+      "n": 200,
+      "success": 170,
+      "rate": 85.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_203_noxr_rep2_strict_shard1.json",
+        "paper/v2/data/rep2_records/task_203_noxr_rep2_strict_shard2.json",
+        "paper/v2/data/rep2_records/task_203_noxr_rep2_strict_shard3.json",
+        "paper/v2/data/rep2_records/task_203_noxr_rep2_strict_shard4.json"
+      ]
+    },
+    "rep2/203_strict/armC_rep2": {
+      "n": 200,
+      "success": 128,
+      "rate": 64.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_203_armC_rep2_strict_shard1.json",
+        "paper/v2/data/rep2_records/task_203_armC_rep2_strict_shard2.json",
+        "paper/v2/data/rep2_records/task_203_armC_rep2_strict_shard3.json",
+        "paper/v2/data/rep2_records/task_203_armC_rep2_strict_shard4.json"
+      ]
+    },
+    "rep2/203_strict/D_rep2": {
+      "n": 200,
+      "success": 198,
+      "rate": 99.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_203_D_rep2_strict_shard1.json",
+        "paper/v2/data/rep2_records/task_203_D_rep2_strict_shard2.json",
+        "paper/v2/data/rep2_records/task_203_D_rep2_strict_shard3.json",
+        "paper/v2/data/rep2_records/task_203_D_rep2_strict_shard4.json"
+      ]
+    },
+    "rep2/205_loose/armA_rep2": {
+      "n": 200,
+      "success": 66,
+      "rate": 33.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_205_armA_rep2_loose_shard1.json",
+        "paper/v2/data/rep2_records/task_205_armA_rep2_loose_shard2.json",
+        "paper/v2/data/rep2_records/task_205_armA_rep2_loose_shard3.json",
+        "paper/v2/data/rep2_records/task_205_armA_rep2_loose_shard4.json"
+      ]
+    },
+    "rep2/205_loose/noxr_rep2": {
+      "n": 200,
+      "success": 116,
+      "rate": 57.99999999999999,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_205_noxr_rep2_loose_shard1.json",
+        "paper/v2/data/rep2_records/task_205_noxr_rep2_loose_shard2.json",
+        "paper/v2/data/rep2_records/task_205_noxr_rep2_loose_shard3.json",
+        "paper/v2/data/rep2_records/task_205_noxr_rep2_loose_shard4.json"
+      ]
+    },
+    "rep2/205_loose/armC_rep2": {
+      "n": 200,
+      "success": 73,
+      "rate": 36.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_205_armC_rep2_loose_shard1.json",
+        "paper/v2/data/rep2_records/task_205_armC_rep2_loose_shard2.json",
+        "paper/v2/data/rep2_records/task_205_armC_rep2_loose_shard3.json",
+        "paper/v2/data/rep2_records/task_205_armC_rep2_loose_shard4.json"
+      ]
+    },
+    "rep2/205_loose/D_rep2": {
+      "n": 200,
+      "success": 199,
+      "rate": 99.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_205_D_rep2_loose_shard1.json",
+        "paper/v2/data/rep2_records/task_205_D_rep2_loose_shard2.json",
+        "paper/v2/data/rep2_records/task_205_D_rep2_loose_shard3.json",
+        "paper/v2/data/rep2_records/task_205_D_rep2_loose_shard4.json"
+      ]
+    },
+    "rep2/205_strict/armA_rep2": {
+      "n": 200,
+      "success": 33,
+      "rate": 16.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_205_armA_rep2_strict_shard1.json",
+        "paper/v2/data/rep2_records/task_205_armA_rep2_strict_shard2.json",
+        "paper/v2/data/rep2_records/task_205_armA_rep2_strict_shard3.json",
+        "paper/v2/data/rep2_records/task_205_armA_rep2_strict_shard4.json"
+      ]
+    },
+    "rep2/205_strict/noxr_rep2": {
+      "n": 200,
+      "success": 93,
+      "rate": 46.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_205_noxr_rep2_strict_shard1.json",
+        "paper/v2/data/rep2_records/task_205_noxr_rep2_strict_shard2.json",
+        "paper/v2/data/rep2_records/task_205_noxr_rep2_strict_shard3.json",
+        "paper/v2/data/rep2_records/task_205_noxr_rep2_strict_shard4.json"
+      ]
+    },
+    "rep2/205_strict/armC_rep2": {
+      "n": 200,
+      "success": 37,
+      "rate": 18.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_205_armC_rep2_strict_shard1.json",
+        "paper/v2/data/rep2_records/task_205_armC_rep2_strict_shard2.json",
+        "paper/v2/data/rep2_records/task_205_armC_rep2_strict_shard3.json",
+        "paper/v2/data/rep2_records/task_205_armC_rep2_strict_shard4.json"
+      ]
+    },
+    "rep2/205_strict/D_rep2": {
+      "n": 200,
+      "success": 199,
+      "rate": 99.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/rep2_records/task_205_D_rep2_strict_shard1.json",
+        "paper/v2/data/rep2_records/task_205_D_rep2_strict_shard2.json",
+        "paper/v2/data/rep2_records/task_205_D_rep2_strict_shard3.json",
+        "paper/v2/data/rep2_records/task_205_D_rep2_strict_shard4.json"
+      ]
+    },
+    "symC/101_loose": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_101_symC_all_loose_shard1.json",
+        "paper/v2/data/symC_all_records/task_101_symC_all_loose_shard2.json",
+        "paper/v2/data/symC_all_records/task_101_symC_all_loose_shard3.json",
+        "paper/v2/data/symC_all_records/task_101_symC_all_loose_shard4.json"
+      ]
+    },
+    "symC/101_strict": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_101_symC_all_strict_shard1.json",
+        "paper/v2/data/symC_all_records/task_101_symC_all_strict_shard2.json",
+        "paper/v2/data/symC_all_records/task_101_symC_all_strict_shard3.json",
+        "paper/v2/data/symC_all_records/task_101_symC_all_strict_shard4.json"
+      ]
+    },
+    "symC/102_loose": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_102_symC_all_loose_shard1.json",
+        "paper/v2/data/symC_all_records/task_102_symC_all_loose_shard2.json",
+        "paper/v2/data/symC_all_records/task_102_symC_all_loose_shard3.json",
+        "paper/v2/data/symC_all_records/task_102_symC_all_loose_shard4.json"
+      ]
+    },
+    "symC/102_strict": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_102_symC_all_strict_shard1.json",
+        "paper/v2/data/symC_all_records/task_102_symC_all_strict_shard2.json",
+        "paper/v2/data/symC_all_records/task_102_symC_all_strict_shard3.json",
+        "paper/v2/data/symC_all_records/task_102_symC_all_strict_shard4.json"
+      ]
+    },
+    "symC/103_loose": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_103_symC_all_loose_shard1.json",
+        "paper/v2/data/symC_all_records/task_103_symC_all_loose_shard2.json",
+        "paper/v2/data/symC_all_records/task_103_symC_all_loose_shard3.json",
+        "paper/v2/data/symC_all_records/task_103_symC_all_loose_shard4.json"
+      ]
+    },
+    "symC/103_strict": {
+      "n": 200,
+      "success": 150,
+      "rate": 75.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_103_symC_all_strict_shard1.json",
+        "paper/v2/data/symC_all_records/task_103_symC_all_strict_shard2.json",
+        "paper/v2/data/symC_all_records/task_103_symC_all_strict_shard3.json",
+        "paper/v2/data/symC_all_records/task_103_symC_all_strict_shard4.json"
+      ]
+    },
+    "symC/104_loose": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_104_symC_all_loose_shard1.json",
+        "paper/v2/data/symC_all_records/task_104_symC_all_loose_shard2.json",
+        "paper/v2/data/symC_all_records/task_104_symC_all_loose_shard3.json",
+        "paper/v2/data/symC_all_records/task_104_symC_all_loose_shard4.json"
+      ]
+    },
+    "symC/104_strict": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_104_symC_all_strict_shard1.json",
+        "paper/v2/data/symC_all_records/task_104_symC_all_strict_shard2.json",
+        "paper/v2/data/symC_all_records/task_104_symC_all_strict_shard3.json",
+        "paper/v2/data/symC_all_records/task_104_symC_all_strict_shard4.json"
+      ]
+    },
+    "symC/105_loose": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_105_symC_all_loose_shard1.json",
+        "paper/v2/data/symC_all_records/task_105_symC_all_loose_shard2.json",
+        "paper/v2/data/symC_all_records/task_105_symC_all_loose_shard3.json",
+        "paper/v2/data/symC_all_records/task_105_symC_all_loose_shard4.json"
+      ]
+    },
+    "symC/105_strict": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_105_symC_all_strict_shard1.json",
+        "paper/v2/data/symC_all_records/task_105_symC_all_strict_shard2.json",
+        "paper/v2/data/symC_all_records/task_105_symC_all_strict_shard3.json",
+        "paper/v2/data/symC_all_records/task_105_symC_all_strict_shard4.json"
+      ]
+    },
+    "symC/106_loose": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_106_symC_all_loose_shard1.json",
+        "paper/v2/data/symC_all_records/task_106_symC_all_loose_shard2.json",
+        "paper/v2/data/symC_all_records/task_106_symC_all_loose_shard3.json",
+        "paper/v2/data/symC_all_records/task_106_symC_all_loose_shard4.json"
+      ]
+    },
+    "symC/106_strict": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_106_symC_all_strict_shard1.json",
+        "paper/v2/data/symC_all_records/task_106_symC_all_strict_shard2.json",
+        "paper/v2/data/symC_all_records/task_106_symC_all_strict_shard3.json",
+        "paper/v2/data/symC_all_records/task_106_symC_all_strict_shard4.json"
+      ]
+    },
+    "symC/107_loose": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_107_symC_all_loose_shard1.json",
+        "paper/v2/data/symC_all_records/task_107_symC_all_loose_shard2.json",
+        "paper/v2/data/symC_all_records/task_107_symC_all_loose_shard3.json",
+        "paper/v2/data/symC_all_records/task_107_symC_all_loose_shard4.json"
+      ]
+    },
+    "symC/107_strict": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_107_symC_all_strict_shard1.json",
+        "paper/v2/data/symC_all_records/task_107_symC_all_strict_shard2.json",
+        "paper/v2/data/symC_all_records/task_107_symC_all_strict_shard3.json",
+        "paper/v2/data/symC_all_records/task_107_symC_all_strict_shard4.json"
+      ]
+    },
+    "symC/108_loose": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_108_symC_all_loose_shard1.json",
+        "paper/v2/data/symC_all_records/task_108_symC_all_loose_shard2.json",
+        "paper/v2/data/symC_all_records/task_108_symC_all_loose_shard3.json",
+        "paper/v2/data/symC_all_records/task_108_symC_all_loose_shard4.json"
+      ]
+    },
+    "symC/108_strict": {
+      "n": 200,
+      "success": 199,
+      "rate": 99.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_108_symC_all_strict_shard1.json",
+        "paper/v2/data/symC_all_records/task_108_symC_all_strict_shard2.json",
+        "paper/v2/data/symC_all_records/task_108_symC_all_strict_shard3.json",
+        "paper/v2/data/symC_all_records/task_108_symC_all_strict_shard4.json"
+      ]
+    },
+    "symC/201_loose": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_201_symC_all_loose_shard1.json",
+        "paper/v2/data/symC_all_records/task_201_symC_all_loose_shard2.json",
+        "paper/v2/data/symC_all_records/task_201_symC_all_loose_shard3.json",
+        "paper/v2/data/symC_all_records/task_201_symC_all_loose_shard4.json"
+      ]
+    },
+    "symC/201_strict": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_201_symC_all_strict_shard1.json",
+        "paper/v2/data/symC_all_records/task_201_symC_all_strict_shard2.json",
+        "paper/v2/data/symC_all_records/task_201_symC_all_strict_shard3.json",
+        "paper/v2/data/symC_all_records/task_201_symC_all_strict_shard4.json"
+      ]
+    },
+    "symC/202_loose": {
+      "n": 200,
+      "success": 199,
+      "rate": 99.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_records/task_202_symC_loose_shard1.json",
+        "paper/v2/data/symC_records/task_202_symC_loose_shard2.json",
+        "paper/v2/data/symC_records/task_202_symC_loose_shard3.json",
+        "paper/v2/data/symC_records/task_202_symC_loose_shard4.json"
+      ]
+    },
+    "symC/202_strict": {
+      "n": 200,
+      "success": 197,
+      "rate": 98.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_records/task_202_symC_strict_shard1.json",
+        "paper/v2/data/symC_records/task_202_symC_strict_shard2.json",
+        "paper/v2/data/symC_records/task_202_symC_strict_shard3.json",
+        "paper/v2/data/symC_records/task_202_symC_strict_shard4.json"
+      ]
+    },
+    "symC/203_loose": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_203_symC_all_loose_shard1.json",
+        "paper/v2/data/symC_all_records/task_203_symC_all_loose_shard2.json",
+        "paper/v2/data/symC_all_records/task_203_symC_all_loose_shard3.json",
+        "paper/v2/data/symC_all_records/task_203_symC_all_loose_shard4.json"
+      ]
+    },
+    "symC/203_strict": {
+      "n": 200,
+      "success": 199,
+      "rate": 99.5,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_203_symC_all_strict_shard1.json",
+        "paper/v2/data/symC_all_records/task_203_symC_all_strict_shard2.json",
+        "paper/v2/data/symC_all_records/task_203_symC_all_strict_shard3.json",
+        "paper/v2/data/symC_all_records/task_203_symC_all_strict_shard4.json"
+      ]
+    },
+    "symC/204_loose": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_records/task_204_symC_loose_shard1.json",
+        "paper/v2/data/symC_records/task_204_symC_loose_shard2.json",
+        "paper/v2/data/symC_records/task_204_symC_loose_shard3.json",
+        "paper/v2/data/symC_records/task_204_symC_loose_shard4.json"
+      ]
+    },
+    "symC/204_strict": {
+      "n": 200,
+      "success": 186,
+      "rate": 93.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_records/task_204_symC_strict_shard1.json",
+        "paper/v2/data/symC_records/task_204_symC_strict_shard2.json",
+        "paper/v2/data/symC_records/task_204_symC_strict_shard3.json",
+        "paper/v2/data/symC_records/task_204_symC_strict_shard4.json"
+      ]
+    },
+    "symC/205_loose": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_205_symC_all_loose_shard1.json",
+        "paper/v2/data/symC_all_records/task_205_symC_all_loose_shard2.json",
+        "paper/v2/data/symC_all_records/task_205_symC_all_loose_shard3.json",
+        "paper/v2/data/symC_all_records/task_205_symC_all_loose_shard4.json"
+      ]
+    },
+    "symC/205_strict": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_205_symC_all_strict_shard1.json",
+        "paper/v2/data/symC_all_records/task_205_symC_all_strict_shard2.json",
+        "paper/v2/data/symC_all_records/task_205_symC_all_strict_shard3.json",
+        "paper/v2/data/symC_all_records/task_205_symC_all_strict_shard4.json"
+      ]
+    },
+    "symC/206_loose": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_206_symC_all_loose_shard1.json",
+        "paper/v2/data/symC_all_records/task_206_symC_all_loose_shard2.json",
+        "paper/v2/data/symC_all_records/task_206_symC_all_loose_shard3.json",
+        "paper/v2/data/symC_all_records/task_206_symC_all_loose_shard4.json"
+      ]
+    },
+    "symC/206_strict": {
+      "n": 200,
+      "success": 200,
+      "rate": 100.0,
+      "accepted_endpoint_mismatches": 0,
+      "mismatch_inputs": [],
+      "sources": [
+        "paper/v2/data/symC_all_records/task_206_symC_all_strict_shard1.json",
+        "paper/v2/data/symC_all_records/task_206_symC_all_strict_shard2.json",
+        "paper/v2/data/symC_all_records/task_206_symC_all_strict_shard3.json",
+        "paper/v2/data/symC_all_records/task_206_symC_all_strict_shard4.json"
+      ]
+    }
+  },
+  "totals": {
+    "main": {
+      "n": 5600,
+      "success": 5329,
+      "accepted_endpoint_mismatches": 0
+    },
+    "rep2": {
+      "n": 4800,
+      "success": 3178,
+      "accepted_endpoint_mismatches": 0
+    },
+    "symC": {
+      "n": 5600,
+      "success": 5530,
+      "accepted_endpoint_mismatches": 0
+    }
+  },
+  "main_source_matching": {
+    "exact_recorded_retrieval_string_match": 770,
+    "no_recorded_retrieval_string_match": 4559,
+    "interpretation": "String equality to any recorded reference is a matching diagnostic, not authenticated generation provenance."
+  },
+  "main_within_setting_unique_outputs": {
+    "101_loose": 195,
+    "101_strict": 191,
+    "102_loose": 199,
+    "102_strict": 198,
+    "103_loose": 157,
+    "103_strict": 75,
+    "104_loose": 191,
+    "104_strict": 191,
+    "105_loose": 187,
+    "105_strict": 160,
+    "106_loose": 198,
+    "106_strict": 198,
+    "107_loose": 200,
+    "107_strict": 200,
+    "108_loose": 199,
+    "108_strict": 184,
+    "201_loose": 196,
+    "201_strict": 195,
+    "202_loose": 194,
+    "202_strict": 183,
+    "203_loose": 197,
+    "203_strict": 187,
+    "204_loose": 193,
+    "204_strict": 158,
+    "205_loose": 200,
+    "205_strict": 198,
+    "206_loose": 172,
+    "206_strict": 165
+  },
+  "main_structure": {
+    "single_loose": {
+      "n_accepted": 1536,
+      "median_input_output_morgan_tanimoto": 0.6509782207456627,
+      "mean_input_output_morgan_tanimoto": 0.6096580356343035,
+      "sd_input_output_morgan_tanimoto": 0.16963949126338662,
+      "exact_murcko_matches": 394,
+      "empty_input_murcko": 16
+    },
+    "single_strict": {
+      "n_accepted": 1409,
+      "median_input_output_morgan_tanimoto": 0.5714285714285714,
+      "mean_input_output_morgan_tanimoto": 0.5454779717921162,
+      "sd_input_output_morgan_tanimoto": 0.18083871164468007,
+      "exact_murcko_matches": 321,
+      "empty_input_murcko": 16
+    },
+    "multi_loose": {
+      "n_accepted": 1197,
+      "median_input_output_morgan_tanimoto": 0.4782608695652174,
+      "mean_input_output_morgan_tanimoto": 0.4474193502972463,
+      "sd_input_output_morgan_tanimoto": 0.23539254183679462,
+      "exact_murcko_matches": 187,
+      "empty_input_murcko": 12
+    },
+    "multi_strict": {
+      "n_accepted": 1187,
+      "median_input_output_morgan_tanimoto": 0.25,
+      "mean_input_output_morgan_tanimoto": 0.3057891978721997,
+      "sd_input_output_morgan_tanimoto": 0.19687055656158392,
+      "exact_murcko_matches": 96,
+      "empty_input_murcko": 12
+    }
+  },
+  "main_pooled_median_morgan_tanimoto": 0.5333333333333333,
+  "sources_sha256": {
+    "paper/figures/data/task_101_loose_s1.json": "3c3a5280755eb0a40a5fcf8b8f3f63b9c3fa362229970325b3369b09331f75d2",
+    "paper/figures/data/task_101_loose_s2.json": "9ff0bc7301592daef6d32f18b14b8f5e08619acce73c86d49a27755d15fd6deb",
+    "paper/figures/data/task_101_loose_s3.json": "fb09c68a81f3847e4c6a90589f87f3d1704055516443c6810561b375e645ea03",
+    "paper/figures/data/task_101_loose_s4.json": "5f6b8f04219258cc57d4f2a60129af24a754d441f3b40168e03c61f783c55b7b",
+    "paper/figures/data/task_101_strict_s1.json": "d649f4f637c418b575a993991a478f564de5e1f9ff354abd65ff849c18e00927",
+    "paper/figures/data/task_101_strict_s2.json": "c68c244b3aa293a5eeb8b881f48b3734ec7caaf5b7dd1d3655338384b8cafef4",
+    "paper/figures/data/task_101_strict_s3.json": "bd0dc2e7d8a98a8c9d01e01a00e1b26631fc5b552a8a2e5132f2a62837126eaa",
+    "paper/figures/data/task_101_strict_s4.json": "40dc22752532953c16f86a4805147b66ccb76a408f615a28ee4cac343b95f05f",
+    "paper/figures/data/task_102_loose_s1.json": "3c6238170db4717de332a87aa2b3aecc072480a09cfb82dd4cde598fa5ea4a3e",
+    "paper/figures/data/task_102_loose_s2.json": "f265efb1f74d01e5352e7f9d071fcfd90d0bfe886804963fbe3c5d682617aea6",
+    "paper/figures/data/task_102_loose_s3.json": "999ee7436ae2e3e8759629242ec81e22aac530a4233caba8a493e9f02d49bdd5",
+    "paper/figures/data/task_102_loose_s4.json": "a7931f52a78c88a75adfd7ba7d0c42fb788c7cb56e81850e22dfec16fe8c45c0",
+    "paper/figures/data/task_102_strict_s1.json": "7062eab13a9acf0f577a857a83005520eb273f7a43066a778d286978b43b0601",
+    "paper/figures/data/task_102_strict_s2.json": "cb308a53bad305144dd6a41d849007a214dc2ad3bb8e7de7e62ec36cef923a0e",
+    "paper/figures/data/task_102_strict_s3.json": "999ee7436ae2e3e8759629242ec81e22aac530a4233caba8a493e9f02d49bdd5",
+    "paper/figures/data/task_102_strict_s4.json": "8583f78f8d1937d3f11cc08015cad7487ef9ddc51daabacee8111d57ebc5158b",
+    "paper/figures/data/task_103_loose_s1.json": "4d7f00b77fc974c27d637c72a861e8ce13d42a5bbf0302ea05cc234a30418411",
+    "paper/figures/data/task_103_loose_s2.json": "097fb0fa00267eeab82423f139a4b989a0b248571e3fcb0add6bbe06f25ab433",
+    "paper/figures/data/task_103_loose_s3.json": "89e80fec88ac3ba0372a656cf56bc774aadaa43ac2a018f401b6b38105ae50da",
+    "paper/figures/data/task_103_loose_s4.json": "3b9f327cc9fa4d1e51cf87c86a21c30a70b59ae2b225b838cf0113641d983b31",
+    "paper/figures/data/task_103_strict_s1.json": "62eeddce433cfa5804a57023c1df74ee34ad5f1212beed2cb530d47fc0155cbf",
+    "paper/figures/data/task_103_strict_s2.json": "d0f764fa0ad83cc8c209c00e4b4af8ac048b34e12582bb44d86f353ab51c7c8c",
+    "paper/figures/data/task_103_strict_s3.json": "0f717d9a100510fda49171e9f3287ad1d8e837174fbe5a4e018d45405b6471d2",
+    "paper/figures/data/task_103_strict_s4.json": "d55f2aa6082e98915e1d6e9e3bf924895b446fe8f5a7b6901e19ee71903c9374",
+    "paper/figures/data/task_104_loose_s1.json": "6aa301dd442660428a4b3f2ea76b49de6ed99fd9c7ac4e9edaa1bc65f15c6210",
+    "paper/figures/data/task_104_loose_s2.json": "83fc0914a3df3e55b1be05f0428d8540797cf6f634697f9cbfad92da8ff0678e",
+    "paper/figures/data/task_104_loose_s3.json": "d7a92934214cdae62a0752d7e5b85621f3c849a3f07fff05a3a7cb9e175b2470",
+    "paper/figures/data/task_104_loose_s4.json": "339178fabb17b080a0ea0e511152be083183f2ffd67d63f81bef9d3f5347a877",
+    "paper/figures/data/task_104_strict_s1.json": "4007d3f4d42262262b98f38231cdde6e47695f4f69e1a662024a9d27fb8eb110",
+    "paper/figures/data/task_104_strict_s2.json": "aeb86647f7f964a1fc54b546bf96c14f3004c2ea3d5e7b3dae989ea929910015",
+    "paper/figures/data/task_104_strict_s3.json": "37cc3f5b1f20705eea55cbbd9c659e020d91d4415f98bfb33d2362c7c7d2e885",
+    "paper/figures/data/task_104_strict_s4.json": "b51a88d76e7492a6c4ce548a4d014297daf9aaa1235336c8168098fd6d7d10d2",
+    "paper/figures/data/task_105_loose_s1.json": "fd87bf3c9665cb3d71e70963a8c6684a7254ec5cf9f14bd74cf6268a3ce08758",
+    "paper/figures/data/task_105_loose_s2.json": "57e1467dc30ae6ac9348566747cd9ed53b848eaf0a61e9a254cefbcc206f28b6",
+    "paper/figures/data/task_105_loose_s3.json": "8db3fada94c33945628332f4b54bfbcdc45e6835abc399db39a8982212bc2788",
+    "paper/figures/data/task_105_loose_s4.json": "3694e938dce5b4356a1b1faca656cc526d98b79be54d52bbd38ac07237051675",
+    "paper/figures/data/task_105_strict_s1.json": "f549728b4eae1c0e7d7ae8be092eb2565c825e8ac95893b27b038f41f35cc50e",
+    "paper/figures/data/task_105_strict_s2.json": "9927a6d792384183497db1c49ffbe1457fa9062459ade919e5e32dd7662f7cbe",
+    "paper/figures/data/task_105_strict_s3.json": "3e88dd01f6babf005a4b6f713f28eef9d545df7c74ee0c08606b15c7ef7eb21a",
+    "paper/figures/data/task_105_strict_s4.json": "9d9f7d6cb7fe4fb58b9d64e065e5a2469e10583d01d3297bb5607980b73a46bc",
+    "paper/figures/data/task_106_loose_s1.json": "7f0bd9648a3545ca79960f96cea38eb274844c1318a0a2f67d568ef1f60d06c2",
+    "paper/figures/data/task_106_loose_s2.json": "09c02ac2580ca2496b120a4554b5966d217b2819333199c013dc0cce75df57ab",
+    "paper/figures/data/task_106_loose_s3.json": "78e057dfee64118322cce69e1bfe042d91cb0ba05650f0537a1358de6c29f4b4",
+    "paper/figures/data/task_106_loose_s4.json": "81b20ef2aa6adee198784798af45543d2f564127be8fafafa0d25d1569dfff04",
+    "paper/figures/data/task_106_strict_s1.json": "415a627d9806c3b8ea4f683cc3eade2f92302ffac106d090454fd509cce62386",
+    "paper/figures/data/task_106_strict_s2.json": "e6c6b11e0fba7b2d43a4e0a5b7270524d293a6eee9c17e3e1960b627f952dfa1",
+    "paper/figures/data/task_106_strict_s3.json": "1420c75724f91c6ea3caafb83b8255f2b91e33e018da415f38b0f6d89f1ae596",
+    "paper/figures/data/task_106_strict_s4.json": "1212751d2d75b8beff401d5e4600d86c7f2be05853b241d548b5bae6cd974ac6",
+    "paper/figures/data/task_107_loose_s1.json": "771524410c5bbf6a2b704f344b8ad9f629e5614f94c8d244de72873502e14f6a",
+    "paper/figures/data/task_107_loose_s2.json": "173319a80cdf41fced88a1b93590617ed443c4d0f0cc6fce0cae01ae5d8d81dd",
+    "paper/figures/data/task_107_loose_s3.json": "3e456c4ed70baecbeb1b7eb8446b99645df1bd8854a15613f6c50de6ec23afa3",
+    "paper/figures/data/task_107_loose_s4.json": "12eb5d9b6c986d90a8cadd6221069c2650f4ea84e3aeff16021819c57333b639",
+    "paper/figures/data/task_107_strict_s1.json": "91d77b47d5cd5718d5e4f4cb25c8df7609cb573f16dac1c589ed91b111f4d489",
+    "paper/figures/data/task_107_strict_s2.json": "a6dcb4a42336ee05b0fb4b61bc7172ad79330b567ddf2d706d42484fde09c0d1",
+    "paper/figures/data/task_107_strict_s3.json": "8868237bcb822ec069cee39be33f81b8b55357716ca88c9823409c62ec95ae5f",
+    "paper/figures/data/task_107_strict_s4.json": "3d958835f54ca5ae1ef01181d8a55e4b7b1d221e8dd7987cfcf9a15ac8e85d52",
+    "paper/figures/data/task_108_loose_s1.json": "f619ca8aece31be18d44090575e6bd12c5e009e84459ec886b68170925cb4232",
+    "paper/figures/data/task_108_loose_s2.json": "8d7644e11efb62c2f2f992963290086e1364936326edeea5b30adae4d12d225d",
+    "paper/figures/data/task_108_loose_s3.json": "0ee0a76c63b1168c8a19d3f94ddf2259d39c92fa15d4205e5121cfb4231531eb",
+    "paper/figures/data/task_108_loose_s4.json": "52b52be1baa37c30b219e0d73963e51cbf963ae78f181d93bac2e21848076cd1",
+    "paper/figures/data/task_108_strict_s1.json": "fd865042547dc515d67d660b693be3bdce17131b4b5e793e7cd60e7ef74ed5fe",
+    "paper/figures/data/task_108_strict_s2.json": "f4b5887612cd1d83a501641a76e129cf62fad2cff1a0bb4191ad8f230bf92189",
+    "paper/figures/data/task_108_strict_s3.json": "671aeac803c6617f1e189d5e05443cffacfdd7cec004c5f7231e42e22c169178",
+    "paper/figures/data/task_108_strict_s4.json": "a8c2f31f118c2f88171ef708eedaf58df49a4aa548957ef27bc2449bbb1992ad",
+    "paper/figures/data/task_201_loose_s1.json": "58a15159a6d16b0b2864aed0e43e46f1a5e643dadc2a00018dd2dc09b5ac2e3a",
+    "paper/figures/data/task_201_loose_s2.json": "5ed45a59de2415d6263674fab42ea7e3a1e29c126d324b6050d9d9a4e1295ac6",
+    "paper/figures/data/task_201_loose_s3.json": "34bafce42b43e9638789f64fb72667545ef519740f34c96a313a214d8f97c1ef",
+    "paper/figures/data/task_201_loose_s4.json": "89c6bcdebfda7a5f09f51a763e11aed9c6b8622ac6ac40f7f077459eda1eba63",
+    "paper/figures/data/task_201_strict_s1.json": "631a4103d6b9c4ab99385c43370fbc5b78f727097c088c0b7fe57c712512acc5",
+    "paper/figures/data/task_201_strict_s2.json": "e0d67c11c00210c1812dd5b91d101a8986cc6efc65f16e107602fbb047d47db0",
+    "paper/figures/data/task_201_strict_s3.json": "2cc17b1a44b66f0d30f56c2c0097529f9fa1dc8231b10e4035f9bb6604602ec3",
+    "paper/figures/data/task_201_strict_s4.json": "44ad6c839468c0e25bf1a98575026063ab51b8a20e1a743344ac0cbcd41bdbc2",
+    "paper/figures/data/task_202_loose_s1.json": "8b02a9e2b4065d50a7702f1922c195028ec9d0387ca6f72e81c23b23d113b54a",
+    "paper/figures/data/task_202_loose_s2.json": "36f7ae0b934f1ba833359a33baab61f7520d2d91fb6ef5eab849e8912208c526",
+    "paper/figures/data/task_202_loose_s3.json": "e11f7f14a6661232ae16ac42e2720d2edd073a42690dc9ce9f6d61ef01b03bb4",
+    "paper/figures/data/task_202_loose_s4.json": "856609b212337c5f130974617f8bb69033de2d8af97ce040272d250aee205d61",
+    "paper/figures/data/task_202_strict_s1.json": "5712371061c946226e8f5146bb0de31117c5d8c23e8e253e592d39aa985f69d6",
+    "paper/figures/data/task_202_strict_s2.json": "172cacb6126711a052f27e97f59e938ba8dc4b9ec559089202642dfa2b1ed1b4",
+    "paper/figures/data/task_202_strict_s3.json": "5419d07e2511bf74f4a31d43cebaa3fc6a2aef16d9e372f8036ff5ca956e664d",
+    "paper/figures/data/task_202_strict_s4.json": "f38ccaceeec1d01b77eb320790fb7b3d8fc00d36556c7956a7e3f59222a88dd7",
+    "paper/figures/data/task_203_loose_s1.json": "041a049b89a295bfc679b6204d9c2aad95b469b2c3f4fe549b6d5dfa91ff04ac",
+    "paper/figures/data/task_203_loose_s2.json": "70563040ca87cb1bff1c2a63ccbdd59fd0b37d1d6949e174d6e9de9debe2b184",
+    "paper/figures/data/task_203_loose_s3.json": "dce3d9a123be15a6d15c3bd09baf9e8b8955faffd11c2882b393d255faa619b3",
+    "paper/figures/data/task_203_loose_s4.json": "2d36310acdd7fbbd01b70e9f20a4739cf65b53c57316f1d8d588c11033738076",
+    "paper/figures/data/task_203_strict_s1.json": "3cba9ef92be690949cd11065ecce016723ff4f0fa73db72c2d02a02b52ab86a3",
+    "paper/figures/data/task_203_strict_s2.json": "bb327c0965142d15d11da80c5d16986154d042382a381c93d9417f4553c8bbf6",
+    "paper/figures/data/task_203_strict_s3.json": "df543f3171286d224d2c63a0b9dce99bd7b30e6e4eaf4d4643b780d8cc5740aa",
+    "paper/figures/data/task_203_strict_s4.json": "b9acda8d8e664349575c12c91f1173db1888f5d09972050b2c77795f72f4fcd0",
+    "paper/figures/data/task_204_loose_s1.json": "14151bc7f14bc925434e1890fab2d2d4ba0f15432819bee84d5a3d5330a54080",
+    "paper/figures/data/task_204_loose_s2.json": "560d5f232183c56888f8ae36fea907aedae1d30f5d984443f0c8e1b31a942e4e",
+    "paper/figures/data/task_204_loose_s3.json": "51fa4be3d02d9bd54decc425505639a2a7ba6c2ed4a931169f53c423cc8dfcb8",
+    "paper/figures/data/task_204_loose_s4.json": "ae58678d8bcd641e596ed6053f841a88834c6d0a60cd2f3dfcb9b441fff73e63",
+    "paper/figures/data/task_204_strict_s1.json": "b14c4816d4eab0c04606773b247071a55e4492640d618cf14c32a27621da75ae",
+    "paper/figures/data/task_204_strict_s2.json": "6422b5b11ad062d4a96f751688f818ca9c511f88637d561f27165a37a6a0bdd2",
+    "paper/figures/data/task_204_strict_s3.json": "55ea5f4979274d00f5d215a5e294b91a7698e877206122c865b2942b17fc06ab",
+    "paper/figures/data/task_204_strict_s4.json": "c70a54e1d6a2cba3a73a284cb00f604784cfb6567ca4452ad49e613232f6f9d6",
+    "paper/figures/data/task_205_D_rep1_loose_s1.json": "29c8becf2b4410db4a716dc28d3473ebaa80ca3dbb4e1c2e3b0c4e5fb9d490bb",
+    "paper/figures/data/task_205_D_rep1_loose_s2.json": "120ff894cf9b1adea42add3f685f62b0e4796b41b5f681a46a1ab8a740851ecf",
+    "paper/figures/data/task_205_D_rep1_loose_s3.json": "68217f759322ea9af5f204417ec768930257585b3a9e0ead02173a796ee430c8",
+    "paper/figures/data/task_205_D_rep1_loose_s4.json": "452a9f36a881a7c62f6166f1e9632c963fdd2b3cf07ace4e7446a3d11723b68c",
+    "paper/figures/data/task_205_D_rep1_strict_s1.json": "48fb86bd13e8205842536502d0719fc74bc351c265082da28c17866771387fff",
+    "paper/figures/data/task_205_D_rep1_strict_s2.json": "f930cab3df1a56c4a584427769e49855347e94e97be3e4f9745fadb83dd65f9f",
+    "paper/figures/data/task_205_D_rep1_strict_s3.json": "0b77aab3df553825b5c88976235ae0ce236b779e3db04248a7d5193cacba7e42",
+    "paper/figures/data/task_205_D_rep1_strict_s4.json": "3b24355290532960fdb4b48bdacc546845cef80b8c3f75554ed8ba38f25e6d64",
+    "paper/figures/data/task_206_loose_s1.json": "32201c497fb24d7c930ea8899ec385094ebce0508ea5e3971622fc0187cb0591",
+    "paper/figures/data/task_206_loose_s2.json": "7b8ac231b098665ee7a1359c14f856bc6861a5ef61b0c3534d4eca8f532b5902",
+    "paper/figures/data/task_206_loose_s3.json": "7ddc1b81eb89ec5e0daab0a1005bed1e706852cb4b280b7d586e67287d5ac1ea",
+    "paper/figures/data/task_206_loose_s4.json": "b97f8ec17a7af8631b2c56a1ce1054508873bbed2c30418ea4bc26cefeffa14a",
+    "paper/figures/data/task_206_strict_s1.json": "398331a1d1276fbc6d7c5583d0ed1687ce0a958bdbb67b87f0361f9080ead06b",
+    "paper/figures/data/task_206_strict_s2.json": "2d0f68c3bb2933c270d5139e5973716af4ec33e0ad32bb5e523e1630030ee887",
+    "paper/figures/data/task_206_strict_s3.json": "747794e82bfa3826a72d3793a5557d3c0697305c23e93431a0f0e82e8e11d497",
+    "paper/figures/data/task_206_strict_s4.json": "517c93c58c9672b333c3abc5b6a04c998a656f2b227ed0c1006f7c090209fad4",
+    "paper/v2/data/rep2_records/task_202_armA_rep2_loose_shard1.json": "db2039cdd4d3ba041bcdebad48f787081271658f7b484c7a56f63e3e6b5cb88f",
+    "paper/v2/data/rep2_records/task_202_armA_rep2_loose_shard2.json": "336b2fbd5386c85cccd65638e355628604cc576d5dcf9e3c005804394cc68485",
+    "paper/v2/data/rep2_records/task_202_armA_rep2_loose_shard3.json": "68cb6eee70b8a60c1006bb07c1de209d97282d3a0bc7c8f596a926b45fd8d364",
+    "paper/v2/data/rep2_records/task_202_armA_rep2_loose_shard4.json": "c5481f7d192e9a8cdb276997b4052a38a2371aba946a049608b49af003718899",
+    "paper/v2/data/rep2_records/task_202_noxr_rep2_loose_shard1.json": "f1a04f9f41711bfa7323516a55d062dfef77155dc64c99e3b2e92a46e0c339f4",
+    "paper/v2/data/rep2_records/task_202_noxr_rep2_loose_shard2.json": "9ea01bae451d0ef262ad9ed44e9d832ad5093aa8e68c73941b377ab205d8653c",
+    "paper/v2/data/rep2_records/task_202_noxr_rep2_loose_shard3.json": "6761325578504a160d646acd8e164fb55e32182b4c71f7fba0297ae79f3ce4c9",
+    "paper/v2/data/rep2_records/task_202_noxr_rep2_loose_shard4.json": "73fe0e69fbdada799895b3a859c91a3c8455b8a3ecf9428522ff55e8fe455741",
+    "paper/v2/data/rep2_records/task_202_armC_rep2_loose_shard1.json": "cadc22e59d1a44d4479ac788860375444da5afddaf549053c654443eb9c8f392",
+    "paper/v2/data/rep2_records/task_202_armC_rep2_loose_shard2.json": "0ae8c2b7fe089177023212bf5455949eeecd5304e10f98a10f74fc5b3a44f5be",
+    "paper/v2/data/rep2_records/task_202_armC_rep2_loose_shard3.json": "efb1ac706eb3a2e154990fa7925cd9c12b9a483dade2b05161cfd462e5f201d6",
+    "paper/v2/data/rep2_records/task_202_armC_rep2_loose_shard4.json": "622372dcb89932294c248d196301cd0787b0503d53b710d3d63791fea2a81139",
+    "paper/v2/data/rep2_records/task_202_D_rep2_loose_shard1.json": "bd3b46b2f543fb0525b3b0784ce667901e530f3d7a4804f0dd7a8684b3fd3c6e",
+    "paper/v2/data/rep2_records/task_202_D_rep2_loose_shard2.json": "0a5e2badaa8b831f014655b56308bfa7f956c0378cc2f8482b8d31b03f187ebb",
+    "paper/v2/data/rep2_records/task_202_D_rep2_loose_shard3.json": "3210832dcf9f0cd6fac5bbe8d079df01c657a07452b214e9821574496604b26d",
+    "paper/v2/data/rep2_records/task_202_D_rep2_loose_shard4.json": "84b4c37ed519ee0ef121db380fb43579dd4723409f6e4de3fa49e0897c9ec89c",
+    "paper/v2/data/rep2_records/task_202_armA_rep2_strict_shard1.json": "aff081fd9768162cbcf5adb2a13b0f3b180df8c226e2388f63062da526590bb2",
+    "paper/v2/data/rep2_records/task_202_armA_rep2_strict_shard2.json": "1e81bd3dcac01447f9375d8f11b2ac5b8d77444dd87030fde9664044562bef79",
+    "paper/v2/data/rep2_records/task_202_armA_rep2_strict_shard3.json": "ad9a872e938aad3f70329d810689c1836331cfbf8f38d48aff13f718d9b9e5a3",
+    "paper/v2/data/rep2_records/task_202_armA_rep2_strict_shard4.json": "5332a0ffa4ff7a3b636594f25eb42d3b1212f70bbbe13cf493a28cd6c36acc99",
+    "paper/v2/data/rep2_records/task_202_noxr_rep2_strict_shard1.json": "ddb65ee4f5f7f8ca84c92537196d29d58fca663b41d5b871faef8d2097f1c561",
+    "paper/v2/data/rep2_records/task_202_noxr_rep2_strict_shard2.json": "8d6a172dfb8aed8d2b90a545614608205a105c753833a29b7729ddaaeb2f22ab",
+    "paper/v2/data/rep2_records/task_202_noxr_rep2_strict_shard3.json": "e77fbf986fd9cb7030d5d1fb3f51072d4a233f94706d2aff9b592910086dd289",
+    "paper/v2/data/rep2_records/task_202_noxr_rep2_strict_shard4.json": "f8f364703e984594864f6b845f163e6bbca532a51f29d2429747dadc083fd49b",
+    "paper/v2/data/rep2_records/task_202_armC_rep2_strict_shard1.json": "d66fc280ef42380cc0586801036949fee3a1c44e519706d2b769927d529cfc17",
+    "paper/v2/data/rep2_records/task_202_armC_rep2_strict_shard2.json": "b54530d39ef4a776e15fa92c81c991988a2e6b6bf9ba3ce2b3c4a15721ee71c2",
+    "paper/v2/data/rep2_records/task_202_armC_rep2_strict_shard3.json": "35f53f463975e481225992c66d3634661b1ebc3edf50e291defb57d9241ba381",
+    "paper/v2/data/rep2_records/task_202_armC_rep2_strict_shard4.json": "702bf3b024be33020ff661911afb81bdc7697f632be3486dc8d710d89183f618",
+    "paper/v2/data/rep2_records/task_202_D_rep2_strict_shard1.json": "ac54cb68d4eb7f58505b22096ba36f2757de3a78649b0f94b83d635a6bbc7439",
+    "paper/v2/data/rep2_records/task_202_D_rep2_strict_shard2.json": "443f08600a0d64dfa6499792a7c9a43e7ae414fb55d41bdf1834c43bcc1e99cd",
+    "paper/v2/data/rep2_records/task_202_D_rep2_strict_shard3.json": "4751629ace945024c4e6ebf25d67c9f554e59f49367bc14e4128da13b6e20f40",
+    "paper/v2/data/rep2_records/task_202_D_rep2_strict_shard4.json": "df654b78e0adeefe5661dcec1990b11c15e37b5fe8afb835bae1e23b46669729",
+    "paper/v2/data/rep2_records/task_203_armA_rep2_loose_shard1.json": "da128343f98376bf2347df6a5953860d0d29cca99feedfe4ca1540eefae5f69f",
+    "paper/v2/data/rep2_records/task_203_armA_rep2_loose_shard2.json": "95c8dd59c9b604fb2e44ca0bae4950b5e8745d64158616a396e91c9179a98d14",
+    "paper/v2/data/rep2_records/task_203_armA_rep2_loose_shard3.json": "85e7e9278fde8d49450ebe56e7471a6c4ccd5a4d56d87271278d285b66a45457",
+    "paper/v2/data/rep2_records/task_203_armA_rep2_loose_shard4.json": "6c245ef70f0ac3be74fd1d036aad2272e9162edbf60eff69cac946742bdbd2f2",
+    "paper/v2/data/rep2_records/task_203_noxr_rep2_loose_shard1.json": "9c062aca448ae6c28785bfc81a669da2efd6d90dc5dfe9a1f6ddeb027d91b114",
+    "paper/v2/data/rep2_records/task_203_noxr_rep2_loose_shard2.json": "65b2c6accbe332a91de6de9c4376f637741bd17646405a994b8352e244d5dd9f",
+    "paper/v2/data/rep2_records/task_203_noxr_rep2_loose_shard3.json": "8105ba4d94f97b69eb1864b813b71437116759442684520be0599f1a32b47a95",
+    "paper/v2/data/rep2_records/task_203_noxr_rep2_loose_shard4.json": "61193c0d5e1cb1d3e817d67f55950c1cfcd0f743254c86303e5bc98309a95d6a",
+    "paper/v2/data/rep2_records/task_203_armC_rep2_loose_shard1.json": "afd4621de190ef522690013ba7f2236457a9ecceb836a330190aa90dcda2990f",
+    "paper/v2/data/rep2_records/task_203_armC_rep2_loose_shard2.json": "3bd6fc3a0cd78efe48ed7801c8617ebfc9d014fee331b138afbe477fe71e9477",
+    "paper/v2/data/rep2_records/task_203_armC_rep2_loose_shard3.json": "b52095dfc8657e444f250a26ce69e4031cf663687a4dfde5a3733cf23095d5da",
+    "paper/v2/data/rep2_records/task_203_armC_rep2_loose_shard4.json": "c1f441aee260860214a65428b1c3cd78a2c6297cd494c18d8774b06eaf56aadd",
+    "paper/v2/data/rep2_records/task_203_D_rep2_loose_shard1.json": "fe5251a1f0e44cae11c49bcb26699145dfa53424e3b59a3734ac77e8ab082dbc",
+    "paper/v2/data/rep2_records/task_203_D_rep2_loose_shard2.json": "5f9784baf4fd22a2cdaaefe84acc30acdbad3e80309a0c87db73878c91909bda",
+    "paper/v2/data/rep2_records/task_203_D_rep2_loose_shard3.json": "a1d31798200abee527887ef6ecfb92a498b94d2bb3c8f9744bdf74d039f4eace",
+    "paper/v2/data/rep2_records/task_203_D_rep2_loose_shard4.json": "6552112c409b0213e77fa2b3d43e8f7dc0d1c14c3c6b99a9d1785eeab242a14c",
+    "paper/v2/data/rep2_records/task_203_armA_rep2_strict_shard1.json": "fd9367e8367f97292c405ae8009b3b9e1e2842ab89ac0729b60eff818365db27",
+    "paper/v2/data/rep2_records/task_203_armA_rep2_strict_shard2.json": "700b660ad2453a68e4dab85cf992fc6db913fe6b27347976fb7d04b19c1974b2",
+    "paper/v2/data/rep2_records/task_203_armA_rep2_strict_shard3.json": "f470038e24ac49bd7c3841ea9f1bd020dccfe291a31fb107ba7d4e3299c0a97a",
+    "paper/v2/data/rep2_records/task_203_armA_rep2_strict_shard4.json": "4f909bd5e891678ba6fa70c43537f28fc235bfb0294217537edf60cd53422bbe",
+    "paper/v2/data/rep2_records/task_203_noxr_rep2_strict_shard1.json": "8c90b4dc16838cb6a63cc1c57bb34c570bdbbc439befad7119a1243b66c66137",
+    "paper/v2/data/rep2_records/task_203_noxr_rep2_strict_shard2.json": "2d942a535b354823f66bb33f4e82e71f6805348b211916164cf3c22c45d4c8c8",
+    "paper/v2/data/rep2_records/task_203_noxr_rep2_strict_shard3.json": "6a3b8b557b7d4fa87422a3f48ad1126d3594d25912352fd3650badf62c5475ce",
+    "paper/v2/data/rep2_records/task_203_noxr_rep2_strict_shard4.json": "31a740fd2cfe922a9f9db6cd49d20003797994959dc7f151e16e28e44bf5479d",
+    "paper/v2/data/rep2_records/task_203_armC_rep2_strict_shard1.json": "23e0111da0c6eb97c67f87213789ab0a2dccd556e2a881baf596c4fa14bae397",
+    "paper/v2/data/rep2_records/task_203_armC_rep2_strict_shard2.json": "03c1453ecefa1ebd6a7655e7e3eaa35184e5a5c4b30cd0fbe3956030d9e8ec18",
+    "paper/v2/data/rep2_records/task_203_armC_rep2_strict_shard3.json": "8c4e4ebdfebe491953db032da79f8ae7aff4619fbdc4367fc322ee84fb70ffd5",
+    "paper/v2/data/rep2_records/task_203_armC_rep2_strict_shard4.json": "4fb5248504df81e92a14374ea75f54c645a1a7e3de106521ef6397c6c866c949",
+    "paper/v2/data/rep2_records/task_203_D_rep2_strict_shard1.json": "7b5ed56532bc7a54b1e75d954575e13bd52024a9db934447ebe4232d29aa60c8",
+    "paper/v2/data/rep2_records/task_203_D_rep2_strict_shard2.json": "a6ac19eb3bfd9920974fbd32d26521d2c6124ff2480a6a3408b909caa795f00e",
+    "paper/v2/data/rep2_records/task_203_D_rep2_strict_shard3.json": "a19ede935a925f6048e63c53a555ee9089ffaefae4e1627f2407841e85c20b98",
+    "paper/v2/data/rep2_records/task_203_D_rep2_strict_shard4.json": "5b1dad78c92ab026186b2b2ebbc70540c337fa045f8d5e8f6d0262c637a45617",
+    "paper/v2/data/rep2_records/task_205_armA_rep2_loose_shard1.json": "d7d25ee8f1746d24316288b6e01c7079b2a208c9df5d3a48b9d14f9666c8a250",
+    "paper/v2/data/rep2_records/task_205_armA_rep2_loose_shard2.json": "6a7efe66cf09ba2cdf1e37d9a7a23b5f5a3e8d78e4dfc9fe6fad6893f910dc3c",
+    "paper/v2/data/rep2_records/task_205_armA_rep2_loose_shard3.json": "cebcb294277c614631f61a94bfcc900595176da13cb4dc000e7b7b630f479d21",
+    "paper/v2/data/rep2_records/task_205_armA_rep2_loose_shard4.json": "33bd370a3f775156b6a488681eb388d0a29faf5399dc39b66be54e4be45f4c28",
+    "paper/v2/data/rep2_records/task_205_noxr_rep2_loose_shard1.json": "a9faa45c1412ceed8b28f0843411752c6936fc199d6b4cc22594c1137d418503",
+    "paper/v2/data/rep2_records/task_205_noxr_rep2_loose_shard2.json": "3fa047f7dd1da01b7c3d297cdcee3b5bf3e5590a94e487d9183a4781f7ddc99d",
+    "paper/v2/data/rep2_records/task_205_noxr_rep2_loose_shard3.json": "27d4777e731b3eec8fdf4dcd3c8729f9e9c825885531180a1113eb3c41735aca",
+    "paper/v2/data/rep2_records/task_205_noxr_rep2_loose_shard4.json": "9937639c879c1e60641788a56f8ca72b95c1c98494b3ea6822f249429a33879f",
+    "paper/v2/data/rep2_records/task_205_armC_rep2_loose_shard1.json": "82c45a284c5a5a1064eab59e76583451f95c89262f7037ed1776b71670e33641",
+    "paper/v2/data/rep2_records/task_205_armC_rep2_loose_shard2.json": "e984894ebfa5dce40a9503187a30d82d72dec2c260d4163efae79d18b74d704e",
+    "paper/v2/data/rep2_records/task_205_armC_rep2_loose_shard3.json": "685148cc2db26cfba7a03af883e655319e9fb7d143d6ecc62a568e0e8e31311c",
+    "paper/v2/data/rep2_records/task_205_armC_rep2_loose_shard4.json": "3649f9e1f10356432ec3b091bee0724f2a9186fde64808affb0637c32660f7e6",
+    "paper/v2/data/rep2_records/task_205_D_rep2_loose_shard1.json": "5fac115d96559c19484dccd0ee6025dce7a4ccca21e5f08cf7fc36140bd0d69b",
+    "paper/v2/data/rep2_records/task_205_D_rep2_loose_shard2.json": "c08c4f7fb197cd3897a7d7eb103b6de803a1ac6a7c9924165abac139539633ba",
+    "paper/v2/data/rep2_records/task_205_D_rep2_loose_shard3.json": "b38de3dcde64c397a320c47cf990c5f0a9c9ef4a5311e00913d4a26d63bd9721",
+    "paper/v2/data/rep2_records/task_205_D_rep2_loose_shard4.json": "b8c0e5ccf753dc47194f567004ddf27df6934029fda9062bb4a5038c1f0fb79f",
+    "paper/v2/data/rep2_records/task_205_armA_rep2_strict_shard1.json": "5dfe9cffbca8af63e9f4a8c87b78d971a23fc04dc8a3b2260c4ded9ebbb6fe60",
+    "paper/v2/data/rep2_records/task_205_armA_rep2_strict_shard2.json": "cd7d15137f830934c456615c3c4d7dc26c098ee2c9e02788e7ecc64d98d246d3",
+    "paper/v2/data/rep2_records/task_205_armA_rep2_strict_shard3.json": "6e8b9a32c33655ec5aa2c1f41fe42510d566b56237f5aefa70d500bc3713ce9b",
+    "paper/v2/data/rep2_records/task_205_armA_rep2_strict_shard4.json": "7270cea7be6a246e1471b3fd1fcabced185f2f4ba1b6e09d915fa1b96f9238c1",
+    "paper/v2/data/rep2_records/task_205_noxr_rep2_strict_shard1.json": "879acc3fc9b841f75179f4548443e8d2ceb797e4d183a3ead2860e04851673ac",
+    "paper/v2/data/rep2_records/task_205_noxr_rep2_strict_shard2.json": "101c124ae0088b0005cb0d11d3d9432c186ff47617c1fa638dfa737abf6aede7",
+    "paper/v2/data/rep2_records/task_205_noxr_rep2_strict_shard3.json": "8a0838a733ef5335cfb77da5b9f3fbcee2aa4c6d96de25b6f65bf1dedf5c69e8",
+    "paper/v2/data/rep2_records/task_205_noxr_rep2_strict_shard4.json": "b444cb6f06d0f63cde54772c919c37f1013a6e82fdb12ee8a9379a8036f33352",
+    "paper/v2/data/rep2_records/task_205_armC_rep2_strict_shard1.json": "3dcca1cfcb69371528478abc4da278546f61fd538bb815af652c786039a475d4",
+    "paper/v2/data/rep2_records/task_205_armC_rep2_strict_shard2.json": "6b3efb750a0a7c8c5655b8c0656d3692bfc845bedd56b3570edba37456a68e9e",
+    "paper/v2/data/rep2_records/task_205_armC_rep2_strict_shard3.json": "6433d94b9b6c1c0a42a46ecfc3ca0e6af3a97a30cdc2d98434f4c454805fe766",
+    "paper/v2/data/rep2_records/task_205_armC_rep2_strict_shard4.json": "8c12bafab801e06546964a5129ed80a0c81e35e5d24f67f7876d2d8f985508c6",
+    "paper/v2/data/rep2_records/task_205_D_rep2_strict_shard1.json": "3e447edb60ad7503e3fe060aa3498d9eea7e28fca2689280510823135fa36ece",
+    "paper/v2/data/rep2_records/task_205_D_rep2_strict_shard2.json": "1a216c767b277d6d5519df574566ac13763efa34ba29b45823b1719caa60020b",
+    "paper/v2/data/rep2_records/task_205_D_rep2_strict_shard3.json": "65c09a7f6bb4397c31bb7cb71793f8a6aa4c30d4db16efccf097c1a971b08277",
+    "paper/v2/data/rep2_records/task_205_D_rep2_strict_shard4.json": "1454e59008d06b43964239625321bf10e4d6833f7deefeabb54a5c54e530311c",
+    "paper/v2/data/symC_all_records/task_101_symC_all_loose_shard1.json": "d5f4df4897881f1d6bb5df5b1a0b7278591a7e786f78239a57ed09bee5f65541",
+    "paper/v2/data/symC_all_records/task_101_symC_all_loose_shard2.json": "4d44186557e7cc8329280ea46803fa1869ddecc0c1d36823c9eda23b4e402d39",
+    "paper/v2/data/symC_all_records/task_101_symC_all_loose_shard3.json": "eedc9ba73b24c31f20190de891095e52e1e9a4a5bf594c887c234014468933d8",
+    "paper/v2/data/symC_all_records/task_101_symC_all_loose_shard4.json": "860ac14899f203288cdb827fc5b24b54176601ad2e27b01a8580f8cf77f26e76",
+    "paper/v2/data/symC_all_records/task_101_symC_all_strict_shard1.json": "004e2c16e6d28eb3ce5c6ca738052bf92e25ab55af1481cd81f05c296151f0b4",
+    "paper/v2/data/symC_all_records/task_101_symC_all_strict_shard2.json": "06464b53e528b7265fcff1015b2f3b8289b66a5676473322c0ea27119b64b3ab",
+    "paper/v2/data/symC_all_records/task_101_symC_all_strict_shard3.json": "9d090cf3fc78e4abee85dc6f15befc97dba6f11090c811524083910820a27631",
+    "paper/v2/data/symC_all_records/task_101_symC_all_strict_shard4.json": "860ac14899f203288cdb827fc5b24b54176601ad2e27b01a8580f8cf77f26e76",
+    "paper/v2/data/symC_all_records/task_102_symC_all_loose_shard1.json": "e0150faf80a26c8d1258070baa2521527c16314f611536128fc6eef4f783d691",
+    "paper/v2/data/symC_all_records/task_102_symC_all_loose_shard2.json": "2aa9297dba3ac1afd9ec459e0f6cedb1413c10117ad0ad27fbee0934eef23daa",
+    "paper/v2/data/symC_all_records/task_102_symC_all_loose_shard3.json": "1757b1cf129efba9b7341821f65c40bc5f3afcb64cf67563666e8053b5587906",
+    "paper/v2/data/symC_all_records/task_102_symC_all_loose_shard4.json": "0a63f7f2b6ce55e7089effc386800fe23f7d63d4f4113072a34607d9f06d8854",
+    "paper/v2/data/symC_all_records/task_102_symC_all_strict_shard1.json": "c173ea654ed50d7248dace205dc4a14e4dc3710111d32d87327ba8f9cf573ca4",
+    "paper/v2/data/symC_all_records/task_102_symC_all_strict_shard2.json": "cf1492b883540f2c18f4a108cfd817783aa1c9ae51d7f336f1d44d13cf6130da",
+    "paper/v2/data/symC_all_records/task_102_symC_all_strict_shard3.json": "4606349e69054bfca312bcefea378c65771c126cbd0aea0486a0b2f5bd4147b5",
+    "paper/v2/data/symC_all_records/task_102_symC_all_strict_shard4.json": "ca2ef809ef7590cd375efb2e8cff29b6be65db8d207efd149519ab0228db20c3",
+    "paper/v2/data/symC_all_records/task_103_symC_all_loose_shard1.json": "e79c47f187a59704b0f8ef868bbfa3f639f78ba84e30d3e7be329a2955b9ddf8",
+    "paper/v2/data/symC_all_records/task_103_symC_all_loose_shard2.json": "63034abcd0887f433a370cc83dc73674c3c6a25e5083956f6ac1175757f8ad1b",
+    "paper/v2/data/symC_all_records/task_103_symC_all_loose_shard3.json": "9bdae0c870a7161c0a4c77763a9e7b59ff5557ecb9c3f95a1f7d419634540e8d",
+    "paper/v2/data/symC_all_records/task_103_symC_all_loose_shard4.json": "0a60fe5c1a17cf1cdaf519a5a1e55fe956bd8b851fa363808acbed86ebbeec5d",
+    "paper/v2/data/symC_all_records/task_103_symC_all_strict_shard1.json": "a48931aa8087cae04feb6ea4a054912e702ce261d94c237e7e24c945b8d49d39",
+    "paper/v2/data/symC_all_records/task_103_symC_all_strict_shard2.json": "c3c86b8b9dbc65b36420fd43176ac6384f23d90a894ee12dbf770e8945c338ed",
+    "paper/v2/data/symC_all_records/task_103_symC_all_strict_shard3.json": "9c4591e0667b2119bc584ea2a62a73be8a8d4f2b73de6ed2f0be6a0c2c22fe4e",
+    "paper/v2/data/symC_all_records/task_103_symC_all_strict_shard4.json": "f47522baeb34f564087996833f8d3d34e6cad2f26a41967b5c0121c206bd0272",
+    "paper/v2/data/symC_all_records/task_104_symC_all_loose_shard1.json": "209857a0f443a2be6ed262dc26f63090d061ca04d05ddf96a1a946c8ebc0bb6f",
+    "paper/v2/data/symC_all_records/task_104_symC_all_loose_shard2.json": "7c1f1b14453acb0e39ef9910b37f8fec8a818834eac9fa4b5bba1dc2a7da5b59",
+    "paper/v2/data/symC_all_records/task_104_symC_all_loose_shard3.json": "6763760ee1a1e274dbe09ecae04ff880d1c3db85969f2e142b5e7a9c4a643892",
+    "paper/v2/data/symC_all_records/task_104_symC_all_loose_shard4.json": "aceaa1f237a62dceddca78c6c286c34eb670c1f869f1c4e0395d8d6bf417fedc",
+    "paper/v2/data/symC_all_records/task_104_symC_all_strict_shard1.json": "6874dede419c59178a7e3b327eeab96ee83def43e6d6934500bec799597c6f87",
+    "paper/v2/data/symC_all_records/task_104_symC_all_strict_shard2.json": "713e2228bb3c8e7c374463b13fa4ff1e90a076909dd7d9f1ca335dad7d8a1b78",
+    "paper/v2/data/symC_all_records/task_104_symC_all_strict_shard3.json": "fb756f2eaefa0bc04fe4b4fe269da7d46b352a2abda540e76de5f07a8aa2b01a",
+    "paper/v2/data/symC_all_records/task_104_symC_all_strict_shard4.json": "f5e31bdf7c462ad67cd0d44b3941c79557654f6f29f073bc6359ad7ba7fcc868",
+    "paper/v2/data/symC_all_records/task_105_symC_all_loose_shard1.json": "9dab7684adf7ffa992ac0b5e629a8ad09fa693dcb07234f0d73c622b454c57e6",
+    "paper/v2/data/symC_all_records/task_105_symC_all_loose_shard2.json": "1baa05cb8a3652493e95efce79b1393e0aa29c0e1393c713751a673d6b575ee8",
+    "paper/v2/data/symC_all_records/task_105_symC_all_loose_shard3.json": "319f56af8db3fc8b333dd34d02a40d9346fa0b3200577b9fa042ec6dec184cb3",
+    "paper/v2/data/symC_all_records/task_105_symC_all_loose_shard4.json": "ac39dd8c1409cfb3255c9e76e28ed9e7ccc7ad2c9cd33173618abcbf425235cd",
+    "paper/v2/data/symC_all_records/task_105_symC_all_strict_shard1.json": "1ddeaaa9ec576f2d557ffdb1e818e379f9024bfe9d5b6602f221a38cdf709520",
+    "paper/v2/data/symC_all_records/task_105_symC_all_strict_shard2.json": "6e620fe2cd6f4a53984fd9fc224a1ebf7138ae8c34688ad62648ae245c99e350",
+    "paper/v2/data/symC_all_records/task_105_symC_all_strict_shard3.json": "cce58dc8a26b9030bdf6037d4748b583549e3e4f81965261abdf564844fe392f",
+    "paper/v2/data/symC_all_records/task_105_symC_all_strict_shard4.json": "29d8222b1ee24aca345d14c2b96d435ab8278a12f2ac632406747169c10a76e3",
+    "paper/v2/data/symC_all_records/task_106_symC_all_loose_shard1.json": "e918de5f2301f035e33941b2b44a1eb2769de48fb46167a1212e65d27bffc24b",
+    "paper/v2/data/symC_all_records/task_106_symC_all_loose_shard2.json": "7b5b6c95c5685342203fe22e2a29f9937641df3c4239d05c62a0ce927935a3b0",
+    "paper/v2/data/symC_all_records/task_106_symC_all_loose_shard3.json": "b057f0b1368c9ef25a63744d6e94b33692b820a49f78c0396d8d5020137b180a",
+    "paper/v2/data/symC_all_records/task_106_symC_all_loose_shard4.json": "fcd7968ccdc6754c57c7c6ed890ea5b16795a880b087aae6496fe1c8813671f6",
+    "paper/v2/data/symC_all_records/task_106_symC_all_strict_shard1.json": "c9f9763c793f1d4d391a2b7230e020202c62e94556e85f417c7c02d17a066436",
+    "paper/v2/data/symC_all_records/task_106_symC_all_strict_shard2.json": "6c6abd6a91250a3c367a363a79924c8da6381621433ae3d59a093316554893c1",
+    "paper/v2/data/symC_all_records/task_106_symC_all_strict_shard3.json": "1d4d58004b979c11f011dd43b66b4add31bcb1beedbe1884b3d0e6e1de58b4ba",
+    "paper/v2/data/symC_all_records/task_106_symC_all_strict_shard4.json": "905273598f442ca0b632e1e8555335aa1a5656c564d769cbbcfb5c6e13d8a2b5",
+    "paper/v2/data/symC_all_records/task_107_symC_all_loose_shard1.json": "cab9279e4f537caecc7face9160959a4276724288967a48d9dc6b44c8f4d9ec3",
+    "paper/v2/data/symC_all_records/task_107_symC_all_loose_shard2.json": "ecff0972b58b28b5b86f04c21f7d1b1f3a7caa348d1bcfd2f7a455d9e79da4a7",
+    "paper/v2/data/symC_all_records/task_107_symC_all_loose_shard3.json": "9c0f2364d5ca85d157a4c89cc296cfb22a64684b7d9dbdb2e87a829bcb827019",
+    "paper/v2/data/symC_all_records/task_107_symC_all_loose_shard4.json": "384b4ee8d6d9f66ef21e386d8331cc2695fbf487e846c898399d4ec3373208dd",
+    "paper/v2/data/symC_all_records/task_107_symC_all_strict_shard1.json": "11157efa06194d8d2adfcdf388010730b089b3a340c9d8d07072de3a808a5fba",
+    "paper/v2/data/symC_all_records/task_107_symC_all_strict_shard2.json": "316353b4ef3f9b304b45e53d5eb2789d5dddbcdac40ff9433f5bdf443cd9e150",
+    "paper/v2/data/symC_all_records/task_107_symC_all_strict_shard3.json": "dc8cf063bfbd49c0c6039379303f777289728c7b82b3a9420bdb4906cf609e81",
+    "paper/v2/data/symC_all_records/task_107_symC_all_strict_shard4.json": "95546fa2f2e82b128c7411d033d2bc884f21b25d00cd23d0f2056e606ab7318b",
+    "paper/v2/data/symC_all_records/task_108_symC_all_loose_shard1.json": "6fd89d9afdc433d4edff6d7ad2c358741119b10ffbbf98f916aea7227e792ce0",
+    "paper/v2/data/symC_all_records/task_108_symC_all_loose_shard2.json": "039534b302ed477226f95f3340aa400c580aef08f38c94d3f9929a5f3d39c5e5",
+    "paper/v2/data/symC_all_records/task_108_symC_all_loose_shard3.json": "a50181f72dd4f795a48d62a9bc56a109edd69d386a5413e40844fc1344da160d",
+    "paper/v2/data/symC_all_records/task_108_symC_all_loose_shard4.json": "25c3cb647e703b2e33a3b3ef67369ff14ee2003071d5f1d225e406816d4e17e3",
+    "paper/v2/data/symC_all_records/task_108_symC_all_strict_shard1.json": "58d8affdee486f99c40102f3a07d4f9cc588a30106a23767851ad785f9b1f31c",
+    "paper/v2/data/symC_all_records/task_108_symC_all_strict_shard2.json": "381624c072ce108cb83eb4d3644856e873424b52db587dcb964de7efc837816d",
+    "paper/v2/data/symC_all_records/task_108_symC_all_strict_shard3.json": "1e51fdd9b7b2068223a636c9c9cb0445c3ccd4038e623e3e9ab1874561866fae",
+    "paper/v2/data/symC_all_records/task_108_symC_all_strict_shard4.json": "58cbe695a39a284775cb42b36708a719fe246209fc5bd273cd2625ffe316cb46",
+    "paper/v2/data/symC_all_records/task_201_symC_all_loose_shard1.json": "cd9674e493d85d9b2f9a3dbee5f2f8961ccb45db2535838858027b117c71afc0",
+    "paper/v2/data/symC_all_records/task_201_symC_all_loose_shard2.json": "c67a4fdbbe34ce07e657390acae9507e27909858b38ed7248fc85e8b4f6e5a03",
+    "paper/v2/data/symC_all_records/task_201_symC_all_loose_shard3.json": "d4beb9643a0ca4f757a104ac22db785fd4494c85323964df0729637a9dbcf0c6",
+    "paper/v2/data/symC_all_records/task_201_symC_all_loose_shard4.json": "ea2ecd7106551ab437bc9c3030a9de391aacbb3fb12536bfedcdb2c97bbe9cf6",
+    "paper/v2/data/symC_all_records/task_201_symC_all_strict_shard1.json": "9275b7e516b1523dbb516c92071df05e935fa467e3ff8528c7bd86ba9a5a3149",
+    "paper/v2/data/symC_all_records/task_201_symC_all_strict_shard2.json": "1edfbf1aef1062b30aef019e95995527e8d40f2eabcf93fc434a6d4332b7c4b1",
+    "paper/v2/data/symC_all_records/task_201_symC_all_strict_shard3.json": "b84f84b263a37153cc4924d90def403593ad718c92add7c9c5b9ac76fa15b9ae",
+    "paper/v2/data/symC_all_records/task_201_symC_all_strict_shard4.json": "9aab2fff568d82742a941a7b89a4134736262b475b0b013763091e2f5b606285",
+    "paper/v2/data/symC_records/task_202_symC_loose_shard1.json": "3f7e51f4c664fdab17a5f3799baaef1c72cee9ffc647982d8e57ceec791990fd",
+    "paper/v2/data/symC_records/task_202_symC_loose_shard2.json": "6f1daaddeba5ed0752925562f2e61d7793d62635283da768da607b9000d9dc91",
+    "paper/v2/data/symC_records/task_202_symC_loose_shard3.json": "0b542ee697d3feb3eff800703b2fb67c73a29c7cc402d0760cd8eeecfce0c22d",
+    "paper/v2/data/symC_records/task_202_symC_loose_shard4.json": "0c4cbe685a0801a6a660e0f4e8e8c5a026c7292deb4dd3630cdd8d93810bfb4e",
+    "paper/v2/data/symC_records/task_202_symC_strict_shard1.json": "c3070aa5b2977a84fb8f8c2d2ed1aee0c100184e4391fdd38cf5134540407ea3",
+    "paper/v2/data/symC_records/task_202_symC_strict_shard2.json": "b1d782c3a2446377af4649a61e569b51961529cc083eb66b3d4578c2fe99b4cc",
+    "paper/v2/data/symC_records/task_202_symC_strict_shard3.json": "ff967fc0301df32b99c3eacc402f0428fa7024a400ddcd78a934d4675816d317",
+    "paper/v2/data/symC_records/task_202_symC_strict_shard4.json": "077783e98f999e734a9d27bfb5311eaa82c0728ff983ab5bad01bd0a60f53335",
+    "paper/v2/data/symC_all_records/task_203_symC_all_loose_shard1.json": "c127b38404763b5b85bf95906066a00782ef62b3d18ab8d30614635d59900062",
+    "paper/v2/data/symC_all_records/task_203_symC_all_loose_shard2.json": "b99da80754f5a7c2a90704246aa7aa5c25ed35a99389aa9e85e68fd8416a5e7a",
+    "paper/v2/data/symC_all_records/task_203_symC_all_loose_shard3.json": "9b30a73a077f442ed81b2977602f9d3c71eac4b68178c7b1528f08aea64d292d",
+    "paper/v2/data/symC_all_records/task_203_symC_all_loose_shard4.json": "506ea839a27c9d2d3bd57932cde42a506a577d5810d258aa5d4683fe251eea14",
+    "paper/v2/data/symC_all_records/task_203_symC_all_strict_shard1.json": "5aa019379d1fc87c650a743467b0331d5021decb9a0bbb1905d2563ddafcc3e7",
+    "paper/v2/data/symC_all_records/task_203_symC_all_strict_shard2.json": "26e1becd15bc45be3c64efd54c220216e2a3fb00448efda8979eac6584d1a69b",
+    "paper/v2/data/symC_all_records/task_203_symC_all_strict_shard3.json": "10d521d5a9ce00b5235c1028cafe0da727dc45945d53baa58bc3e0c0cf84b6df",
+    "paper/v2/data/symC_all_records/task_203_symC_all_strict_shard4.json": "6bed70c02683c05be1e1abf50879508955e8ad2bc8758bb059c2e94ab522b3a2",
+    "paper/v2/data/symC_records/task_204_symC_loose_shard1.json": "7820588d1e232e69030a92df51d603370c4c8d5de2eaa647e35d6e04c367a427",
+    "paper/v2/data/symC_records/task_204_symC_loose_shard2.json": "5834dfb1d3339ec4cc78013efd5d407792c85bfaef8988d2326ccb94a33be959",
+    "paper/v2/data/symC_records/task_204_symC_loose_shard3.json": "e73726709e121ce6a830d3115dc98207e1d2932e4951ce650e518ca9a54dc2fb",
+    "paper/v2/data/symC_records/task_204_symC_loose_shard4.json": "fff22eb3e1670b0b087d980c2cd4dee946b02c70e0519699bef8b34bfef48be2",
+    "paper/v2/data/symC_records/task_204_symC_strict_shard1.json": "c36d7634dbff5810d3553815a2a65ced0c6f09d118bb7c8f2b24ac578c1aab17",
+    "paper/v2/data/symC_records/task_204_symC_strict_shard2.json": "34743ca1195cdf904de6f5b93ab6575e8a4ac5f80b7765eaa94589b04c7f9ff0",
+    "paper/v2/data/symC_records/task_204_symC_strict_shard3.json": "dce29479d980aab4941dc735ddbe58ecbc1b3d312b39404665d21290e121fe83",
+    "paper/v2/data/symC_records/task_204_symC_strict_shard4.json": "2f4455d1bcf53de27c1dce59142f8645474e081b48fbfadc77283bc3496f404d",
+    "paper/v2/data/symC_all_records/task_205_symC_all_loose_shard1.json": "208867679fa0c1d1d67400f3573c9ed7aa9716e5b25880d4e8408e7d599a1422",
+    "paper/v2/data/symC_all_records/task_205_symC_all_loose_shard2.json": "e252ae27e866b0d021737387d2477476e223c1ac47cbbc278addc787da254545",
+    "paper/v2/data/symC_all_records/task_205_symC_all_loose_shard3.json": "7ffba6b71e0b305caff5456a196ea29113b4593793165ef0146e52a96b773b37",
+    "paper/v2/data/symC_all_records/task_205_symC_all_loose_shard4.json": "2b89527179f29f090416b1a21b2cddaba9e7dca1e5f0a0131b11fe7a3c824b0a",
+    "paper/v2/data/symC_all_records/task_205_symC_all_strict_shard1.json": "d747d81c1ace83397ee690ea28ff16c751464dd6b42d7dda2be83033de9c5af6",
+    "paper/v2/data/symC_all_records/task_205_symC_all_strict_shard2.json": "d12b234a404120370e2a1564a7489488545d499203ad05c31425c5a61b03ab6a",
+    "paper/v2/data/symC_all_records/task_205_symC_all_strict_shard3.json": "e4ff7499c6fec65e602dc699363f51d4980c0eac80008222c29e5d06d1b69a06",
+    "paper/v2/data/symC_all_records/task_205_symC_all_strict_shard4.json": "496fce8a9dc8de0d294ead3d906fe9e92cf02b6e7c3e9d21ca58435810356f2b",
+    "paper/v2/data/symC_all_records/task_206_symC_all_loose_shard1.json": "216b930a509f30f5465841a65ce50fb5a54418224afa3160af0aff256a68ad8b",
+    "paper/v2/data/symC_all_records/task_206_symC_all_loose_shard2.json": "69d0a981ba6c4fcde775a7c987178a8593f375d079aa00dae3d62611417a2c06",
+    "paper/v2/data/symC_all_records/task_206_symC_all_loose_shard3.json": "91d3b1f05e6898c21b455f0420d6d8e5b63602bada367ff83fb4b7bb84355d8e",
+    "paper/v2/data/symC_all_records/task_206_symC_all_loose_shard4.json": "7f4b826136b1ec17c56f646afe0d12e72998bc5105ef84a00d3eb80790fa9d7c",
+    "paper/v2/data/symC_all_records/task_206_symC_all_strict_shard1.json": "79c743c6edfc4708a95c511e4333e3c59da0464992800da50f5713061d1fe1ce",
+    "paper/v2/data/symC_all_records/task_206_symC_all_strict_shard2.json": "61c38b1d0ee1a7044a33e56e8f4be094035b5c5d6000a2d0e94902e251c0b841",
+    "paper/v2/data/symC_all_records/task_206_symC_all_strict_shard3.json": "3fd5ca646a66516d599c7f782a9788b492cdae0a5759d28e37c1822379acefe2",
+    "paper/v2/data/symC_all_records/task_206_symC_all_strict_shard4.json": "f38abc99d0306901ed0f9b4d018cd9a21cbae9433a38c884f38b1e2c2fcf40d0"
+  },
+  "qed_offline_attempts": {
+    "attempts": 8000,
+    "rules": 40,
+    "rules_with_execution": 11,
+    "n_exec": 892,
+    "n_up": 377,
+    "n_down": 515,
+    "errors": {
+      "AttributeError: 'NoneType' object has no attribute 'invoke'": 5994,
+      "ValueError: Rule made no structural change": 1071,
+      "ValueError: Disconnected, radical or dummy-atom output": 37,
+      "KekulizeException: Can't kekulize mol.  Unkekulized atoms: 2": 1,
+      "KekulizeException: Can't kekulize mol.  Unkekulized atoms: 0": 3,
+      "KekulizeException: Can't kekulize mol.  Unkekulized atoms: 1": 2
+    }
+  }
+}

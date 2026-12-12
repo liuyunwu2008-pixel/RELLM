@@ -1,0 +1,266 @@
+[
+  {
+    "letter": "a",
+    "task": 101,
+    "molecules": [
+      {
+        "stage": "x_in",
+        "smiles": "N#Cc1c(NCc2ccccc2)nc(-c2ccccn2)nc1-c1cccc(C(F)(F)F)c1",
+        "value": [
+          4.4034
+        ],
+        "properties": [
+          "logp"
+        ],
+        "formula": "C24H16F3N5",
+        "heavy_atoms": 32
+      },
+      {
+        "stage": "x_1",
+        "smiles": "N#Cc1c(NCC2COC2)nc(-c2ccccn2)nc1-c1cccc(C(F)(F)F)c1",
+        "value": [
+          4.1544
+        ],
+        "properties": [
+          "logp"
+        ],
+        "formula": "C21H16F3N5O",
+        "heavy_atoms": 30
+      },
+      {
+        "stage": "x_out",
+        "smiles": "N#Cc1c(NCC2COC2)nc(-c2ccccn2)nc1-c1cc(C(F)(F)F)ccc1O",
+        "value": [
+          3.86
+        ],
+        "properties": [
+          "logp"
+        ],
+        "formula": "C21H16F3N5O2",
+        "heavy_atoms": 31
+      }
+    ]
+  },
+  {
+    "letter": "b",
+    "task": 103,
+    "molecules": [
+      {
+        "stage": "x_in",
+        "smiles": "Cc1ccc(NC(=O)c2cc3ccccc3oc2=O)c([N+](=O)[O-])c1",
+        "value": [
+          0.4523
+        ],
+        "properties": [
+          "qed"
+        ],
+        "formula": "C17H12N2O5",
+        "heavy_atoms": 24
+      },
+      {
+        "stage": "x_1",
+        "smiles": "O=C(Nc1ccncc1[N+](=O)[O-])c1cc2ccccc2oc1=O",
+        "value": [
+          0.4507
+        ],
+        "properties": [
+          "qed"
+        ],
+        "formula": "C15H9N3O5",
+        "heavy_atoms": 23
+      },
+      {
+        "stage": "x_out",
+        "smiles": "O=C(Nc1ccncc1[N+](=O)[O-])c1cc2ccncc2oc1=O",
+        "value": [
+          0.5757
+        ],
+        "properties": [
+          "qed"
+        ],
+        "formula": "C14H8N4O5",
+        "heavy_atoms": 23
+      }
+    ]
+  },
+  {
+    "letter": "c",
+    "task": 106,
+    "molecules": [
+      {
+        "stage": "x_in",
+        "smiles": "CC1CCC(N(C(=O)CCc2ccsc2)C2CC2)CC1",
+        "value": [
+          20.31
+        ],
+        "properties": [
+          "tpsa"
+        ],
+        "formula": "C17H25NOS",
+        "heavy_atoms": 20
+      },
+      {
+        "stage": "x_1",
+        "smiles": "CC1CCN(N(C(=O)CCc2ccsc2)C2CC2)CC1",
+        "value": [
+          23.55
+        ],
+        "properties": [
+          "tpsa"
+        ],
+        "formula": "C16H24N2OS",
+        "heavy_atoms": 20
+      },
+      {
+        "stage": "x_out",
+        "smiles": "CC1CCN(N(C(=O)CCc2cncs2)C2CC2)CC1",
+        "value": [
+          36.44
+        ],
+        "properties": [
+          "tpsa"
+        ],
+        "formula": "C15H23N3OS",
+        "heavy_atoms": 20
+      }
+    ]
+  },
+  {
+    "letter": "d",
+    "task": 108,
+    "molecules": [
+      {
+        "stage": "x_in",
+        "smiles": "CCOC(=O)c1c(NC(=O)CC(C)C)sc2c1CC[C@@H](C)C2",
+        "value": [
+          1.0
+        ],
+        "properties": [
+          "hbd"
+        ],
+        "formula": "C17H25NO3S",
+        "heavy_atoms": 22
+      },
+      {
+        "stage": "x_1",
+        "smiles": "CCOC(=O)c1c(NC(O)CC(C)C)sc2c1CC[C@@H](C)C2",
+        "value": [
+          2.0
+        ],
+        "properties": [
+          "hbd"
+        ],
+        "formula": "C17H27NO3S",
+        "heavy_atoms": 22
+      },
+      {
+        "stage": "x_out",
+        "smiles": "CC(C)CC(O)Nc1sc2c(c1C(=O)OCCN)CC[C@@H](C)C2",
+        "value": [
+          3.0
+        ],
+        "properties": [
+          "hbd"
+        ],
+        "formula": "C17H28N2O3S",
+        "heavy_atoms": 23
+      }
+    ]
+  },
+  {
+    "letter": "e",
+    "task": 202,
+    "molecules": [
+      {
+        "stage": "x_in",
+        "smiles": "COc1cc(C#N)c(NC(=O)CN2CCN(c3ccc(F)cc3)CC2)cc1OC",
+        "value": [
+          0.7345,
+          6.0
+        ],
+        "properties": [
+          "logp",
+          "hba"
+        ],
+        "formula": "C21H23FN4O3",
+        "heavy_atoms": 29
+      },
+      {
+        "stage": "x_1",
+        "smiles": "COc1cc(C#N)c(NC(=O)CN2CCN(c3ccnc(F)c3)CC2)cc1OC",
+        "value": [
+          1.8703,
+          7.0
+        ],
+        "properties": [
+          "logp",
+          "hba"
+        ],
+        "formula": "C20H22FN5O3",
+        "heavy_atoms": 29
+      },
+      {
+        "stage": "x_out",
+        "smiles": "COc1cc(C#N)c(NC(=O)CN2CCN(c3ccnc(F)c3)CC2)c(CN)c1OC",
+        "value": [
+          1.329,
+          8.0
+        ],
+        "properties": [
+          "logp",
+          "hba"
+        ],
+        "formula": "C21H25FN6O3",
+        "heavy_atoms": 31
+      }
+    ]
+  },
+  {
+    "letter": "f",
+    "task": 204,
+    "molecules": [
+      {
+        "stage": "x_in",
+        "smiles": "CCOc1ccc(NC(=O)CN2C(=O)[C@@H](C)N(c3ccc(C)cc3)C2=O)cc1OC",
+        "value": [
+          1.4574,
+          1.0
+        ],
+        "properties": [
+          "logp",
+          "hbd"
+        ],
+        "formula": "C22H25N3O5",
+        "heavy_atoms": 30
+      },
+      {
+        "stage": "x_1",
+        "smiles": "CCOc1ccc(NC(=O)CC2(NC)C(=O)[C@@H](C)N(c3ccc(C)cc3)C2=O)cc1OC",
+        "value": [
+          2.6935,
+          2.0
+        ],
+        "properties": [
+          "logp",
+          "hbd"
+        ],
+        "formula": "C24H29N3O5",
+        "heavy_atoms": 32
+      },
+      {
+        "stage": "x_out",
+        "smiles": "CCOc1ccc(NC(=O)CC2(NC)C(=O)[C@@H](C)N(c3ccc(C)cc3)C2=O)c(N)c1OC",
+        "value": [
+          2.2757,
+          3.0
+        ],
+        "properties": [
+          "logp",
+          "hbd"
+        ],
+        "formula": "C24H30N4O5",
+        "heavy_atoms": 33
+      }
+    ]
+  }
+]

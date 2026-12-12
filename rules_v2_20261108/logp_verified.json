@@ -1,0 +1,1114 @@
+{
+  "rules": [
+    {
+      "id": "R1",
+      "edit_op": "+Cl@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding Cl at para increases nonpolar surface and polarizability without adding an H-bond donor or conventional acceptor, increasing logP. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R2",
+      "edit_op": "+Br@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding Br at meta increases atomic size, nonpolar surface, and polarizability without adding conventional H-bonding sites, increasing logP. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R3",
+      "edit_op": "+CF3@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CF3 at para introduces bulky fluorinated surface without conventional H-bonding sites; its hydrophobic contribution increases logP despite strong inductive electron withdrawal. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R4",
+      "edit_op": "+CH3@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CH3 at ortho increases hydrocarbon surface and steric bulk without increasing TPSA or H-bonding capacity, increasing logP. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R5",
+      "edit_op": "replace: pyridine → benzene",
+      "smarts_trigger": [
+        "n1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing pyridine with benzene exchanges an H-bond-accepting ring nitrogen for CH, reducing polarity and increasing hydrophobic surface, which increases neutral-species logP. ([sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S0223523416308911?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R6",
+      "edit_op": "transform: OH → OCH3",
+      "smarts_trigger": [
+        "[#6]-[OX2H1]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting OH to OCH3 removes an H-bond donor and adds methyl surface while retaining an oxygen acceptor, reducing hydration relative to hydrophobic surface and increasing logP. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R7",
+      "edit_op": "transform: CONH2 → COOCH3",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[NX3H2]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing CONH2 with COOCH3 removes the amide H-bond donor and adds methyl surface; reduced donor-mediated hydration and greater nonpolar surface increase logP. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R8",
+      "edit_op": "ring_fusion: benzene",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusing a benzene ring adds rigid, polarizable aromatic carbon surface without additional heteroatom H-bonding sites, increasing the hydrophobic contribution to logP. ([pubs.acs.org](https://pubs.acs.org/doi/10.1021/ci990307l?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R9",
+      "edit_op": "ring_expansion",
+      "smarts_trigger": [
+        "C1CCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Expanding cyclopentane to cyclohexane adds a CH2 unit and nonpolar surface without increasing TPSA or H-bonding capacity, increasing logP. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R11",
+      "edit_op": "+OH@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding OH at para introduces a phenolic H-bond donor and oxygen acceptor, increasing TPSA and water interactions, which decreases logP. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R12",
+      "edit_op": "+NH2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding NH2 at meta introduces an H-bond donor and an aniline nitrogen acceptor, increasing polar surface and hydration, which decreases neutral-species logP. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R13",
+      "edit_op": "+COOH@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding COOH at para increases TPSA and introduces a carboxylic-acid H-bond donor and carbonyl acceptor, supporting decreased neutral-species logP; the magnitude is context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R14",
+      "edit_op": "replace: benzene → pyridine",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing benzene with pyridine exchanges a ring CH for an H-bond-accepting nitrogen, increasing polarity and hydration while reducing hydrocarbon surface, decreasing logP. ([sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S0223523416308911?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R15",
+      "edit_op": "replace: benzene → pyrimidine",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing benzene with pyrimidine introduces two H-bond-accepting ring nitrogens in place of CH groups, increasing polar surface and reducing hydrophobic surface, decreasing logP. ([sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S0223523416308911?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R17",
+      "edit_op": "transform: CF3 → F",
+      "smarts_trigger": [
+        "[CX4](F)(F)F"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CF3 with F removes the bulky trifluoromethyl carbon and two fluorines, reducing hydrophobic surface without introducing conventional H-bonding sites, decreasing logP. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R19",
+      "edit_op": "ring_contraction",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Contracting cyclohexane to cyclopentane removes a CH2 unit and nonpolar surface while preserving H-bonding capacity, decreasing the hydrocarbon contribution to logP. ([pubs.acs.org](https://pubs.acs.org/doi/10.1021/ci990307l?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R25",
+      "edit_op": "replace: furan → thiophene",
+      "smarts_trigger": [
+        "o1cccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing furan with thiophene substitutes a larger, more polarizable sulfur atom for oxygen, increasing dispersive interactions with the organic phase and weakening oxygen-type hydration; these changes favor higher logP. ([pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov/compound/8029?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R29",
+      "edit_op": "transform: C(CH3)3 → CH3",
+      "smarts_trigger": [
+        "[CX4H0]([CX4H3])([CX4H3])[CX4H3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing C(CH3)3 with CH3 removes three carbons and substantial hydrophobic bulk without removing polar functionality, reducing nonpolar surface and favoring decreased logP. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R35",
+      "edit_op": "+CH3@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CH3 at the alpha position of cyclohexane increases nonpolar surface area and steric bulk without adding HBD or HBA sites, increasing logP. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7610969/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R36",
+      "edit_op": "replace: morpholine → piperidine",
+      "smarts_trigger": [
+        "O1CCNCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing morpholine with piperidine exchanges an ether oxygen for CH2, removing an HBA and adding nonpolar surface area; this increases neutral-species logP. ([pubs.rsc.org](https://pubs.rsc.org/en/content/articlehtml/2024/md/d4md00160e?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R37",
+      "edit_op": "replace: furan → thiophene",
+      "smarts_trigger": [
+        "c1ccoc1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing furan with thiophene introduces a larger, more polarizable sulfur atom with weaker hydrogen-bond acceptance than the ether oxygen, favoring partitioning into octanol and increasing logP. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7610969/?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R38",
+      "edit_op": "transform: SO2CH3 → SCH3",
+      "smarts_trigger": [
+        "[SX4](=[OX1])(=[OX1])[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting SO2CH3 to SCH3 removes both sulfone oxygens and their strong hydrogen-bond acceptance, reducing polar hydration and increasing logP despite the smaller group size. ([pubs.rsc.org](https://pubs.rsc.org/en/content/articlehtml/2024/md/d4md00160e?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "pass(2/2)"
+    },
+    {
+      "id": "R39",
+      "edit_op": "ring_fusion: benzene",
+      "smarts_trigger": [
+        "c1ccsc1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusing benzene onto thiophene produces benzothiophene, adding nonpolar aromatic surface and polarizability without additional HBD or HBA sites, increasing logP. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7610969/?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R40",
+      "edit_op": "ring_expansion",
+      "smarts_trigger": [
+        "C1CCC1"
+      ],
+      "direction": "increase",
+      "rationale": "A hydrocarbon ring_expansion of cyclobutane, such as CH2 insertion to form cyclopentane, increases nonpolar surface area without adding hydrogen-bonding sites, increasing logP. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7610969/?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R41",
+      "edit_op": "+COOH@alpha",
+      "smarts_trigger": [
+        "C1CCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding COOH at the alpha position of cyclopentane introduces a carbonyl HBA and an OH HBD, increasing polar hydration and decreasing neutral-species logP; acid ionization additionally lowers logD at pH above its pKa. ([pubs.rsc.org](https://pubs.rsc.org/en/content/articlehtml/2024/md/d4md00160e?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R42",
+      "edit_op": "replace: piperidine → piperazine",
+      "smarts_trigger": [
+        "N1CCCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing piperidine with piperazine exchanges CH2 for a second nitrogen, adding an HBA in the neutral form and reducing nonpolar surface area, decreasing neutral-species logP. ([pubs.rsc.org](https://pubs.rsc.org/en/content/articlehtml/2024/md/d4md00160e?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R43",
+      "edit_op": "replace: cyclohexane → tetrahydropyran",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing cyclohexane with tetrahydropyran exchanges CH2 for an ether oxygen, adding an HBA and increasing polarity while reducing hydrocarbon surface area, decreasing logP. ([pubs.rsc.org](https://pubs.rsc.org/en/content/articlehtml/2024/md/d4md00160e?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R44",
+      "edit_op": "replace: thiophene → thiazole",
+      "smarts_trigger": [
+        "c1ccsc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing thiophene with thiazole exchanges an aromatic CH for a ring nitrogen, adding an HBA and increasing polar hydration while reducing nonpolar surface area, decreasing logP. ([pubs.rsc.org](https://pubs.rsc.org/en/content/articlehtml/2024/md/d4md00160e?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R45",
+      "edit_op": "transform: C≡N → C(=O)NH2",
+      "smarts_trigger": [
+        "[CX2]#[NX1]"
+      ],
+      "direction": "decrease",
+      "rationale": "Converting C≡N to C(=O)NH2 introduces an NH2 HBD and replaces the nitrile acceptor with a more strongly hydrated carbonyl acceptor, increasing polarity and decreasing logP. ([pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36282210/?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R46",
+      "edit_op": "transform: CF3 → CH3",
+      "smarts_trigger": [
+        "[CX4](F)(F)F"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CF3 with the smaller CH3 reduces fluorinated nonpolar surface and decreases logP in the intended context; the effect is context-dependent because removing CF3 also changes inductive effects on neighboring polar groups. ([pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/30411895/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R48",
+      "edit_op": "+Br@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding Br at para increases atomic size, polarizability, and nonpolar surface without adding conventional HBD/HBA sites, favoring partition into octanol and increasing logp. ([virtualchemistry.org](https://www.virtualchemistry.org/molecule.php?filename=bromobenzene.sdf&utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R49",
+      "edit_op": "+CF3@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CF3 at meta introduces a bulky, inductively electron-withdrawing fluorinated group without conventional HBD/HBA sites; its added hydrophobic volume increases logp despite the polarity of its C–F bonds. ([pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov/compound/benzotrifluoride?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R50",
+      "edit_op": "+phenyl@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding phenyl at para expands nonpolar aromatic surface and polarizable carbon volume without increasing TPSA or adding HBD/HBA sites, increasing logp through greater affinity for the octanol phase. ([pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov/compound/Biphenyl?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R52",
+      "edit_op": "transform: CONH2 → COOCH3",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[NX3;H2;+0]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting CONH2 to COOCH3 replaces a primary amide with a methyl ester, eliminating the NH2 HBD site, lowering TPSA, and adding nonpolar methyl surface. These changes favor octanol partition and increase logp despite the additional ester HBA site. ([pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov/compound/Methyl-Benzoate?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R53",
+      "edit_op": "ring_fusion: benzene",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusing an additional benzene ring expands the rigid, nonpolar aromatic surface without introducing HBD/HBA sites or increasing TPSA, increasing logp through greater hydrophobic surface and dispersion interactions. ([pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov/compound/Naphthalene?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R54",
+      "edit_op": "+CONH2@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding CONH2 at para introduces a polar primary amide with a carbonyl HBA and an NH2 HBD site, increasing TPSA and hydrogen bonding with water. This increased hydration lowers logp relative to the corresponding unsubstituted aryl position. ([pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/17985865/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R55",
+      "edit_op": "+SO2NH2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding SO2NH2 at meta introduces two strongly polar sulfonyl oxygens and an NH2 HBD site, increasing TPSA and water hydrogen bonding. These polar contributions outweigh the added group size and decrease logp for the neutral molecule. ([pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov/compound/Benzenesulfonamide?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R56",
+      "edit_op": "replace: cyclohexane → 1,4-dioxane",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing cyclohexane with 1,4-dioxane exchanges two ring CH2 units for ether oxygens, introducing two HBA sites and increasing TPSA while reducing nonpolar carbon surface. Stronger hydration of the 1,4-dioxane ring decreases logp. ([pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov/compound/1_4-dioxane?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R57",
+      "edit_op": "transform: C(CH3)3 → CH3",
+      "smarts_trigger": [
+        "[CX4]([CH3])([CH3])[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing C(CH3)3 with CH3 removes three carbons and substantially reduces steric bulk and nonpolar surface without adding or removing HBD/HBA sites. The smaller CH3 group contributes less hydrophobic surface, decreasing logp. ([pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/17985865/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R60",
+      "edit_op": "replace: tetrahydrofuran → thiolane",
+      "smarts_trigger": [
+        "O1CCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing tetrahydrofuran with thiolane exchanges ether oxygen for larger, more polarizable thioether sulfur with weaker hydrogen-bond basicity; reduced hydration and increased dispersive interactions favor higher logP. ([rcastoragev2.blob.core.windows.net](https://rcastoragev2.blob.core.windows.net/8ce7c9463b7377d3bbf8b5f28d4e4985/jm4c03045.pdf))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R61",
+      "edit_op": "transform: OCH3 → SCH3",
+      "smarts_trigger": [
+        "[OX2;H0]-[CH3]"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing OCH3 with SCH3 introduces larger, more polarizable sulfur and weakens hydrogen-bond acceptance relative to the ether oxygen, providing a mechanistic basis for reduced aqueous hydration and increased logP. ([rcastoragev2.blob.core.windows.net](https://rcastoragev2.blob.core.windows.net/8ce7c9463b7377d3bbf8b5f28d4e4985/jm4c03045.pdf))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R62",
+      "edit_op": "ring_fusion: benzene",
+      "smarts_trigger": [
+        "c1ccoc1"
+      ],
+      "direction": "increase",
+      "rationale": "Fusing benzene onto the triggered furan adds nonpolar aromatic surface without adding HBD or HBA sites, providing a mechanistic basis for increased logP through a larger hydrophobic surface relative to the retained polar functionality. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R64",
+      "edit_op": "replace: thiophene → 1,3,4-oxadiazole",
+      "smarts_trigger": [
+        "c1ccsc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing thiophene with 1,3,4-oxadiazole removes two ring CH sites and introduces an oxygen and two nitrogen atoms in place of sulfur, increasing polar functionality and hydrogen-bond acceptance; the mechanistic expectation is stronger hydration and decreased logP. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R65",
+      "edit_op": "transform: SCH3 → S(=O)(=O)CH3",
+      "smarts_trigger": [
+        "[SX2;H0]-[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Oxidizing SCH3 to S(=O)(=O)CH3 introduces two strongly polarized S=O bonds and two oxygen HBA sites, increasing polar surface and aqueous hydration and thereby decreasing logP. ([rcastoragev2.blob.core.windows.net](https://rcastoragev2.blob.core.windows.net/8ce7c9463b7377d3bbf8b5f28d4e4985/jm4c03045.pdf))",
+      "confidence": 5,
+      "_verify": "pass(2/2)"
+    },
+    {
+      "id": "R66",
+      "edit_op": "transform: CHO → C(=O)NH2",
+      "smarts_trigger": [
+        "[#6]-[CX3H1]=[OX1]",
+        "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CHO with C(=O)NH2 creates a primary amide with an NH2 HBD site and a carbonyl HBA, increasing polar surface and hydrogen bonding with water; the mechanistic expectation is decreased logP. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(2/2)"
+    },
+    {
+      "id": "R67",
+      "edit_op": "transform: C(CH3)3 → CH3",
+      "smarts_trigger": [
+        "[CX4;H0]([CH3])([CH3])[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing C(CH3)3 with CH3 removes three carbons and substantial nonpolar bulk without removing polar functionality, providing a mechanistic basis for decreased logP through reduced hydrophobic surface. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R69",
+      "edit_op": "+Cl@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding Cl at the ortho position increases polarizable, non-hydrogen-bonding surface without adding an HBD or conventional HBA. The added Cl favors partitioning into octanol, increasing logp.",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R70",
+      "edit_op": "+CH2CH3@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CH2CH3 at the para position increases nonpolar hydrocarbon surface and molecular volume without adding HBDs, HBAs, or TPSA. This ethyl group strengthens hydrophobic partitioning into octanol and increases logp.",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R71",
+      "edit_op": "transform: OH → OCH3",
+      "smarts_trigger": [
+        "[CX4]-[OX2H1]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting OH to OCH3 removes an H-bond donor while retaining an oxygen H-bond acceptor and adding a nonpolar methyl group. Reduced hydrogen-bond donation to water and increased hydrocarbon surface increase logp.",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R72",
+      "edit_op": "+CN@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding CN at the para position introduces an electron-withdrawing nitrile with an H-bond acceptor and a strong dipole, increasing polar surface and water interactions that favor decreased logp. The net logp effect of CN substitution is context-dependent because the nitrile also adds molecular surface.",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R73",
+      "edit_op": "+C(=O)NH2@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding C(=O)NH2 at the ortho position introduces a primary amide with a carbonyl H-bond acceptor and NH2 H-bond donation, increasing TPSA and hydration. These added polar interactions decrease logp; the effect is context-dependent when neighboring groups support intramolecular hydrogen bonding.",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R75",
+      "edit_op": "replace: naphthalene → benzene",
+      "smarts_trigger": [
+        "c1ccc2ccccc2c1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing naphthalene with benzene removes one fused aromatic ring, reducing nonpolar surface area, molecular volume, and polarizability without adding HBDs or HBAs. The smaller benzene ring system has less hydrophobic surface available for octanol partitioning, decreasing logp.",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R80",
+      "edit_op": "+morpholin-4-yl@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding morpholin-4-yl at the para position introduces an ether oxygen and an amine nitrogen, increasing polar surface area and H-bond-accepting capacity; the assigned logP decrease follows when these hydration contributions outweigh the added methylene surface. This balance is context-dependent because direct aryl attachment changes nitrogen lone-pair delocalization and basicity. ([discovery.dundee.ac.uk](https://discovery.dundee.ac.uk/ws/files/10316408/acs_2Ejmedchem_2E6b00723.pdf))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R83",
+      "edit_op": "transform: CF3 → F",
+      "smarts_trigger": [
+        "[CX4H0](F)(F)F"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CF3 with F removes a carbon and two fluorine atoms, substantially reducing substituent size and solvent-exposed lipophilic surface, supporting the assigned logP decrease. The effect is context-dependent because the change in inductive withdrawal also alters nearby H-bonding and ionization. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R84",
+      "edit_op": "transform: C(CH3)3 → CH3",
+      "smarts_trigger": [
+        "[CX4H0]([CH3X4])([CH3X4])[CH3X4]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing C(CH3)3 with CH3 removes three carbons and markedly reduces steric bulk and nonpolar surface without adding H-bonding functionality; the smaller hydrocarbon contribution supports a decrease in logP. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R85",
+      "edit_op": "transform: CHO → CH2OH",
+      "smarts_trigger": [
+        "[CX3H1](=[OX1])",
+        "C[C@H](CCC(=O)NCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C"
+      ],
+      "direction": "decrease",
+      "rationale": "Reducing CHO to CH2OH converts an aldehyde H-bond acceptor into an alcohol with both H-bond-donating and accepting capacity; stronger aqueous hydrogen bonding supports the assigned logP decrease. The net effect is context-dependent because carbonyl dipolarity and intramolecular hydrogen bonding also change. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(2/2)"
+    },
+    {
+      "id": "R86",
+      "edit_op": "+cyclopropyl@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding cyclopropyl at meta introduces three carbons of nonpolar surface without adding HBD or HBA sites, increasing dispersion interactions and favoring octanol partitioning, which increases logP. ([pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov/compound/Cyclopropylbenzene?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R87",
+      "edit_op": "+SCH3@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding SCH3 at para introduces nonpolar methyl surface and polarizable thioether sulfur without adding an HBD; the increased hydrophobic surface and dispersion interactions favor octanol partitioning and increase logP. ([pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov/compound/Thioanisole?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R88",
+      "edit_op": "+Si(CH3)3@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding Si(CH3)3 at meta introduces a bulky substituent with three methyl groups and no conventional HBD or HBA sites, increasing nonpolar surface and favoring octanol partitioning, which increases logP. ([pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/23214428/?utm_source=openai))",
+      "confidence": 2,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R89",
+      "edit_op": "transform: OH → OCH3",
+      "smarts_trigger": [
+        "[C;X4]-[O;X2;H1]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting OH to OCH3 removes an HBD while retaining the oxygen HBA and adding nonpolar methyl surface, reducing hydrogen-bond donation to water and increasing logP; the magnitude is context-dependent. ([pubs.rsc.org](https://pubs.rsc.org/en/content/articlelanding/2015/md/c5md00309a?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R91",
+      "edit_op": "+C(=O)NH2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding C(=O)NH2 at meta introduces a carbonyl HBA and an NH2 HBD, increasing polar surface and hydrogen bonding with water, which decreases logP. ([pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov/compound/Benzamide?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R92",
+      "edit_op": "replace: cyclopentane → pyrrolidin-2-one",
+      "smarts_trigger": [
+        "C1CCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing cyclopentane with pyrrolidin-2-one reduces hydrocarbon surface and introduces a strongly polar lactam carbonyl HBA, increasing hydration and decreasing logP. The pyrrolidin-2-one NH also supplies an HBD when its nitrogen is unsubstituted. ([pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov/compound/pyrrolidone?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R93",
+      "edit_op": "transform: CF3 → F",
+      "smarts_trigger": [
+        "[C;X4](F)(F)F"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing CF3 with F removes the bulky fluorinated carbon substituent and reduces hydrophobic volume and surface while retaining a polar C–F bond, decreasing logP; electronic effects on nearby groups make the magnitude context-dependent. ([pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov/summary/summary.cgi?cid=10008&utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R94",
+      "edit_op": "transform: C(CH3)3 → CH3",
+      "smarts_trigger": [
+        "[C;X4;H0]([CH3])([CH3])[CH3]"
+      ],
+      "direction": "decrease",
+      "rationale": "Replacing C(CH3)3 with CH3 removes three carbons and substantial steric bulk without adding polar functionality, reducing nonpolar surface and dispersion interactions with octanol, which decreases logP. ([sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S0960894X18307479?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R97",
+      "edit_op": "+CC(C)C@alpha",
+      "smarts_trigger": [
+        "C1CCCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CC(C)C (isobutyl) at the alpha position of cyclohexane adds four carbons of nonpolar surface without introducing HBD or HBA sites, favoring increased logP. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R99",
+      "edit_op": "+*N1CCCCC1@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *N1CCCCC1 (piperidin-1-yl) at meta introduces five aliphatic carbons and one tertiary amine HBA, with no HBD. The ring's added nonpolar surface favors increased neutral-species logP; the magnitude is context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R102",
+      "edit_op": "+*C1CCN(C)CC1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C1CCN(C)CC1 (1-methylpiperidin-4-yl) at para contributes six aliphatic carbons alongside one tertiary amine HBA. The added nonpolar ring and methyl surface favor increased neutral-species logP; the net effect is context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R103",
+      "edit_op": "+*C(=O)CCl@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)CCl (chloroacetyl) at meta introduces a polar carbonyl HBA together with chloromethyl surface and chlorine polarizability. The latter contributions favor increased logP, although competition with carbonyl hydration makes the net effect context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 2,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R104",
+      "edit_op": "+CF3@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding CF3 (trifluoromethyl) at ortho increases molecular volume and weakly hydrated fluorinated surface without adding conventional HBD or HBA sites, favoring increased logP despite strong inductive electron withdrawal. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R107",
+      "edit_op": "+*CCCCCC(=O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CCCCCC(=O)O, a (CH2)5COOH side chain, at para introduces five nonpolar methylene groups alongside one carboxylic acid. The extended hydrocarbon surface favors increased neutral-species logP despite hydration of the acid group. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R108",
+      "edit_op": "+*C(=O)CCl@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)CCl (chloroacetyl) at para adds chloromethyl surface and chlorine polarizability, favoring increased logP. The carbonyl adds an HBA and dipole that oppose this increase, making the net effect context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 2,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R110",
+      "edit_op": "+*CCCO@alpha",
+      "smarts_trigger": [
+        "C1CCCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CCCO (3-hydroxypropyl) introduces three aliphatic carbons and a terminal alcohol HBD/HBA. Increased hydrocarbon surface favors increased logP, but opposing alcohol hydration makes this direction context-dependent. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R112",
+      "edit_op": "+*C(O)C(=O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding *C(O)C(=O)O, a CH(OH)COOH side chain, at para introduces an alcohol and a carboxylic acid. Their two HBD sites, alcohol HBA, and carbonyl HBA increase polar hydration, favoring decreased neutral-species logP. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R114",
+      "edit_op": "+*CN@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding *CN (aminomethyl, CH2NH2) at para introduces a primary amine HBD/HBA. Stronger hydrogen bonding with water favors decreased neutral-species logP despite the added methylene surface. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 5,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R120",
+      "edit_op": "+*[C@H]1CCCO1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *[C@H]1CCCO1 introduces a tetrahydrofuran-2-yl ring with four saturated carbons and one ether HBA. Fragment-based inference supports increased logP when its added hydrocarbon surface outweighs hydration of the ether oxygen. ([rdkit.org](https://rdkit.org/docs/source/rdkit.Chem.Crippen.html?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R121",
+      "edit_op": "+I@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding I at para increases molecular volume and polarizability without introducing an HBD or conventional HBA, favoring nonpolar-phase partitioning and increasing logP. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R124",
+      "edit_op": "+*CC(C)(C)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CC(C)(C)O introduces a four-carbon side chain bearing a tertiary alcohol HBD and HBA. Fragment-based inference supports increased logP when its methylene and two methyl groups contribute more nonpolar surface than the OH contributes hydration; the balance is context-dependent. ([rdkit.org](https://rdkit.org/docs/source/rdkit.Chem.Crippen.html?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R128",
+      "edit_op": "+*CCCCN@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CCCCN introduces four methylene groups and a terminal primary amine HBD/HBA. Increased neutral-species logP is context-dependent on the hydrocarbon contribution outweighing amine hydration; protonation instead increases aqueous affinity and lowers logD relative to neutral logP. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R129",
+      "edit_op": "+*CCC[C@H](N)C(=O)O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding *CCC[C@H](N)C(=O)O introduces an amino-acid side chain with NH2 and COOH groups, increasing hydrogen bonding and polar surface. The assigned neutral-species logP decrease is context-dependent on these hydration contributions outweighing the added alkyl segment. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 2,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R130",
+      "edit_op": "+*C1CCOCC1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C1CCOCC1 introduces a tetrahydropyran-4-yl ring containing five saturated carbons and one ether HBA. Fragment-based inference supports increased logP because the substantial added hydrocarbon surface outweighs hydration from the single ether oxygen. ([rdkit.org](https://rdkit.org/docs/source/rdkit.Chem.Crippen.html?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R133",
+      "edit_op": "+*C(=O)CCC@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)CCC introduces a butanoyl group with a three-carbon alkyl segment and one carbonyl HBA. Fragment-based inference supports increased logP when the propyl segment's nonpolar contribution outweighs hydration of the carbonyl, a context-dependent balance. ([rdkit.org](https://www.rdkit.org/docs/cppapi/Crippen_8h.html?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R136",
+      "edit_op": "+*c1ccc(Cl)s1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *c1ccc(Cl)s1 introduces a chlorothiophenyl ring, expanding aromatic nonpolar surface and adding polarizable sulfur and Cl without an HBD. Fragment-based inference supports increased logP from the added heteroaromatic surface and chlorine contribution. ([rdkit.org](https://www.rdkit.org/docs/cppapi/Crippen_8h.html?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R138",
+      "edit_op": "+*N1C(=O)CCC1=O@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding *N1C(=O)CCC1=O at para introduces an N-linked succinimide ring with two carbonyl HBAs and no NH donor. Increased polar surface and carbonyl hydration support decreased logP despite the ring's two methylene groups. ([pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/28054187/?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R141",
+      "edit_op": "+NMe2@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding NMe2 at meta introduces two methyl groups that increase nonpolar surface around a tertiary aniline nitrogen, supporting increased neutral-species logP despite its HBA. The effect is context-dependent because nitrogen hydration opposes the methyl contribution, while protonation affects logD separately. ([pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov/compound/dimethylaniline?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R143",
+      "edit_op": "+*N@meta",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding *N at meta produces an NH2 substituent with HBD capacity and a nitrogen HBA whose basicity is reduced by conjugation with the phenyl ring. Increased hydrogen bonding with water supports decreased neutral-species logP. ([pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/28054187/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R144",
+      "edit_op": "+*C(=O)C(C)C@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *C(=O)C(C)C at para introduces an isobutyryl group whose branched isopropyl portion increases nonpolar surface. This carbon contribution supports increased logP despite the ketone carbonyl HBA. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R145",
+      "edit_op": "+*CF@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding *CF at para introduces fluoromethyl, CH2F, increasing carbon surface without adding a conventional HBD or HBA and supporting increased logP. The direction is context-dependent because the C–F dipole increases polarity and opposes the carbon contribution. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 3,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R147",
+      "edit_op": "+F@ortho",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "increase",
+      "rationale": "Adding F at ortho replaces an aromatic C–H with C–F, changing local electrostatics and increasing non-H-bonding molecular surface without adding a conventional HBD or HBA. Aromatic fluorination supports a modest increase in logP, with the magnitude context-dependent on neighboring substituents. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4832822/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "pass(3/3)"
+    },
+    {
+      "id": "R149",
+      "edit_op": "+*S(=O)(=O)C1CC1@para",
+      "smarts_trigger": [
+        "c1ccccc1"
+      ],
+      "direction": "decrease",
+      "rationale": "Adding *S(=O)(=O)C1CC1 at para introduces a cyclopropyl sulfone with two oxygen HBAs and substantial dipolar polarity. Increased hydration supports decreased logP; the balance is context-dependent because the cyclopropyl ring adds nonpolar surface. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 4,
+      "_verify": "pass(2/3)"
+    },
+    {
+      "id": "R10",
+      "edit_op": "chain_length: (target=sidechain) +1C",
+      "smarts_trigger": [],
+      "direction": "increase",
+      "rationale": "Sidechain extension by +1C adds hydrocarbon surface without additional polar groups, increasing the nonpolar contribution and therefore logP. ([raw.githubusercontent.com](https://raw.githubusercontent.com/rdkit/rdkit/master/Data/Crippen.txt))",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R20",
+      "edit_op": "chain_length: (target=sidechain) -2C",
+      "smarts_trigger": [],
+      "direction": "decrease",
+      "rationale": "Sidechain shortening by -2C removes two carbons of hydrocarbon surface while retaining existing polar groups, reducing the nonpolar contribution and decreasing logP. ([pubs.acs.org](https://pubs.acs.org/doi/10.1021/ci990307l?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R22",
+      "edit_op": "transform: COOH → COOCH2CH3",
+      "smarts_trigger": [
+        "[CX3](=[OX1])[OX2H1]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting COOH to COOCH2CH3 removes the acid H-bond donor and adds an ethyl group, increasing nonpolar surface and favoring higher neutral-species logP; masking carboxylate ionization additionally affects pH-dependent logD. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R28",
+      "edit_op": "chain_length: (target=sidechain) +2C",
+      "smarts_trigger": [],
+      "direction": "increase",
+      "rationale": "The sidechain +2C edit adds two aliphatic carbons without introducing H-bonding sites, increasing nonpolar surface and favorable dispersion in the organic phase, thereby increasing logP. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R34",
+      "edit_op": "chain_length: (target=backbone) -2C",
+      "smarts_trigger": [],
+      "direction": "decrease",
+      "rationale": "The backbone -2C edit produces a shorter backbone with less nonpolar surface while retaining existing polar groups, favoring decreased logP; the net effect is context-dependent if shortening changes intramolecular H-bonding. ([pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/30189136/?utm_source=openai))",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R47",
+      "edit_op": "ring_contraction",
+      "smarts_trigger": [
+        "C1CCCCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "A hydrocarbon ring_contraction of cycloheptane, such as CH2 removal to form cyclohexane, reduces nonpolar surface area without adding hydrogen-bonding sites, decreasing logP. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7610969/?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R51",
+      "edit_op": "replace: oxetane → cyclobutane",
+      "smarts_trigger": [
+        "O1CCC1"
+      ],
+      "direction": "increase",
+      "rationale": "Replacing oxetane with cyclobutane exchanges the ring oxygen for CH2, removing an HBA and lowering TPSA while increasing nonpolar carbon surface. The resulting cyclobutane reduces hydration relative to oxetane and increases logp. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC8672821/?utm_source=openai))",
+      "confidence": 3,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R58",
+      "edit_op": "chain_length: (target=sidechain) -1C",
+      "smarts_trigger": [],
+      "direction": "decrease",
+      "rationale": "Shortening the sidechain by -1C removes one aliphatic carbon, reducing nonpolar surface and dispersion contributions while retaining the remaining sidechain functionality. For an otherwise unchanged alkyl sidechain, this decreases logp without changing HBD/HBA counts. ([pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/17985865/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R63",
+      "edit_op": "chain_length: (target=backbone) +2C",
+      "smarts_trigger": [],
+      "direction": "increase",
+      "rationale": "Adding +2C to the backbone as two saturated carbon units increases nonpolar surface and molecular volume without adding polar functionality, providing a mechanistic basis for increased logP. ([pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6956358/?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R68",
+      "edit_op": "ring_contraction",
+      "smarts_trigger": [
+        "C1CCCCCCC1"
+      ],
+      "direction": "decrease",
+      "rationale": "Ring_contraction of the triggered cyclooctane to a smaller saturated carbocycle removes methylene units and reduces nonpolar surface, providing a mechanistic basis for decreased logP. The effect is context-dependent when altered ring conformation changes the exposure of other polar groups. ([rcastoragev2.blob.core.windows.net](https://rcastoragev2.blob.core.windows.net/8ce7c9463b7377d3bbf8b5f28d4e4985/jm4c03045.pdf))",
+      "confidence": 4,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R90",
+      "edit_op": "transform: COOH → COOCH2CH3",
+      "smarts_trigger": [
+        "[C;X3](=[O;X1])[O;X2;H1]"
+      ],
+      "direction": "increase",
+      "rationale": "Converting COOH to COOCH2CH3 removes the acid HBD and adds nonpolar ethyl surface, increasing neutral-species logP through reduced hydrogen-bond donation and greater hydrophobic surface. Masking carboxylate formation additionally affects pH-dependent logD, which is distinct from logP. ([pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov/compound/ETHYLACETATE?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    },
+    {
+      "id": "R96",
+      "edit_op": "chain_length: (target=backbone) -1C",
+      "smarts_trigger": [],
+      "direction": "decrease",
+      "rationale": "The backbone -1C edit produces a carbon backbone shortened by one carbon, reducing nonpolar surface and dispersion interactions without adding an HBD or HBA, which decreases logP. The effect is context-dependent when shortening changes conformation or intramolecular hydrogen bonding. ([sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S0960894X18307479?utm_source=openai))",
+      "confidence": 5,
+      "_verify": "unverified_no_match"
+    }
+  ],
+  "provenance": {
+    "kind": "regenerated_not_author_original",
+    "model": "gpt-6.1-sol",
+    "verified_utc": "2026-11-08T16:29:17.522406+00:00",
+    "property": "logp",
+    "total_verified": 114,
+    "passed": 89,
+    "failed_rejected": 25,
+    "unverified_kept": 12,
+    "direction_effects_experimentally_validated": true
+  }
+}

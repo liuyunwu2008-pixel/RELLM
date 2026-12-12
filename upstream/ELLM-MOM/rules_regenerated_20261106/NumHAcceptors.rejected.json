@@ -1,0 +1,282 @@
+[
+  {
+    "id": "R178",
+    "edit_op": "transform: OOH → OMe",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with OMe removes one oxygen, converting two peroxide H-bond acceptor sites into one ether acceptor and decreasing NumHAcceptors by one. The OMe product also eliminates hydroperoxide H-bond donation and lowers oxygen-derived polarity.",
+    "confidence": 2
+  },
+  {
+    "id": "R183",
+    "edit_op": "transform: CH2OH → CC",
+    "smarts_trigger": [
+      "CH2OH"
+    ],
+    "direction": "decrease",
+    "rationale": "The CH2OH → CC transformation replaces an alcohol-bearing group with a nonaccepting ethyl group, removing the alcohol oxygen and decreasing NumHAcceptors by one. The CC product has lower TPSA, lacks the alcohol H-bond donor, and adds hydrocarbon bulk.",
+    "confidence": 3
+  },
+  {
+    "id": "R185",
+    "edit_op": "transform: OOH → *C(=O)C(=O)O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with *C(=O)C(=O)O introduces an alpha-keto acid containing a ketone acceptor and a carboxylic acid carbonyl acceptor, increasing carbonyl-derived polarity. The specified increase in NumHAcceptors is context-dependent: neutral forms generally retain two acceptors overall, whereas carboxylate ionization can increase the count under charge-sensitive conventions.",
+    "confidence": 1
+  },
+  {
+    "id": "R191",
+    "edit_op": "transform: OOH → *C(C)=O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with *C(C)=O converts a two-oxygen hydroperoxide into an acetyl ketone containing one carbonyl acceptor, decreasing NumHAcceptors by one. The *C(C)=O product retains a polar carbonyl but eliminates hydroperoxide H-bond donation.",
+    "confidence": 2
+  },
+  {
+    "id": "R195",
+    "edit_op": "transform: OOH → *O[P@](=O)(O)O[P@@](=O)(O)OP(=O)(O)O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with *O[P@](=O)(O)O[P@@](=O)(O)OP(=O)(O)O introduces a triphosphate group with multiple phosphoryl and bridging oxygen acceptors, increasing NumHAcceptors beyond the hydroperoxide's two sites. The triphosphate markedly increases TPSA and acidity and carries substantial negative charge upon deprotonation.",
+    "confidence": 1
+  },
+  {
+    "id": "R199",
+    "edit_op": "transform: OOH → *C(C)(C)C(=O)O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with *C(C)(C)C(=O)O replaces two peroxide oxygen acceptors with one neutral carboxylic-acid carbonyl acceptor, decreasing NumHAcceptors by one under standard neutral-group counting. The bulky gem-dimethyl carboxylic acid retains H-bond donation, while resonance makes its acidic hydroxyl oxygen nonaccepting.",
+    "confidence": 1
+  },
+  {
+    "id": "R202",
+    "edit_op": "transform: NH(OH) → *CCCN",
+    "smarts_trigger": [
+      "NH(OH)"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NH(OH) with *CCCN replaces an N-hydroxylamine containing nitrogen and oxygen acceptor sites with an aminopropyl group containing one neutral amine acceptor, decreasing NumHAcceptors by one. Removing the electronegative N-bound oxygen increases amine basicity, while the propyl spacer adds nonpolar bulk.",
+    "confidence": 2
+  },
+  {
+    "id": "R205",
+    "edit_op": "transform: OOH → *C(=O)CC",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with *C(=O)CC replaces two peroxide oxygen acceptors with one ketone carbonyl oxygen acceptor, decreasing NumHAcceptors by one. The propionyl group retains a polar carbonyl but removes the hydroperoxide H-bond donor.",
+    "confidence": 1
+  },
+  {
+    "id": "R210",
+    "edit_op": "transform: OOH → *C(=O)CCCCCCCCCCCCC",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with *C(=O)CCCCCCCCCCCCC replaces two peroxide oxygen acceptors with one ketone carbonyl acceptor, decreasing NumHAcceptors by one. The long alkyl chain adds substantial nonpolar surface without acceptor atoms, while the transformation removes hydroperoxide H-bond donation.",
+    "confidence": 1
+  },
+  {
+    "id": "R221",
+    "edit_op": "transform: OOH → *C(=O)CCCCCCCCCCC",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with *C(=O)CCCCCCCCCCC exchanges two peroxide oxygen acceptors for one ketone oxygen acceptor, decreasing NumHAcceptors by one. The long hydrocarbon chain increases hydrophobic bulk while removal of the hydroperoxide OH eliminates H-bond donation.",
+    "confidence": 1
+  },
+  {
+    "id": "R222",
+    "edit_op": "transform: NH(OH) → *N1CCCCCC1",
+    "smarts_trigger": [
+      "NH(OH)"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NH(OH) with the azepane group *N1CCCCCC1 removes the hydroxyl oxygen acceptor while retaining one neutral amine nitrogen acceptor, decreasing NumHAcceptors by one. Removing the electronegative N-bound oxygen also increases the availability of the nitrogen lone pair and changes amine basicity.",
+    "confidence": 2
+  },
+  {
+    "id": "R227",
+    "edit_op": "transform: NO2 → *N1CCC1",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NO2 with the azetidine ring *N1CCC1 exchanges two nitro oxygen acceptors for one neutral amine nitrogen acceptor, decreasing NumHAcceptors by one. This replaces a strongly electron-withdrawing nitro group with a basic nitrogen whose lone pair supports H-bond acceptance.",
+    "confidence": 3
+  },
+  {
+    "id": "R233",
+    "edit_op": "transform: CH2NH2 → C",
+    "smarts_trigger": [
+      "CH2NH2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing CH2NH2 with C, a methyl substituent at the same attachment point, removes the primary amine nitrogen acceptor and decreases NumHAcceptors by one. The carbon-only product also eliminates the basic ionization site and lowers polar surface area.",
+    "confidence": 4
+  },
+  {
+    "id": "R239",
+    "edit_op": "transform: NH(OH) → *CCN",
+    "smarts_trigger": [
+      "NH(OH)"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NH(OH) with *CCN removes the hydroxylamine oxygen and leaves one neutral primary-amine acceptor, decreasing NumHAcceptors from two to one. The *CCN nitrogen is basic and loses its acceptor character upon protonation.",
+    "confidence": 2
+  },
+  {
+    "id": "R243",
+    "edit_op": "transform: OOH → *C(=O)C1=C(O)CCCC1=O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing OOH with *C(=O)C1=C(O)CCCC1=O introduces two carbonyl acceptors and an enolic oxygen acceptor in the depicted tautomer, increasing NumHAcceptors from two to three. The conjugated carbonyl/enol system provides multiple polar H-bonding sites.",
+    "confidence": 1
+  },
+  {
+    "id": "R245",
+    "edit_op": "transform: OOH → *[C@@H](C)C(=O)O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with *[C@@H](C)C(=O)O replaces two peroxide oxygen acceptors with one neutral carboxylic acid carbonyl acceptor, decreasing NumHAcceptors by one. The acidic OH remains an H-bond donor rather than an acceptor, and the stereogenic carbon adds no accepting site.",
+    "confidence": 1
+  },
+  {
+    "id": "R251",
+    "edit_op": "transform: OOH → *C(=O)CCCCC",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with *C(=O)CCCCC replaces two peroxide oxygen acceptors with one ketone oxygen acceptor, decreasing NumHAcceptors by one. The ketone retains a polar carbonyl but removes H-bond donation, while the pentyl chain adds nonpolar bulk.",
+    "confidence": 1
+  },
+  {
+    "id": "R254",
+    "edit_op": "transform: C≡N → CC",
+    "smarts_trigger": [
+      "C≡N"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing C≡N with CC removes the nitrile nitrogen acceptor and introduces a nonaccepting ethyl group, decreasing NumHAcceptors by one. The CC product removes the nitrile dipole and electron withdrawal while adding nonpolar hydrocarbon character.",
+    "confidence": 3
+  },
+  {
+    "id": "R257",
+    "edit_op": "transform: NH(OH) → *CC#N",
+    "smarts_trigger": [
+      "NH(OH)"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NH(OH) with *CC#N replaces the hydroxylamine nitrogen and oxygen acceptors with one nitrile nitrogen acceptor, decreasing NumHAcceptors from two to one. The *CC#N product retains a polar, electron-withdrawing nitrile but removes the hydroxylamine H-bond donors and basic nitrogen.",
+    "confidence": 2
+  },
+  {
+    "id": "R265",
+    "edit_op": "transform: OOH → *O",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with the hydroxyl group *O removes one oxygen acceptor site, decreasing NumHAcceptors by one under counting conventions that recognize both hydroperoxide oxygens. The *O product retains an alcohol oxygen acceptor and H-bond donor but has lower oxygen-derived polar surface area.",
+    "confidence": 2
+  },
+  {
+    "id": "R266",
+    "edit_op": "transform: OOH → *C(=O)CCCCCCCCCCCCCCCCC",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with *C(=O)CCCCCCCCCCCCCCCCC substitutes a single ketone oxygen acceptor for two hydroperoxide oxygen acceptors, decreasing NumHAcceptors by one under that counting convention. The product loses hydroperoxide H-bond donation and gains a long lipophilic hydrocarbon chain.",
+    "confidence": 1
+  },
+  {
+    "id": "R273",
+    "edit_op": "transform: NO2 → NMe2",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "decrease",
+    "rationale": "Converting NO2 to neutral NMe2 replaces two nitro oxygen acceptors with one tertiary amine nitrogen acceptor, decreasing NumHAcceptors by one. NMe2 is basic and can donate electron density by resonance when aryl-bound, unlike the strongly electron-withdrawing NO2 group.",
+    "confidence": 4
+  },
+  {
+    "id": "R276",
+    "edit_op": "transform: OOH → *[C@H]1CC[C@H](O)CC1",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with the hydroxycyclohexyl group *[C@H]1CC[C@H](O)CC1 replaces two hydroperoxide oxygen acceptors with one alcohol oxygen acceptor, decreasing NumHAcceptors by one under that counting convention. The cyclohexyl ring adds nonaccepting hydrocarbon bulk and conformational constraint while the OH retains H-bond donation.",
+    "confidence": 1
+  },
+  {
+    "id": "R278",
+    "edit_op": "transform: OOH → *CCCO",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with *CCCO, a 3-hydroxypropyl group, exchanges two peroxide oxygen acceptors for one alcohol oxygen acceptor, decreasing NumHAcceptors by one. The added carbon chain also reduces the oxygen density and increases nonpolar surface area.",
+    "confidence": 2
+  },
+  {
+    "id": "R280",
+    "edit_op": "transform: NO2 → *[N+](C)(C)C",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing NO2 with trimethylammonium *[N+](C)(C)C removes two nitro oxygen acceptors and introduces a quaternary nitrogen without an available lone pair, decreasing NumHAcceptors by two. The product carries a permanent positive charge rather than the neutral, strongly electron-withdrawing NO2 group.",
+    "confidence": 2
+  },
+  {
+    "id": "R283",
+    "edit_op": "transform: OCH3 → C",
+    "smarts_trigger": [
+      "OCH3"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OCH3 with C, a methyl group, removes the ether oxygen and decreases NumHAcceptors by one. The methyl product has lower TPSA and lacks the oxygen lone-pair resonance donation available to an aryl OCH3 substituent.",
+    "confidence": 5
+  },
+  {
+    "id": "R297",
+    "edit_op": "transform: NO2 → *n1cnc2c(N)ncnc21",
+    "smarts_trigger": [
+      "NO2"
+    ],
+    "direction": "increase",
+    "rationale": "Replacing NO2 with the adenine-like 6-aminopurinyl group *n1cnc2c(N)ncnc21 exchanges two nitro oxygen acceptors for three pyridine-like ring nitrogen acceptors and an exocyclic amino nitrogen acceptor, increasing NumHAcceptors. The attachment-point pyrrole-like nitrogen is nonaccepting because its lone pair participates in aromaticity, while the amino group adds H-bond donation.",
+    "confidence": 2
+  },
+  {
+    "id": "R300",
+    "edit_op": "transform: OOH → *C(=O)CCCCCCCCC",
+    "smarts_trigger": [
+      "OOH"
+    ],
+    "direction": "decrease",
+    "rationale": "Replacing OOH with *C(=O)CCCCCCCCC replaces the hydroperoxide's two oxygen acceptor sites with one ketone carbonyl oxygen, decreasing NumHAcceptors by one. The *C(=O)CCCCCCCCC product retains a polar carbonyl but removes H-bond donation and adds a long nonpolar alkyl chain.",
+    "confidence": 1
+  }
+]

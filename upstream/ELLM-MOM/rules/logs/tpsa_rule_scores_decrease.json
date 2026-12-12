@@ -1,0 +1,98 @@
+{
+  "CCCCn1nc(C(=O)Nc2ccc(N3CCOCC3)nc2)ccc1=O": {
+    "batch_0": [
+      {
+        "id": 0,
+        "relevance": true,
+        "score": 3.333333333333333,
+        "enhanced_rationale": "Trend-based score: decreases polarity(+1), removes hydrogen bond acceptor(+1)"
+      },
+      {
+        "id": 9,
+        "relevance": true,
+        "score": 3.75,
+        "enhanced_rationale": "Trend-based score: decreases polarity(+1), removes hydrogen bond donor(+1), removes hydrogen bond acceptor(+1)"
+      },
+      {
+        "id": 10,
+        "relevance": true,
+        "score": 3.333333333333333,
+        "enhanced_rationale": "Trend-based score: decreases polarity(+1), removes hydrogen bond acceptor(+1)"
+      },
+      {
+        "id": 11,
+        "relevance": true,
+        "score": 3.333333333333333,
+        "enhanced_rationale": "Trend-based score: decreases polarity(+1), removes hydrogen bond acceptor(+1)"
+      },
+      {
+        "id": 26,
+        "relevance": true,
+        "score": 3.333333333333333,
+        "enhanced_rationale": "Trend-based score: decreases polarity(+1), removes hydrogen bond acceptor(+1)"
+      },
+      {
+        "id": 34,
+        "relevance": true,
+        "score": 3.333333333333333,
+        "enhanced_rationale": "Trend-based score: decreases polarity(+1), removes hydrogen bond donor(+1)"
+      },
+      {
+        "id": 58,
+        "relevance": true,
+        "score": 2.5,
+        "enhanced_rationale": "Trend-based score: increases polarity(-1), decreases polarity(+1), adds hydrogen bond donor(-1), removes hydrogen bond acceptor(+1)"
+      }
+    ]
+  },
+  "O=C(NC[C@H]1CCCO1)c1ccccc1N1CCCC1=O": {
+    "batch_0": [
+      {
+        "id": 9,
+        "relevance": true,
+        "score": 3.75,
+        "enhanced_rationale": "Trend-based score: decreases polarity(+1), removes hydrogen bond donor(+1), removes hydrogen bond acceptor(+1)"
+      },
+      {
+        "id": 34,
+        "relevance": true,
+        "score": 3.333333333333333,
+        "enhanced_rationale": "Trend-based score: decreases polarity(+1), removes hydrogen bond donor(+1)"
+      }
+    ]
+  },
+  "Cn1ccc(C(=O)Nc2sc3c(c2C#N)CCC3)cc1=O": {
+    "batch_0": [
+      {
+        "id": 0,
+        "relevance": true,
+        "score": 3.333333333333333,
+        "enhanced_rationale": "Trend-based score: decreases polarity(+1), removes hydrogen bond acceptor(+1)"
+      },
+      {
+        "id": 10,
+        "relevance": true,
+        "score": 3.333333333333333,
+        "enhanced_rationale": "Trend-based score: decreases polarity(+1), removes hydrogen bond acceptor(+1)"
+      },
+      {
+        "id": 34,
+        "relevance": true,
+        "score": 3.333333333333333,
+        "enhanced_rationale": "Trend-based score: decreases polarity(+1), removes hydrogen bond donor(+1)"
+      },
+      {
+        "id": 36,
+        "relevance": true,
+        "score": 2.9166666666666665,
+        "enhanced_rationale": "Trend-based score: decreases polarity(+1)"
+      },
+      {
+        "id": 43,
+        "relevance": true,
+        "score": 3.333333333333333,
+        "enhanced_rationale": "Trend-based score: decreases polarity(+1), removes hydrogen bond acceptor(+1)"
+      }
+    ]
+  }
+}
